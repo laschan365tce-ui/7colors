@@ -181,11 +181,13 @@ export function RealColorCardModal({ onClose }: RealColorCardModalProps) {
 
   const restoreSelectedCard = () => {
     if (selectedIdx === null) return;
+    const card = state.colorLine[selectedIdx];
+    if (!card) return;
     setState((prev) => ({
-      ...prev,
       colorLine: prev.colorLine.map((c, i) =>
         i === selectedIdx ? { ...c, taken: false, faceUp: true } : c,
       ),
+      nijiColors: prev.nijiColors.filter((c) => c !== card.color),
     }));
     setSelectedIdx(null);
   };
@@ -342,16 +344,9 @@ export function RealColorCardModal({ onClose }: RealColorCardModalProps) {
                       <button
                         type="button"
                         className="rcc-act-btn is-primary"
-                        onClick={() => markSelectedTaken(false)}
-                      >
-                        コール成功（外す）
-                      </button>
-                      <button
-                        type="button"
-                        className="rcc-act-btn is-niji"
                         onClick={() => markSelectedTaken(true)}
                       >
-                        自分のにじエリアへ
+                        コール成功（にじエリアへ）
                       </button>
                       <button
                         type="button"
@@ -406,7 +401,7 @@ export function RealColorCardModal({ onClose }: RealColorCardModalProps) {
               </div>
             ) : (
               <p className="rcc-help">
-                カラーコールが成功した色をタップすると、にじエリアに出せます（再タップで解除）。
+                コール成功した色が表示されます（各色タップで手動ON/OFFも可）。
               </p>
             )}
 
@@ -434,49 +429,48 @@ export function RealColorCardModal({ onClose }: RealColorCardModalProps) {
               })}
             </div>
           </section>
-        </div>
-
-        {/* フッター */}
-        <footer className="rcc-footer">
-          {confirmReset ? (
-            <div className="rcc-reset-confirm">
-              <span>すべてリセットしてシャッフルしますか？</span>
-              <div className="rcc-reset-btns">
-                <button
-                  type="button"
-                  className="rcc-footer-btn is-danger"
-                  onClick={resetMatch}
-                >
-                  リセットする
-                </button>
-                <button
-                  type="button"
-                  className="rcc-footer-btn"
-                  onClick={() => setConfirmReset(false)}
-                >
-                  やめる
-                </button>
+          {/* フッター操作（スクロールで下に表示） */}
+          <div className="rcc-footer-inline">
+            {confirmReset ? (
+              <div className="rcc-reset-confirm">
+                <span>すべてリセットしてシャッフルしますか？</span>
+                <div className="rcc-reset-btns">
+                  <button
+                    type="button"
+                    className="rcc-footer-btn is-danger"
+                    onClick={resetMatch}
+                  >
+                    リセットする
+                  </button>
+                  <button
+                    type="button"
+                    className="rcc-footer-btn"
+                    onClick={() => setConfirmReset(false)}
+                  >
+                    やめる
+                  </button>
+                </div>
               </div>
-            </div>
-          ) : (
-            <>
-              <button
-                type="button"
-                className="rcc-footer-btn is-danger-outline"
-                onClick={() => setConfirmReset(true)}
-              >
-                新しい対戦（リセット＆シャッフル）
-              </button>
-              <button
-                type="button"
-                className="rcc-footer-btn is-dark"
-                onClick={onClose}
-              >
-                ホームへ戻る
-              </button>
-            </>
-          )}
-        </footer>
+            ) : (
+              <>
+                <button
+                  type="button"
+                  className="rcc-footer-btn is-danger-outline"
+                  onClick={() => setConfirmReset(true)}
+                >
+                  新しい対戦（リセット＆シャッフル）
+                </button>
+                <button
+                  type="button"
+                  className="rcc-footer-btn is-dark"
+                  onClick={onClose}
+                >
+                  ホームへ戻る
+                </button>
+              </>
+            )}
+          </div>
+        </div>
       </div>
     </div>
   );
