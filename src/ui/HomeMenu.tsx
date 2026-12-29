@@ -18,6 +18,7 @@ import {
 } from '../engine/types.ts';
 import { CardManagerModal } from './CardManagerModal.tsx';
 import { DeckBuilderModal } from './DeckBuilderModal.tsx';
+import { RealColorCardModal } from './RealColorCardModal.tsx';
 import { SoundControl } from './SoundControl.tsx';
 
 interface HomeMenuProps {
@@ -116,6 +117,7 @@ export function HomeMenu({
   const [deckPickerTarget, setDeckPickerTarget] = useState<null | 'p1' | 'p2' | 'room'>(null);
   const [builderOpen, setBuilderOpen] = useState(false);
   const [cardManagerOpen, setCardManagerOpen] = useState(false);
+  const [realColorOpen, setRealColorOpen] = useState(false);
 
   // ランダムカードショーケース用（シャッフル済みリストで前・現在・次を表示）
   const showcaseList = useMemo(
@@ -586,6 +588,23 @@ export function HomeMenu({
                   管理へ <IconArrowRight size={13} />
                 </span>
               </button>
+
+              <button
+                type="button"
+                className="lobby-tile lobby-tile-light mobile-only-tile"
+                onClick={() => setRealColorOpen(true)}
+              >
+                <div className="lobby-tile-body">
+                  <span className="lobby-tile-en">REAL PLAY</span>
+                  <span className="lobby-tile-title">カラーカード</span>
+                  <span className="lobby-tile-desc">
+                    リアル対戦用・7色ライン＆にじエリア
+                  </span>
+                </div>
+                <span className="lobby-tile-badge">
+                  開く <IconArrowRight size={13} />
+                </span>
+              </button>
             </div>
           </section>
         </main>
@@ -735,6 +754,11 @@ export function HomeMenu({
           onClose={() => setCardManagerOpen(false)}
           onCardsUpdated={onCardsUpdated}
         />
+      )}
+
+      {/* ==================== スマホ専用 リアル対戦用カラーカード ==================== */}
+      {realColorOpen && (
+        <RealColorCardModal onClose={() => setRealColorOpen(false)} />
       )}
 
       {/* ==================== 右下 7 Colors コーナー装飾 ==================== */}

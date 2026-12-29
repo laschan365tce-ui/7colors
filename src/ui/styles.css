@@ -8487,6 +8487,11 @@ body {
   color: #ffffff;
 }
 
+/* ==================== Mobile-Only Real Play Color Card Tool ==================== */
+.mobile-only-tile {
+  display: none;
+}
+
 /* ==================== Class Marks (mark + label on PC, mark-only on mobile) ==================== */
 .class-marks-inline {
   display: inline-flex;
@@ -8527,6 +8532,429 @@ body {
 
 /* ==================== Mobile Portrait Battle & Lobby (<= 768px) ==================== */
 @media (max-width: 768px) {
+  /* Show Real Play Color Card tool button only on mobile portrait */
+  .mobile-only-tile {
+    display: flex;
+  }
+
+  .rcc-backdrop {
+    padding: 0;
+    align-items: stretch;
+    justify-content: stretch;
+  }
+
+  .rcc-shell {
+    width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(155deg, #0b2239 0%, #103252 45%, #0e7fd6 100%);
+    color: #f8fafc;
+    overflow: hidden;
+  }
+
+  .rcc-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: calc(env(safe-area-inset-top) + 10px) 12px 10px;
+    background: rgba(11, 22, 42, 0.9);
+    border-bottom: 1px solid rgba(125, 211, 252, 0.28);
+    flex-shrink: 0;
+  }
+
+  .rcc-title-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .rcc-title-en {
+    font-size: 0.62rem;
+    font-weight: 900;
+    letter-spacing: 0.14em;
+    color: #7dd3fc;
+  }
+
+  .rcc-title-jp {
+    font-size: 1.15rem;
+    font-weight: 900;
+    line-height: 1.15;
+    color: #ffffff;
+  }
+
+  .rcc-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .rcc-pill-btn {
+    padding: 6px 11px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    background: rgba(255, 255, 255, 0.14);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .rcc-pill-btn.is-active {
+    background: #22c55e;
+    color: #052e16;
+    border-color: #86efac;
+  }
+
+  .rcc-close-btn {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+  }
+
+  .rcc-body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 12px 10px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .rcc-section {
+    background: rgba(255, 255, 255, 0.96);
+    color: var(--navy);
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: 0 8px 22px rgba(11, 34, 57, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .rcc-niji-section.is-complete {
+    box-shadow: 0 0 0 3px #facc15, 0 10px 26px rgba(168, 85, 247, 0.45);
+  }
+
+  .rcc-section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .rcc-section-head h3 {
+    font-size: 0.98rem;
+    font-weight: 900;
+    color: var(--navy);
+  }
+
+  .rcc-count-pill {
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 900;
+    background: var(--navy);
+    color: #ffffff;
+  }
+
+  .rcc-count-pill.is-complete {
+    background: var(--rainbow);
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  }
+
+  .rcc-help {
+    font-size: 0.72rem;
+    color: #475569;
+    line-height: 1.4;
+  }
+
+  .rcc-complete-banner {
+    padding: 8px 12px;
+    border-radius: 9px;
+    background: var(--rainbow);
+    color: #ffffff;
+    font-size: 0.92rem;
+    font-weight: 900;
+    text-align: center;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+  }
+
+  /* 7-slot Color Line grid (4 top + 3 bottom or responsive wrap) */
+  .rcc-line-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .rcc-line-card {
+    position: relative;
+    aspect-ratio: 63 / 84;
+    border-radius: 10px;
+    padding: 6px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    border: 2px solid transparent;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+
+  .rcc-line-card:active {
+    transform: scale(0.96);
+  }
+
+  .rcc-line-card.is-facedown {
+    background: repeating-linear-gradient(
+      -45deg,
+      #0b2239,
+      #0b2239 7px,
+      #163758 7px,
+      #163758 14px
+    );
+    border-color: #334155;
+    color: #e2e8f0;
+  }
+
+  .rcc-line-card.is-faceup {
+    border-color: #ffffff;
+    color: #ffffff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
+    box-shadow: 0 4px 12px rgba(11, 34, 57, 0.28);
+  }
+
+  .rcc-line-card.is-taken {
+    background: #e2e8f0;
+    border: 2px dashed #94a3b8;
+    color: #64748b;
+  }
+
+  .rcc-line-card.is-selected {
+    box-shadow: 0 0 0 3px #38bdf8, 0 6px 16px rgba(2, 132, 199, 0.45);
+    transform: translateY(-2px);
+  }
+
+  .rcc-slot-no {
+    position: absolute;
+    top: 4px;
+    left: 6px;
+    font-size: 0.66rem;
+    font-weight: 900;
+    opacity: 0.85;
+  }
+
+  .rcc-line-q {
+    font-size: 1.5rem;
+    font-weight: 900;
+    opacity: 0.85;
+  }
+
+  .rcc-line-code {
+    font-size: 1.35rem;
+    font-weight: 900;
+    line-height: 1.05;
+  }
+
+  .rcc-line-name {
+    font-size: 0.68rem;
+    font-weight: 800;
+  }
+
+  .rcc-action-bar {
+    background: #f1f5f9;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 9px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .rcc-action-info {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.84rem;
+    color: var(--navy);
+  }
+
+  .rcc-color-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(11, 34, 57, 0.35);
+    flex-shrink: 0;
+  }
+
+  .rcc-action-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .rcc-act-btn {
+    flex: 1 1 auto;
+    min-height: 36px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 0.76rem;
+    font-weight: 800;
+    background: #e2e8f0;
+    color: var(--navy);
+  }
+
+  .rcc-act-btn.is-primary {
+    background: var(--navy);
+    color: #ffffff;
+  }
+
+  .rcc-act-btn.is-niji {
+    background: linear-gradient(135deg, #0284c7, #6366f1);
+    color: #ffffff;
+  }
+
+  .rcc-act-btn.is-ghost {
+    flex: 0 0 auto;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+  }
+
+  .rcc-sub-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+
+  .rcc-mini-btn {
+    min-height: 36px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    font-size: 0.74rem;
+    font-weight: 800;
+    background: #f1f5f9;
+    color: var(--navy);
+    border: 1.5px solid #cbd5e1;
+  }
+
+  /* My Niji Area 7-color toggle grid */
+  .rcc-niji-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .rcc-niji-card {
+    padding: 10px 4px;
+    border-radius: 10px;
+    border: 2px solid color-mix(in srgb, var(--rcc-col) 55%, transparent);
+    background: color-mix(in srgb, var(--rcc-col) 12%, #ffffff);
+    color: var(--navy);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+
+  .rcc-niji-card:active {
+    transform: scale(0.95);
+  }
+
+  .rcc-niji-card.is-active {
+    background: var(--rcc-col);
+    border-color: var(--navy);
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--rcc-col) 55%, transparent);
+  }
+
+  .rcc-niji-code {
+    font-size: 1.15rem;
+    font-weight: 900;
+    line-height: 1;
+  }
+
+  .rcc-niji-label {
+    font-size: 0.68rem;
+    font-weight: 800;
+  }
+
+  .rcc-niji-state {
+    font-size: 0.6rem;
+    font-weight: 800;
+    opacity: 0.85;
+  }
+
+  /* Footer */
+  .rcc-footer {
+    padding: 10px 10px calc(env(safe-area-inset-bottom) + 10px);
+    background: rgba(11, 22, 42, 0.94);
+    border-top: 1px solid rgba(125, 211, 252, 0.24);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    flex-shrink: 0;
+  }
+
+  .rcc-footer-btn {
+    min-height: 40px;
+    padding: 8px 12px;
+    border-radius: 9px;
+    font-size: 0.82rem;
+    font-weight: 800;
+    background: #e2e8f0;
+    color: var(--navy);
+  }
+
+  .rcc-footer-btn.is-dark {
+    background: #ffffff;
+    color: var(--navy);
+  }
+
+  .rcc-footer-btn.is-danger-outline {
+    background: rgba(244, 63, 94, 0.16);
+    color: #fecdd3;
+    border: 1.5px solid rgba(251, 113, 133, 0.6);
+  }
+
+  .rcc-footer-btn.is-danger {
+    background: #e11d48;
+    color: #ffffff;
+    flex: 1;
+  }
+
+  .rcc-reset-confirm {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    text-align: center;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #f8fafc;
+  }
+
+  .rcc-reset-btns {
+    display: flex;
+    gap: 8px;
+  }
+
+  .rcc-reset-btns .rcc-footer-btn {
+    flex: 1;
+  }
+
   /* Disable expensive backdrop blur on mobile GPU for smoother modals & scrolling */
   .modal-backdrop,
   .mobile-inspect-bar,
