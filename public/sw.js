@@ -33,7 +33,15 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     fetch(req)
       .then((res) => {
-        if (res.ok && (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/cards/') || url.pathname.endsWith('.png') || url.pathname.endsWith('.webmanifest'))) {
+        if (
+          res.ok &&
+          (url.pathname.startsWith('/assets/') ||
+            url.pathname.startsWith('/cards/') ||
+            url.pathname.startsWith('/cards_mobile/') ||
+            url.pathname.endsWith('.png') ||
+            url.pathname.endsWith('.webp') ||
+            url.pathname.endsWith('.webmanifest'))
+        ) {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => {});
         }

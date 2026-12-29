@@ -11,6 +11,7 @@ import {
   loadCardCatalog,
   resetCustomOverride,
   resolveCardImageFile,
+  resolveMobileCardImageFile,
   saveUploadedCardImage,
   setCardDataDir,
   syncServerCardDatabase,
@@ -309,13 +310,33 @@ export function startAppServer(
       return;
     }
 
+    if (req.method === 'GET' && parsedUrl.pathname.startsWith('/cards_mobile/')) {
+      const filename = decodeURIComponent(
+        parsedUrl.pathname.slice('/cards_mobile/'.length),
+      );
+      const resolved = resolveMobileCardImageFile(filename, staticDir);
+      if (resolved) {
+        const ext = extname(resolved).toLowerCase();
+        const contentType = MIME_TYPES[ext] ?? 'application/octet-stream';
+        res.writeHead(200, {
+          'Content-Type': contentType,
+          'Cache-Control': 'public, max-age=604800',
+        });
+        res.end(readFileSync(resolved));
+        return;
+      }
+    }
+
     if (req.method === 'GET' && parsedUrl.pathname.startsWith('/cards/')) {
       const filename = decodeURIComponent(parsedUrl.pathname.slice('/cards/'.length));
       const resolved = resolveCardImageFile(filename, staticDir);
       if (resolved) {
         const ext = extname(resolved).toLowerCase();
         const contentType = MIME_TYPES[ext] ?? 'application/octet-stream';
-        res.writeHead(200, { 'Content-Type': contentType });
+        res.writeHead(200, {
+          'Content-Type': contentType,
+          'Cache-Control': 'public, max-age=604800',
+        });
         res.end(readFileSync(resolved));
         return;
       }

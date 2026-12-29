@@ -74,6 +74,30 @@ export function resolveCardImageFile(
   return null;
 }
 
+export function resolveMobileCardImageFile(
+  filename: string,
+  staticDir?: string,
+): string | null {
+  const safeName = filename.replace(/^\/+/, '');
+  if (!safeName || safeName.includes('..') || safeName.includes('/') || safeName.includes('\\')) {
+    return null;
+  }
+  const candidates = [
+    join(process.cwd(), 'public', 'cards_mobile', safeName),
+    ...(staticDir ? [join(staticDir, 'cards_mobile', safeName)] : []),
+  ];
+  for (const p of candidates) {
+    if (existsSync(p)) return p;
+  }
+  // Fallback to full-size card image if mobile WebP hasn't been generated yet
+  const stem = safeName.replace(/\.webp$/i, '');
+  for (const ext of ['.png', '.jpg', '.jpeg', '.webp']) {
+    const fallback = resolveCardImageFile(`${stem}${ext}`, staticDir);
+    if (fallback) return fallback;
+  }
+  return null;
+}
+
 // gameEngine.ts / App.tsx 側で直接ハンドルされている常在・誘発・防御効果カードID
 const ENGINE_HANDLED_CARD_IDS = new Set<string>([
   'NJ-SD01-002',

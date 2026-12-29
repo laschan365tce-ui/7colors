@@ -110,6 +110,22 @@ export function legacyRawToCardRecord(
   };
 }
 
+function isMobilePortraitViewport(): boolean {
+  const g = globalThis as unknown as {
+    matchMedia?: (query: string) => { matches: boolean };
+  };
+  return typeof g.matchMedia === 'function'
+    ? g.matchMedia('(max-width: 768px)').matches
+    : false;
+}
+
+function buildDisplayCardImageUrl(managementNo: string, ext: string): string {
+  if (isMobilePortraitViewport()) {
+    return `/cards_mobile/${managementNo}.webp`;
+  }
+  return `/cards/${managementNo}.${ext}`;
+}
+
 export function recordToCardDef(rec: CardRecord): CardDefinition {
   const variants: CardVariant[] =
     rec.variants && rec.variants.length > 0
@@ -155,7 +171,8 @@ export function recordToCardDef(rec: CardRecord): CardDefinition {
     tags: rec.tags ?? [],
     text: rec.text ?? '',
     flavorText: rec.flavorText,
-    imageUrl: `/cards/${defaultVariant.managementNo}.${ext}`,
+    imageUrl: buildDisplayCardImageUrl(defaultVariant.managementNo, ext),
+    fullImageUrl: `/cards/${defaultVariant.managementNo}.${ext}`,
     illustrator: rec.illustrator ?? null,
     variants,
     deckRules,
@@ -310,13 +327,14 @@ export function getCardDef(cardId: string, artId?: string): CardDefinition {
   if (!variant) {
     return def;
   }
-  const extMatch = def.imageUrl.match(/\.([a-z0-9]+)(?:\?.*)?$/i);
-  const ext = extMatch?.[1] ?? 'png';
+  const extMatch = (def.fullImageUrl ?? def.imageUrl).match(/\.([a-z0-9]+)(?:\?.*)?$/i);
+  const ext = extMatch?.[1] === 'webp' ? 'png' : (extMatch?.[1] ?? 'png');
   return {
     ...def,
     artId: variant.managementNo,
     rarity: variant.rarity || def.rarity,
     illustrator: variant.illustrator ?? def.illustrator,
-    imageUrl: `/cards/${variant.managementNo}.${ext}`,
+    imageUrl: buildDisplayCardImageUrl(variant.managementNo, ext),
+    fullImageUrl: `/cards/${variant.managementNo}.${ext}`,
   };
 }

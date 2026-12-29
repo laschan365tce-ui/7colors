@@ -151,6 +151,7 @@ export interface CardDefinition {
   text: string;
   flavorText?: string;
   imageUrl: string;
+  fullImageUrl?: string;
   illustrator?: string | null;
   variants?: CardVariant[];
   deckRules?: CardDeckRules;

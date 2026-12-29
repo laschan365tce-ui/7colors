@@ -2956,7 +2956,7 @@ export function App() {
               <IconClose size={18} />
             </button>
             <img
-              src={zoomedCard.imageUrl}
+              src={zoomedCard.fullImageUrl ?? zoomedCard.imageUrl}
               alt={zoomedCard.name}
               className={`card-zoom-img ${
                 zoomedCard.type === 'channel' ? 'is-channel' : ''
