@@ -96,6 +96,7 @@ export function ChoiceModal({
                 disabled={!isEligible || isConfirm}
                 className={[
                   'game-card has-art',
+                  isFieldPick && card.orientation === 'horizontal' ? 'horizontal' : '',
                   !isConfirm && isEligible ? 'targetable' : '',
                   isPicked ? 'selected' : '',
                 ]
@@ -186,10 +187,8 @@ export function ChoiceModal({
                         />
                       ))}
                     </div>
-                    {isFieldPick && (
-                      <span className="orient-tag">
-                        {card.orientation === 'vertical' ? 'タテ' : 'ヨコ'}
-                      </span>
+                    {isFieldPick && card.orientation === 'horizontal' && (
+                      <span className="orient-tag">ヨコ</span>
                     )}
                   </div>
                 </div>

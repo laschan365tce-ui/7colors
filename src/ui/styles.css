@@ -925,6 +925,10 @@ button:disabled {
   min-height: 185px;
 }
 
+.modal-card .game-card.horizontal {
+  transform: rotate(12deg);
+}
+
 .modal-card .game-card.modal-preview-card {
   cursor: pointer;
 }
@@ -2349,11 +2353,21 @@ button:disabled {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  gap: 2px;
   font-size: 0.76rem;
   font-weight: 900;
+  line-height: 1;
   color: rgba(255, 255, 255, 0.72);
   transition: all 0.2s ease;
+}
+
+.niji-7-code,
+.niji-7-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  vertical-align: middle;
 }
 
 .niji-7-slot.filled {
@@ -9490,6 +9504,17 @@ body {
     height: 16px;
     font-size: 0.58rem;
     border-radius: 4px;
+    gap: 1px;
+    line-height: 1;
+  }
+
+  .official-mat .niji-7-code,
+  .official-mat .niji-7-check {
+    font-size: 0.56rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
 
   /* Field 5-grid full-width portrait */
@@ -9503,27 +9528,33 @@ body {
     border-radius: 6px;
   }
 
-  .field-slot-filled .game-card {
+  .field-slot-filled .game-card,
+  .sheet-aux-box .game-card {
     padding: 2px 3px;
     border-radius: 6px;
   }
 
-  .field-slot-filled .game-card .card-top {
+  .field-slot-filled .game-card .card-top,
+  .sheet-aux-box .game-card .card-top {
     font-size: 0.52rem;
   }
 
   .field-slot-filled .game-card .lv-badge,
-  .field-slot-filled .game-card .power-badge {
+  .field-slot-filled .game-card .power-badge,
+  .sheet-aux-box .game-card .lv-badge,
+  .sheet-aux-box .game-card .power-badge {
     padding: 1px 3px;
     font-size: 0.5rem;
   }
 
-  .field-slot-filled .game-card .card-name {
+  .field-slot-filled .game-card .card-name,
+  .sheet-aux-box .game-card .card-name {
     font-size: 0.52rem;
     line-height: 1.05;
   }
 
-  .field-slot-filled .game-card .color-dot {
+  .field-slot-filled .game-card .color-dot,
+  .sheet-aux-box .game-card .color-dot {
     width: 6px;
     height: 6px;
   }
@@ -9893,8 +9924,13 @@ body {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 7px;
+    gap: 10px 7px;
+    padding: 6px 2px;
     margin-bottom: 14px;
+  }
+
+  .modal-card .game-card.horizontal {
+    transform: rotate(10deg) scale(0.92);
   }
 
   .modal-card .game-card {

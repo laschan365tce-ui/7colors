@@ -1238,9 +1238,9 @@ export function App() {
                 />
               ))}
             </div>
-            <span className="orient-tag">
-              {card.orientation === 'vertical' ? 'タテ' : 'ヨコ'}
-            </span>
+            {def.type === 'liver' && card.orientation === 'horizontal' && (
+              <span className="orient-tag">ヨコ</span>
+            )}
           </div>
         </div>
       </button>
