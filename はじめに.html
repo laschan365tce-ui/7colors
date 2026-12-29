@@ -1,0 +1,1290 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>にじななシミュレーター 使い方ガイド</title>
+    <style>
+      :root {
+        --bg-page: #f8fafc;
+        --bg-panel: #ffffff;
+        --bg-card: #f8fafc;
+        --bg-card-soft: #f1f5f9;
+        --border: #e2e8f0;
+        --border-strong: #cbd5e1;
+        --text-main: #0f172a;
+        --text-sub: #334155;
+        --text-muted: #64748b;
+        --accent: #0284c7;
+        --accent-soft: #e0f2fe;
+        --accent-strong: #4f46e5;
+        --success: #16a34a;
+        --warn: #d97706;
+        --danger: #e11d48;
+        --rainbow: linear-gradient(
+          90deg,
+          #ef4444,
+          #f97316,
+          #eab308,
+          #22c55e,
+          #38bdf8,
+          #3b82f6,
+          #a855f7
+        );
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        position: relative;
+        font-family: 'Segoe UI', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI',
+          'Meiryo', sans-serif;
+        background:
+          radial-gradient(
+            ellipse 46% 36% at 84% 12%,
+            rgba(255, 255, 255, 0.72) 0%,
+            rgba(224, 244, 255, 0.25) 45%,
+            transparent 72%
+          ),
+          radial-gradient(
+            ellipse 42% 34% at 14% 78%,
+            rgba(255, 255, 255, 0.56) 0%,
+            rgba(186, 230, 253, 0.22) 48%,
+            transparent 74%
+          ),
+          radial-gradient(
+            ellipse 52% 38% at 78% 88%,
+            rgba(255, 255, 255, 0.65) 0%,
+            rgba(186, 230, 253, 0.2) 50%,
+            transparent 75%
+          ),
+          radial-gradient(
+            ellipse 36% 28% at 32% 18%,
+            rgba(186, 230, 253, 0.48) 0%,
+            transparent 68%
+          ),
+          linear-gradient(
+            128deg,
+            #0e7fd6 0%,
+            #2ca3f2 34%,
+            #65c6fb 56%,
+            #289ceb 82%,
+            #137bd1 100%
+          );
+        background-attachment: fixed;
+        color: var(--text-main);
+        line-height: 1.8;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      body::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+        background: linear-gradient(
+          118deg,
+          transparent 8%,
+          rgba(255, 255, 255, 0.16) 15%,
+          rgba(255, 255, 255, 0.03) 22%,
+          transparent 30%,
+          rgba(255, 255, 255, 0.14) 46%,
+          rgba(255, 255, 255, 0.26) 51%,
+          rgba(255, 255, 255, 0.04) 58%,
+          transparent 68%,
+          rgba(255, 255, 255, 0.18) 80%,
+          transparent 89%
+        );
+      }
+
+      body::after {
+        content: '';
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+        background-size: 46px 46px;
+        mask-image: radial-gradient(
+          ellipse 90% 85% at 50% 48%,
+          rgba(0, 0, 0, 0.75) 20%,
+          rgba(0, 0, 0, 0.18) 100%
+        );
+        -webkit-mask-image: radial-gradient(
+          ellipse 90% 85% at 50% 48%,
+          rgba(0, 0, 0, 0.75) 20%,
+          rgba(0, 0, 0, 0.18) 100%
+        );
+      }
+
+      header,
+      main,
+      footer {
+        position: relative;
+        z-index: 2;
+      }
+
+      /* 右下 7 Colors 斜めカット白台形コーナー装飾（ホーム画面と統一） */
+      .lobby-corner-deco {
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        z-index: 25;
+        pointer-events: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 224px;
+        height: 44px;
+        padding-left: 24px;
+        background: rgba(255, 255, 255, 0.96);
+        clip-path: polygon(30px 0, 100% 0, 100% 100%, 0 100%);
+        filter: drop-shadow(0 -2px 10px rgba(11, 34, 57, 0.18));
+      }
+
+      .lobby-corner-bars {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      .lobby-corner-bars span {
+        display: block;
+        width: 11px;
+        height: 7px;
+        border-radius: 1px;
+        transform: skewX(-30deg);
+      }
+
+      @media (max-width: 760px) {
+        .lobby-corner-deco {
+          width: 168px;
+          height: 34px;
+          padding-left: 18px;
+          clip-path: polygon(22px 0, 100% 0, 100% 100%, 0 100%);
+        }
+        .lobby-corner-bars {
+          gap: 4px;
+        }
+        .lobby-corner-bars span {
+          width: 8px;
+          height: 6px;
+        }
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      /* ===== ヘッダー ===== */
+      .hero {
+        position: relative;
+        overflow: hidden;
+        padding: 44px 20px 34px;
+        text-align: center;
+        border-bottom: 1.5px solid rgba(255, 255, 255, 0.16);
+        background: rgba(11, 34, 57, 0.9);
+        backdrop-filter: blur(8px);
+        color: #ffffff;
+      }
+
+      .rainbow-bar {
+        height: 6px;
+        max-width: 320px;
+        margin: 0 auto 18px;
+        border-radius: 999px;
+        background: var(--rainbow);
+      }
+
+      .hero-badge {
+        display: inline-block;
+        padding: 4px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.14);
+        border: 1px solid rgba(125, 211, 252, 0.45);
+        color: #bae6fd;
+        font-size: 0.85rem;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+
+      .hero h1 {
+        font-size: clamp(1.7rem, 4vw, 2.5rem);
+        letter-spacing: 0.03em;
+        margin-bottom: 12px;
+        color: #ffffff;
+      }
+
+      .hero p {
+        max-width: 680px;
+        margin: 0 auto;
+        color: rgba(226, 232, 240, 0.92);
+        font-size: 1rem;
+      }
+
+      /* ===== ナビゲーション（目次） ===== */
+      .toc-wrap {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background:
+          radial-gradient(
+            ellipse 46% 36% at 84% 12%,
+            rgba(255, 255, 255, 0.72) 0%,
+            rgba(224, 244, 255, 0.25) 45%,
+            transparent 72%
+          ),
+          radial-gradient(
+            ellipse 42% 34% at 14% 78%,
+            rgba(255, 255, 255, 0.56) 0%,
+            rgba(186, 230, 253, 0.22) 48%,
+            transparent 74%
+          ),
+          radial-gradient(
+            ellipse 52% 38% at 78% 88%,
+            rgba(255, 255, 255, 0.65) 0%,
+            rgba(186, 230, 253, 0.2) 50%,
+            transparent 75%
+          ),
+          radial-gradient(
+            ellipse 36% 28% at 32% 18%,
+            rgba(186, 230, 253, 0.48) 0%,
+            transparent 68%
+          ),
+          linear-gradient(
+            128deg,
+            #0e7fd6 0%,
+            #2ca3f2 34%,
+            #65c6fb 56%,
+            #289ceb 82%,
+            #137bd1 100%
+          );
+        background-attachment: fixed;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+      }
+
+      .toc {
+        max-width: 1020px;
+        margin: 0 auto;
+        padding: 10px 16px;
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        scrollbar-width: thin;
+      }
+
+      .toc a {
+        flex: 0 0 auto;
+        padding: 6px 13px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.88);
+        border: 1px solid rgba(255, 255, 255, 0.95);
+        color: #0b2239;
+        font-size: 0.86rem;
+        font-weight: 700;
+        box-shadow: 0 2px 8px rgba(11, 34, 57, 0.12);
+        transition: all 0.15s ease;
+      }
+
+      .toc a:hover {
+        background: #ffffff;
+        border-color: #0284c7;
+        color: #0284c7;
+        text-decoration: none;
+      }
+
+      /* ===== メインコンテナ ===== */
+      .container {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 32px 20px 72px;
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+      }
+
+      section.card-section {
+        background: rgba(255, 255, 255, 0.96);
+        border: 1px solid rgba(255, 255, 255, 0.85);
+        border-radius: 18px;
+        padding: 28px 26px;
+        box-shadow: 0 10px 28px rgba(11, 34, 57, 0.14);
+        scroll-margin-top: 68px;
+      }
+
+      .sec-head {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .sec-num {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        background: var(--rainbow);
+        color: #ffffff;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+        font-weight: 900;
+        font-size: 1.05rem;
+        flex-shrink: 0;
+      }
+
+      .sec-head h2 {
+        font-size: 1.35rem;
+        line-height: 1.3;
+        color: var(--text-main);
+      }
+
+      .lead {
+        color: var(--text-sub);
+        margin-bottom: 18px;
+      }
+
+      /* ===== グリッドカード ===== */
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      @media (max-width: 760px) {
+        .grid-2,
+        .grid-3 {
+          grid-template-columns: 1fr;
+        }
+        section.card-section {
+          padding: 22px 16px;
+        }
+      }
+
+      .mini-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px 18px;
+      }
+
+      .mini-card h3 {
+        font-size: 1.04rem;
+        margin-bottom: 6px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--text-main);
+      }
+
+      .mini-card p {
+        font-size: 0.93rem;
+        color: var(--text-sub);
+      }
+
+      .tag {
+        display: inline-block;
+        padding: 2px 9px;
+        border-radius: 999px;
+        font-size: 0.76rem;
+        font-weight: 700;
+        background: #e0f2fe;
+        color: #0369a1;
+        border: 1px solid #bae6fd;
+      }
+
+      .tag.green {
+        background: #dcfce7;
+        color: #15803d;
+        border-color: #bbf7d0;
+      }
+
+      .tag.yellow {
+        background: #fef3c7;
+        color: #b45309;
+        border-color: #fde68a;
+      }
+
+      .tag.pink {
+        background: #ffe4e6;
+        color: #be123c;
+        border-color: #fecdd3;
+      }
+
+      /* ===== ステップリスト ===== */
+      .steps {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .steps li {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px 16px;
+        color: var(--text-sub);
+      }
+
+      .step-badge {
+        flex-shrink: 0;
+        padding: 3px 10px;
+        border-radius: 8px;
+        background: #0284c7;
+        color: #ffffff;
+        font-weight: 800;
+        font-size: 0.82rem;
+        margin-top: 2px;
+      }
+
+      .steps strong {
+        color: var(--text-main);
+      }
+
+      /* ===== ポイントボックス ===== */
+      .tip-box {
+        margin-top: 16px;
+        padding: 14px 18px;
+        border-radius: 12px;
+        background: #f0f9ff;
+        border: 1px solid #bae6fd;
+        border-left: 4px solid #0284c7;
+        color: var(--text-sub);
+        font-size: 0.94rem;
+      }
+
+      .tip-box.warn {
+        background: #fffbeb;
+        border-color: #fde68a;
+        border-left-color: #f59e0b;
+      }
+
+      .tip-box.win {
+        background: linear-gradient(
+          135deg,
+          #fff1f2 0%,
+          #f0f9ff 50%,
+          #faf5ff 100%
+        );
+        border: 1px solid #ddd6fe;
+        border-left: 5px solid #9333ea;
+      }
+
+      .tip-title {
+        font-weight: 800;
+        color: var(--text-main);
+        margin-bottom: 4px;
+      }
+
+      /* ===== 7色ドット ===== */
+      .seven-colors {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 10px;
+      }
+
+      .color-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 11px;
+        border-radius: 999px;
+        font-size: 0.84rem;
+        font-weight: 700;
+        color: #ffffff;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+      }
+
+      /* ===== フェイズの流れ ===== */
+      .phase-flow {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 14px;
+      }
+
+      .phase-item {
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px 18px;
+        position: relative;
+      }
+
+      .phase-head {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 8px;
+      }
+
+      .phase-name {
+        padding: 4px 12px;
+        border-radius: 8px;
+        font-weight: 800;
+        font-size: 0.9rem;
+        color: #ffffff;
+      }
+
+      .ph-start {
+        background: #0284c7;
+      }
+      .ph-main {
+        background: #16a34a;
+      }
+      .ph-action {
+        background: #e11d48;
+      }
+      .ph-set {
+        background: #d97706;
+      }
+      .ph-end {
+        background: #7c3aed;
+      }
+
+      .phase-item ul {
+        margin-left: 20px;
+        color: var(--text-sub);
+        font-size: 0.94rem;
+      }
+
+      .phase-item li + li {
+        margin-top: 4px;
+      }
+
+      /* ===== 盤面マップ図解 ===== */
+      .board-diagram {
+        display: grid;
+        grid-template-columns: 1fr 240px;
+        gap: 14px;
+        margin-top: 14px;
+      }
+
+      @media (max-width: 760px) {
+        .board-diagram {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .board-left {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .board-zone {
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 12px;
+      }
+
+      .board-zone.opp {
+        background: #fff1f2;
+        border-color: #fecdd3;
+      }
+
+      .board-zone.me {
+        background: #f0f9ff;
+        border-color: #bae6fd;
+      }
+
+      .board-zone-title {
+        font-size: 0.85rem;
+        font-weight: 800;
+        margin-bottom: 8px;
+        color: var(--text-main);
+      }
+
+      .board-slots {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+      }
+
+      .slot-box {
+        background: #ffffff;
+        border: 1px dashed var(--border-strong);
+        border-radius: 8px;
+        padding: 8px;
+        font-size: 0.8rem;
+        text-align: center;
+      }
+
+      .slot-box strong {
+        display: block;
+        color: var(--text-main);
+        font-size: 0.82rem;
+      }
+
+      .slot-box span {
+        color: var(--text-muted);
+        font-size: 0.76rem;
+      }
+
+      .center-bar-demo {
+        background: #e0f2fe;
+        border: 1px solid #7dd3fc;
+        border-radius: 10px;
+        padding: 10px 14px;
+        text-align: center;
+        font-size: 0.86rem;
+        font-weight: 700;
+        color: #0c4a6e;
+      }
+
+      .board-side {
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .side-box {
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+        font-size: 0.84rem;
+        color: var(--text-sub);
+      }
+
+      .side-box strong {
+        display: block;
+        color: var(--text-main);
+        margin-bottom: 3px;
+      }
+
+      /* ===== コード風ラベル ===== */
+      code {
+        background: #f1f5f9;
+        border: 1px solid var(--border-strong);
+        padding: 2px 7px;
+        border-radius: 6px;
+        font-family: Consolas, 'Courier New', monospace;
+        font-size: 0.9em;
+        color: #0369a1;
+      }
+
+      /* ===== Q&A アコーディオン ===== */
+      .faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      details.faq {
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px 16px;
+      }
+
+      details.faq summary {
+        cursor: pointer;
+        font-weight: 700;
+        color: var(--text-main);
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      details.faq summary::-webkit-details-marker {
+        display: none;
+      }
+
+      details.faq summary::after {
+        content: '＋';
+        color: var(--accent);
+        font-size: 1.15rem;
+        font-weight: 900;
+        flex-shrink: 0;
+      }
+
+      details.faq[open] summary::after {
+        content: '－';
+      }
+
+      details.faq .faq-body {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid var(--border);
+        color: var(--text-sub);
+        font-size: 0.94rem;
+      }
+
+      /* ===== フッター ===== */
+      footer {
+        text-align: center;
+        padding: 24px 16px 56px;
+        color: var(--text-muted);
+        font-size: 0.85rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.65);
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(8px);
+      }
+
+      .back-top {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 8px 18px;
+        border-radius: 999px;
+        background: #f8fafc;
+        border: 1px solid var(--border-strong);
+        color: var(--text-main);
+        font-weight: 700;
+      }
+
+      .back-top:hover {
+        background: var(--accent-soft);
+        border-color: #7dd3fc;
+        color: #0369a1;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body id="top">
+    <!-- ==================== ヘッダー ==================== -->
+    <header class="hero">
+      <div class="rainbow-bar"></div>
+      <div class="hero-badge">だれでもすぐわかる！かんたんガイド</div>
+      <h1>にじななシミュレーター 使い方ガイド</h1>
+      <p>
+        「NIJISANJI 7 Colors Card Game（にじなな）」をパソコンであそべるアプリの説明書です。<br />
+        はじめての人は、上から順番に読んでいけばすぐに対戦できるようになります！
+      </p>
+    </header>
+
+    <!-- ==================== 目次ナビ ==================== -->
+    <nav class="toc-wrap" aria-label="目次">
+      <div class="toc">
+        <a href="#about">1. できること</a>
+        <a href="#start">2. はじめ方</a>
+        <a href="#rules">3. 対戦の進め方</a>
+        <a href="#screen">4. 画面の見かた</a>
+        <a href="#deck">5. デッキを作る</a>
+        <a href="#online">6. 友だちと対戦</a>
+        <a href="#extra">7. 便利な機能</a>
+        <a href="#faq">8. 困ったときは</a>
+      </div>
+    </nav>
+
+    <main class="container">
+      <!-- ==================== 1. できること ==================== -->
+      <section class="card-section" id="about">
+        <div class="sec-head">
+          <span class="sec-num">1</span>
+          <h2>このアプリでできること</h2>
+        </div>
+        <p class="lead">
+          ホーム画面の右側にあるメニューから、あそびたいモードを選べます。まずは<strong>「CPU対戦」</strong>でルールに慣れるのがおすすめです！
+        </p>
+
+        <div class="grid-2">
+          <div class="mini-card">
+            <h3>🤖 CPU対戦 <span class="tag green">まずはコレ！</span></h3>
+            <p>
+              コンピュータ（自動AI）と1人ですぐに対戦できます。好きなデッキを選んで練習したり、作ったデッキの強さを試したりできます。
+            </p>
+          </div>
+
+          <div class="mini-card">
+            <h3>🌐 オンライン対戦 <span class="tag">友だちと</span></h3>
+            <p>
+              はなれた場所にいる友だちと対戦できます。相手の手札や裏向きのカードはちゃんと隠されるので、本物のカードと同じように遊べます。
+            </p>
+          </div>
+
+          <div class="mini-card">
+            <h3>🃏 デッキ編成 <span class="tag yellow">カスタマイズ</span></h3>
+            <p>
+              自分だけのオリジナルデッキ（50枚）を作れます。最初から入っているスターターデッキ4種類をもとに改造することもできます。
+            </p>
+          </div>
+
+          <div class="mini-card">
+            <h3>🎭 一人二役 / カード管理 <span class="tag pink">練習・上級</span></h3>
+            <p>
+              「一人二役」は先攻・後攻の両方を自分で動かしてコンボを研究できます。「カード管理」では最新の公式カードを追加したりできます。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 2. はじめ方 ==================== -->
+      <section class="card-section" id="start">
+        <div class="sec-head">
+          <span class="sec-num">2</span>
+          <h2>はじめ方（アプリの起動）</h2>
+        </div>
+        <p class="lead">
+          フォルダの中にある <code>start.bat</code> をダブルクリックするだけで起動できます。
+        </p>
+
+        <ol class="steps">
+          <li>
+            <span class="step-badge">STEP 1</span>
+            <div>
+              フォルダにある <code>start.bat</code> をダブルクリックします。黒い画面にメニューが出てきます。
+            </div>
+          </li>
+          <li>
+            <span class="step-badge">STEP 2</span>
+            <div>
+              <strong>ひとりで遊ぶとき</strong>は、そのまま <strong>Enterキー</strong>（または <code>1</code> を押してEnter）を押します。<br />
+              <strong>友だちとオンライン対戦するとき</strong>は、<code>2</code> を入力してEnterを押します。
+            </div>
+          </li>
+          <li>
+            <span class="step-badge">STEP 3</span>
+            <div>
+              少し待つと、自動でブラウザ（ChromeやEdgeなど）が開いてホーム画面が表示されます！
+            </div>
+          </li>
+        </ol>
+
+        <div class="tip-box">
+          <div class="tip-title">💡 名前を変えておこう！</div>
+          ホーム画面の右上にある<strong>「プレイヤー」</strong>と書かれたボタンをクリックすると、自分のニックネームに書きかえられます。オンライン対戦のときに相手へ表示される名前になります。
+        </div>
+
+        <div class="tip-box warn">
+          <div class="tip-title">⚠️ 黒い画面は閉じないで！</div>
+          起動中に出てくる黒い画面（サーバー）は、アプリを動かすためのエンジンです。遊んでいる間は閉じずに、最小化（➖ボタン）しておいてください。遊び終わったら閉じてOKです。
+        </div>
+      </section>
+
+      <!-- ==================== 3. 対戦の進め方 ==================== -->
+      <section class="card-section" id="rules">
+        <div class="sec-head">
+          <span class="sec-num">3</span>
+          <h2>対戦の進め方（基本ルールと操作）</h2>
+        </div>
+
+        <div class="tip-box win" style="margin-top: 0; margin-bottom: 18px">
+          <div class="tip-title">🏆 勝ち方（ゲームのゴール）</div>
+          相手の「カラーライン」のカードをめくって、自分の<strong>「にじエリア」に7色すべてを集めたら勝ち！</strong><br />
+          または、相手の山札（DECK）が0枚になってカードを引けなくなっても勝ちになります。
+          <div class="seven-colors">
+            <span class="color-pill" style="background: #ef4444">赤 (R)</span>
+            <span class="color-pill" style="background: #f97316">橙 (O)</span>
+            <span class="color-pill" style="background: #eab308">黄 (Y)</span>
+            <span class="color-pill" style="background: #22c55e">緑 (G)</span>
+            <span class="color-pill" style="background: #38bdf8">水 (B)</span>
+            <span class="color-pill" style="background: #2563eb">青 (I)</span>
+            <span class="color-pill" style="background: #a855f7">紫 (V)</span>
+          </div>
+        </div>
+
+        <h3 style="margin-bottom: 8px; font-size: 1.05rem">
+          ① 最初の手札チェック（マリガン）
+        </h3>
+        <p class="lead" style="margin-bottom: 16px">
+          対戦が始まると、<strong>先攻は5枚・後攻は7枚</strong>の手札が配られます。<br />
+          手札が気に入ったら<strong>「このままキープ」</strong>、引き直したいときは<strong>「全戻しして引き直す」</strong>を押します（引き直しは1回だけ！）。<br />
+          ※手札のカードをクリックすると大きく拡大して効果を読めます。
+        </p>
+
+        <h3 style="margin-bottom: 8px; font-size: 1.05rem">
+          ② 1ターンの流れ（5つのフェイズ）
+        </h3>
+        <p class="lead" style="margin-bottom: 8px">
+          自分のターンは、下の順番で進みます。やりたいことが終わったら、画面中央の<strong>「次のフェイズへ」</strong>ボタンを押して進みましょう。
+        </p>
+
+        <div class="phase-flow">
+          <div class="phase-item">
+            <div class="phase-head">
+              <span class="phase-name ph-start">1. スタートフェイズ</span>
+              <span class="tag">自動で進むよ</span>
+            </div>
+            <ul>
+              <li>ヨコ向きになっていた自分のカードが、すべて<strong>タテ向き</strong>に戻ります。</li>
+              <li>手札が<strong>5枚になるまで</strong>山札からカードを引きます（すでに5枚以上あるときは1枚だけ引きます）。</li>
+              <li>※先攻・後攻の<strong>1ターン目だけはスキップ</strong>されます。</li>
+            </ul>
+          </div>
+
+          <div class="phase-item">
+            <div class="phase-head">
+              <span class="phase-name ph-main">2. メインフェイズ</span>
+              <span class="tag green">カードを出す時間！</span>
+            </div>
+            <ul>
+              <li>
+                手札（またはセットエリア）から出したいカードをクリックします。
+              </li>
+              <li>
+                <strong>コストの払い方：</strong>カードの左上に書いてある<strong>「Lv.（レベル）」の数字ぶん</strong>だけ、自分の手札や場のカードをクリックして選びます（選んだカードはログ＝捨て札に行きます）。
+              </li>
+              <li>
+                数がそろったら、中央の<strong>「プレイ確定」</strong>ボタンを押すとカードが登場します！（Lv.0のカードはコストなしでそのまま出せます）
+              </li>
+              <li>
+                <strong>ライバー</strong>は場に最大5人まで、<strong>ステージ</strong>は1枚まで置けます。<strong>イベント</strong>は効果を使ってログに行きます。
+              </li>
+              <li>
+                場に出ているカードに<strong>「⚡ 起動」</strong>ボタンが出ているときは、クリックすると特別な能力を使えます。
+              </li>
+            </ul>
+          </div>
+
+          <div class="phase-item">
+            <div class="phase-head">
+              <span class="phase-name ph-action">3. アクションフェイズ</span>
+              <span class="tag pink">攻撃＆色あつめ！</span>
+            </div>
+            <ul>
+              <li>
+                ※<strong>先攻の1ターン目だけはスキップ</strong>されます（いきなり攻撃はできません）。
+              </li>
+              <li>
+                自分の場にいる<strong>タテ向きのライバー</strong>をクリックして選びます。選んだら、次の2つのどちらかを行えます（行動したライバーはヨコ向きになります）。
+              </li>
+              <li>
+                <strong>⚔️ アタック：</strong>相手の<strong>ヨコ向き</strong>ライバーをクリック！お互いのパワー（P）を比べて、こちらのパワーが同じか高ければ相手をログに送れます。
+              </li>
+              <li>
+                <strong>🌈 カラーコール：</strong>相手の右側にある<strong>「COLOR LINE」</strong>のカードを1枚クリック！めくった色が、選んだライバーの色と同じなら、自分の「にじエリア」にゲットできます！
+              </li>
+              <li>
+                <strong>🛡️ ブロックされたとき／するとき：</strong>相手に「ブロッカー」を持つカードがあると、防御するかどうか選ぶ画面が出ます。
+              </li>
+            </ul>
+          </div>
+
+          <div class="phase-item">
+            <div class="phase-head">
+              <span class="phase-name ph-set">4. セットフェイズ</span>
+              <span class="tag yellow">1枚だけ温存できる</span>
+            </div>
+            <ul>
+              <li>
+                手札から好きなカードを1枚クリックして、<strong>「SET AREA」</strong>に裏向きで置いておけます（置かなくてもOK）。
+              </li>
+              <li>
+                置いておいたカードは、次の自分のターンのメインフェイズに使えます。次のターンにたくさんカードを引きたいときに便利です！
+              </li>
+            </ul>
+          </div>
+
+          <div class="phase-item">
+            <div class="phase-head">
+              <span class="phase-name ph-end">5. エンドフェイズ</span>
+              <span class="tag">ターン交代</span>
+            </div>
+            <ul>
+              <li>
+                画面中央の<strong>「ターン終了」</strong>ボタンを押すと、相手のターンに交代します。
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 4. 画面の見かた ==================== -->
+      <section class="card-section" id="screen">
+        <div class="sec-head">
+          <span class="sec-num">4</span>
+          <h2>対戦画面の見かた</h2>
+        </div>
+        <p class="lead">
+          画面は「公式プレイシート」と同じならびになっています。どこに何があるかざっくり覚えておくと迷いません。
+        </p>
+
+        <div class="board-diagram">
+          <div class="board-left">
+            <div class="board-zone opp">
+              <div class="board-zone-title">🔺 相手のエリア（画面の上半分）</div>
+              <div class="board-slots">
+                <div class="slot-box">
+                  <strong>LOG / DECK</strong>
+                  <span>捨て札（クリックで閲覧）と山札</span>
+                </div>
+                <div class="slot-box">
+                  <strong>相手FIELD (5枠)</strong>
+                  <span>ヨコ向きならアタックできる</span>
+                </div>
+                <div class="slot-box">
+                  <strong>相手COLOR LINE</strong>
+                  <span>カラーコールでめくる場所</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="center-bar-demo">
+              ⏱️ 中央フェイズバー：今のターン数・フェイズ表示 ／ 「プレイ確定」「次のフェイズへ」「ターン終了」ボタン ／ BGMプレイヤー
+            </div>
+
+            <div class="board-zone me">
+              <div class="board-zone-title">🔻 自分のエリア（画面の下半分）</div>
+              <div class="board-slots">
+                <div class="slot-box">
+                  <strong>自分のCOLOR LINE</strong>
+                  <span>相手から狙われる7色</span>
+                </div>
+                <div class="slot-box">
+                  <strong>自分のFIELD (5枠)</strong>
+                  <span>ライバーを並べる場所</span>
+                </div>
+                <div class="slot-box">
+                  <strong>DECK / LOG</strong>
+                  <span>山札の残り枚数と捨て札</span>
+                </div>
+                <div class="slot-box">
+                  <strong>SET / CHANNEL / STAGE</strong>
+                  <span>温存カード・主役・ステージ</span>
+                </div>
+                <div class="slot-box">
+                  <strong>自分のNIJI AREA</strong>
+                  <span>集めた色（7色で勝利！）</span>
+                </div>
+                <div class="slot-box">
+                  <strong>手札（いちばん下）</strong>
+                  <span>クリックでプレイやセット</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="board-side">
+            <div class="board-zone-title" style="margin-bottom: 0">
+              📋 右サイドパネル
+            </div>
+            <div class="side-box">
+              <strong>🔍 カード詳細プレビュー</strong>
+              盤面や手札のカードをクリックすると、ここに大きく表示されます。<strong>この画像をもう1回クリックすると、さらにドアップで拡大</strong>できます（Escキーでも閉じられます）。
+            </div>
+            <div class="side-box">
+              <strong>📜 対戦ログ＆プレイ履歴</strong>
+              「すべて」と「🃏 プレイ履歴」のタブを切り替えられます。相手がどのカードを使ったか見返すのに便利です。
+            </div>
+            <div class="side-box">
+              <strong>🚪 ロビーへ / 降参</strong>
+              右上の赤いボタンから対戦を終わってホームに戻れます。
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 5. デッキを作る ==================== -->
+      <section class="card-section" id="deck">
+        <div class="sec-head">
+          <span class="sec-num">5</span>
+          <h2>オリジナルデッキを作ろう（デッキ編成）</h2>
+        </div>
+        <p class="lead">
+          ホーム画面の<strong>「デッキ編成」</strong>を押すと、自分だけのデッキを作れます。最初から入っている4つのスターターデッキ（月ノ美兎・葛葉・笹木咲・加賀美ハヤト）をコピーして少しだけ書きかえるのも簡単です！
+        </p>
+
+        <ol class="steps">
+          <li>
+            <span class="step-badge">ルール</span>
+            <div>
+              デッキは<strong>「チャンネルカード 1枚」＋「メインデッキ 50枚」</strong>で作ります。<br />
+              同じカードは基本<strong>4枚まで</strong>入れられます。チャンネルカードと同じクラス（ソル・ルナ・コメット・ステラ）のカードを中心に選びましょう。
+            </div>
+          </li>
+          <li>
+            <span class="step-badge">さがす</span>
+            <div>
+              検索ボックスや絞り込みボタンで、色・レベル・パワー・カードの種類ごとにカードを探せます。
+            </div>
+          </li>
+          <li>
+            <span class="step-badge">入れる</span>
+            <div>
+              カードの <code>+</code> / <code>-</code> ボタンで枚数を調整します。絵柄違い（パラレルなど）があるカードは、好きなイラストに変えることもできます。
+            </div>
+          </li>
+          <li>
+            <span class="step-badge">保存</span>
+            <div>
+              50枚そろったら、デッキ名をつけて<strong>保存</strong>します。保存したデッキは、CPU対戦やオンライン対戦のデッキ選択に「★」マーク付きで出てきます。
+            </div>
+          </li>
+        </ol>
+
+        <div class="tip-box">
+          <div class="tip-title">💡 デッキを友だちとシェアできる！</div>
+          デッキ編成の中のテキスト出力（デッキコード）機能を使うと、作ったデッキのレシピを文字でコピーできます。友だちに送って読み込んでもらえば、同じデッキをすぐ再現できます。
+        </div>
+      </section>
+
+      <!-- ==================== 6. 友だちとオンライン対戦 ==================== -->
+      <section class="card-section" id="online">
+        <div class="sec-head">
+          <span class="sec-num">6</span>
+          <h2>友だちとオンライン対戦する方法</h2>
+        </div>
+        <p class="lead">
+          2人のうち<strong>どちらか1人（ホスト役）</strong>がアプリを起動して、出てきたURLを友だちに送るだけで遊べます。友だち側はアプリをインストールしなくても、ブラウザだけで参加できます！
+        </p>
+
+        <ol class="steps">
+          <li>
+            <span class="step-badge">ホスト</span>
+            <div>
+              <code>start.bat</code> を開いて、<code>2</code> を入力してEnterを押します。
+            </div>
+          </li>
+          <li>
+            <span class="step-badge">URL共有</span>
+            <div>
+              黒い画面に <code>https://〇〇〇.trycloudflare.com</code> のようなURLが出てきます。これをコピーしてLINEやDiscordなどで友だちに送ります。
+            </div>
+          </li>
+          <li>
+            <span class="step-badge">入室</span>
+            <div>
+              2人とも画面から<strong>「オンライン対戦」</strong>を選び、使うデッキを決めて<strong>「マッチングに参加する」</strong>を押します。自動で同じルームに合流します！
+            </div>
+          </li>
+          <li>
+            <span class="step-badge">開始！</span>
+            <div>
+              ルームに2人そろったら、お互いに<strong>「準備完了にする」</strong>を押します。2人とも「準備OK」になると対戦スタートです！
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ==================== 7. そのほかの便利な機能 ==================== -->
+      <section class="card-section" id="extra">
+        <div class="sec-head">
+          <span class="sec-num">7</span>
+          <h2>そのほかの便利な機能</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="mini-card">
+            <h3>🎵 BGM＆効果音</h3>
+            <p>
+              画面上（対戦中は中央）のミニ音楽プレイヤーから音量を調整できます。なんと<strong>YouTubeのURL</strong>を貼り付けて、好きな曲をBGMとして流しながら遊ぶこともできます！
+            </p>
+          </div>
+
+          <div class="mini-card">
+            <h3>🎭 一人二役モード</h3>
+            <p>
+              先攻と後攻を両方自分で操作できます。対戦画面の中央にある<strong>「視点切替 (P1/P2)」</strong>ボタンを押すと、手札や盤面をひっくり返して確認できます。
+            </p>
+          </div>
+
+          <div class="mini-card">
+            <h3>🗂️ カード管理</h3>
+            <p>
+              ホーム画面の「カード管理」から、公式サイトの最新カードデータを取り込んだり、オリジナルカードを作ったりできます（上級者向けの機能です）。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 8. 困ったときは（Q&A） ==================== -->
+      <section class="card-section" id="faq">
+        <div class="sec-head">
+          <span class="sec-num">8</span>
+          <h2>困ったときの Q&amp;A</h2>
+        </div>
+        <p class="lead">
+          うまく動かないときや、ルールで迷ったときはここをクリックして見てね。
+        </p>
+
+        <div class="faq-list">
+          <details class="faq">
+            <summary>Q. 手札のカードをクリックしても出せない！どうして？</summary>
+            <div class="faq-body">
+              次の3つをチェックしてみてください。<br />
+              ① 今が<strong>「メインフェイズ」</strong>になっているか？（アクションフェイズなどでは出せません）<br />
+              ② カードの<strong>Lv.ぶんのコスト</strong>を払う手札・場のカードが足りているか？（コストを選んだあと、中央の「プレイ確定」ボタンを押すのを忘れずに！）<br />
+              ③ ライバーを出す場合、すでに自分の場に<strong>5人いっぱい</strong>並んでいないか？
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Q. 先攻の1ターン目に攻撃（アタック／カラーコール）ができない！</summary>
+            <div class="faq-body">
+              バグではなく、<strong>公式のルール</strong>です！先攻の1ターン目だけはアクションフェイズがスキップされます。メインフェイズでライバーを並べて準備をして、次のターンから攻めましょう。
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Q. カードの文字が小さくて読みにくい…</summary>
+            <div class="faq-body">
+              読みたいカードをクリックすると、右側のパネルに大きな画像と効果テキストが出ます。さらに<strong>右側のカード画像をもう1回クリック</strong>すると、画面いっぱいにドアップで拡大表示されます！
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Q. 「マッチングに参加する」ボタンが押せない（オフラインになっている）</summary>
+            <div class="faq-body">
+              画面右上の表示が「オフライン」になっているときは、裏で動くサーバーが止まっています。いったん黒い画面を閉じて、もう一度 <code>start.bat</code> から起動し直してみてください。
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Q. 相手のヨコ向きライバーじゃないとアタックできないの？</summary>
+            <div class="faq-body">
+              はい！アタックできるのは<strong>ヨコ向き</strong>になっている相手のライバーだけです。相手が全員タテ向きのときは、相手の<strong>「COLOR LINE」</strong>をクリックして<strong>カラーコール</strong>を狙いましょう！
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>NIJISANJI 7 Colors Card Game Simulator 使い方ガイド</div>
+      <a href="#top" class="back-top">▲ いちばん上にもどる</a>
+    </footer>
+
+    <!-- 右下 7 Colors コーナー装飾（ホーム画面と統一） -->
+    <div class="lobby-corner-deco" aria-hidden="true">
+      <div class="lobby-corner-bars">
+        <span style="background: #ef4444"></span>
+        <span style="background: #f97316"></span>
+        <span style="background: #facc15"></span>
+        <span style="background: #22c55e"></span>
+        <span style="background: #38bdf8"></span>
+        <span style="background: #2563eb"></span>
+        <span style="background: #a855f7"></span>
+      </div>
+    </div>
+  </body>
+</html>

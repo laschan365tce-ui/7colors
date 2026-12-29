@@ -1,0 +1,328 @@
+{
+  "default": [
+    {
+      "id": "custom-1795873702515",
+      "name": "月ノ美兎 デッキ (改)",
+      "channelId": "NJ-SD01-001",
+      "cards": [
+        {
+          "cardId": "NJ-BP01-016",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-SD01-009",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-SD01-006",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-SD01-002",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-SD01-008",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-006",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-007",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-SD01-010",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-008",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-SD01-012",
+          "count": 2
+        },
+        {
+          "cardId": "NJ-SD01-014",
+          "count": 2
+        },
+        {
+          "cardId": "NJ-BP01-030",
+          "count": 2
+        },
+        {
+          "cardId": "NJ-BP01-123",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-SD01-011",
+          "count": 2
+        },
+        {
+          "cardId": "NJ-BP01-021",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "user-1795876807935-9q87im": [
+    {
+      "id": "custom-1795955732235",
+      "name": "剣持",
+      "channelId": "NJ-BP01-001",
+      "cards": [
+        {
+          "cardId": "NJ-BP01-005",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-006",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-007",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-030",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-004",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-009",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-021",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-022",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-023",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-024",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-123",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-008",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-003",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "custom-1795877214212",
+      "name": "剣持",
+      "channelId": "NJ-BP01-001",
+      "cards": [
+        {
+          "cardId": "NJ-BP01-123",
+          "count": 1
+        },
+        {
+          "cardId": "NJ-BP01-005",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-006",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-007",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-008",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-030",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-003",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-021",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-023",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-015",
+          "count": 2
+        },
+        {
+          "cardId": "NJ-SD01-013",
+          "count": 2
+        },
+        {
+          "cardId": "NJ-SD01-002",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-004",
+          "count": 3
+        },
+        {
+          "cardId": "NJ-BP01-022",
+          "count": 3
+        },
+        {
+          "cardId": "NJ-BP01-024",
+          "count": 3
+        }
+      ],
+      "channelArtId": "NJ-BP01-001SS"
+    },
+    {
+      "id": "custom-1795950141757",
+      "name": "石神",
+      "channelId": "NJ-BP01-091",
+      "cards": [
+        {
+          "cardId": "NJ-BP01-096",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-101",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-106",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-119",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-097",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-103",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-107",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-098",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-104",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-108",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-099",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-105",
+          "count": 2
+        },
+        {
+          "cardId": "NJ-BP01-126",
+          "count": 1
+        },
+        {
+          "cardId": "NJ-BP01-109",
+          "count": 3
+        }
+      ]
+    }
+  ],
+  "user-1795876810451-d8ib4b": [
+    {
+      "id": "custom-1795876819689",
+      "name": "石神",
+      "channelId": "NJ-BP01-091",
+      "cards": [
+        {
+          "cardId": "NJ-BP01-096",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-097",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-099",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-098",
+          "count": 1
+        },
+        {
+          "cardId": "NJ-BP01-126",
+          "count": 1
+        },
+        {
+          "cardId": "NJ-BP01-101",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-103",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-104",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-107",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-108",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-BP01-119",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-SD04-015",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-SD04-008",
+          "count": 4
+        },
+        {
+          "cardId": "NJ-SD04-007",
+          "count": 4
+        }
+      ]
+    }
+  ]
+}

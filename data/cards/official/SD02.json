@@ -1,0 +1,1088 @@
+[
+  {
+    "cardNumber": "NJ-SD02-001",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "I",
+      "V"
+    ],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "【起動メイン】【ターン1回】自分のデッキの上から1枚をログに置く。\n【トリガー:I・V】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\n自分のデッキの上から1枚をログに置く。その後、自分のログが20枚以上の場合、相手のパワー4000以下のライバー1枚をログに置く。",
+    "illustrator": "さらちよみ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "trigger",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "color_control",
+          "removal"
+        ],
+        "triggerColors": [
+          "I",
+          "V"
+        ],
+        "condition": {
+          "kind": "log_count",
+          "owner": "self",
+          "op": ">=",
+          "value": 20
+        },
+        "actions": [
+          {
+            "type": "mill",
+            "target": "self",
+            "count": 1
+          },
+          {
+            "type": "mill",
+            "target": "self",
+            "count": 1
+          },
+          {
+            "type": "send_to_log",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "power",
+                  "op": "<=",
+                  "value": 4000
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-001",
+        "rarity": "CH",
+        "illustrator": "さらちよみ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-001S",
+        "rarity": "CH★",
+        "illustrator": "さらちよみ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-002",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 3000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "【ブロッカー】(相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする)",
+    "illustrator": "もったり",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [
+          "blocker"
+        ],
+        "categories": [
+          "orientation_control",
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-002",
+        "rarity": "N",
+        "illustrator": "もったり",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-002S",
+        "rarity": "N★",
+        "illustrator": "もったり",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-003",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "",
+    "illustrator": "熊田じゅにあ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-003",
+        "rarity": "N",
+        "illustrator": "熊田じゅにあ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-003S",
+        "rarity": "N★",
+        "illustrator": "熊田じゅにあ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-004",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "【登場時】このカード以外の自分のライバー1枚を選ぶ。このターン中、選んだカードのパワー+3000。選んだカードの元々のパワーが7000以上の場合、代わりに+5000。",
+    "illustrator": "しょ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod",
+          "defense"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 3000,
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-004",
+        "rarity": "N",
+        "illustrator": "しょ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-004S",
+        "rarity": "N★",
+        "illustrator": "しょ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-005",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 0,
+    "colors": [
+      "O",
+      "Y",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "【登場時】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。このターン中、このカードのパワーを公開したライバーのパワーの合計分+する。",
+    "illustrator": "ニジハヤシ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "power_mod"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-005",
+        "rarity": "SDR",
+        "illustrator": "ニジハヤシ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-005S",
+        "rarity": "SDR★",
+        "illustrator": "ニジハヤシ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD02-005SS",
+        "rarity": "SDR★★",
+        "illustrator": "ニジハヤシ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-006",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "エクス・アルビオ",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [],
+    "text": "■「エクス・アルビオ」以外の自分のライバーが攻撃された時、ヨコのこのカードをログに置いてもよい。こうした場合、このバトルを中止する。",
+    "illustrator": "もったり",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-006",
+        "rarity": "N",
+        "illustrator": "もったり",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-006S",
+        "rarity": "N★",
+        "illustrator": "もったり",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-007",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "エクス・アルビオ",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "O",
+      "G",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [],
+    "text": "【バトル勝利時】このカードでSPコールする。(SPコールは【ブロッカー】などで中止されない)",
+    "illustrator": "百田楼",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_battle_win",
+        "oncePerTurn": false,
+        "keywords": [
+          "sp_call"
+        ],
+        "categories": []
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-007",
+        "rarity": "N",
+        "illustrator": "百田楼",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-007S",
+        "rarity": "N★",
+        "illustrator": "百田楼",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-008",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "エクス・アルビオ",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "Y",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [],
+    "text": "",
+    "illustrator": "高山しのぶ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-008",
+        "rarity": "N",
+        "illustrator": "高山しのぶ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-008S",
+        "rarity": "N★",
+        "illustrator": "高山しのぶ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-009",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "エクス・アルビオ",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [],
+    "text": "■【バトル勝利時】【ターン1回】このカードが登場したターン中の場合、自分の手札1枚をログに置いてもよい。こうした場合、このカードをタテにする。",
+    "illustrator": "タカヤマ トシアキ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_battle_win",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "set_orientation",
+            "orientation": "vertical",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-009",
+        "rarity": "SDR",
+        "illustrator": "タカヤマ トシアキ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-009S",
+        "rarity": "SDR★",
+        "illustrator": "タカヤマ トシアキ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD02-009SS",
+        "rarity": "SDR★★",
+        "illustrator": "タカヤマ トシアキ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-010",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "【限定:同じ#】",
+    "illustrator": "イサム",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-010",
+        "rarity": "N",
+        "illustrator": "イサム",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-010S",
+        "rarity": "N★",
+        "illustrator": "イサム",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-011",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "■【相手のターン中】このカードがバトルによってログに置かれた時、自分のログのLv0の「葛葉」のライバー1枚を登場させる。",
+    "illustrator": "三上 憂",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-011",
+        "rarity": "N",
+        "illustrator": "三上 憂",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-011S",
+        "rarity": "N★",
+        "illustrator": "三上 憂",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-012",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "",
+    "illustrator": "巡",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-012",
+        "rarity": "N",
+        "illustrator": "巡",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-012S",
+        "rarity": "N★",
+        "illustrator": "巡",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-013",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "【登場時】自分のログが20枚以上の場合、このターン中、相手のライバー1枚のパワー-4000。その後、自分のログのLv2以下のライバー2枚までを好きな順番でデッキの下に置いてもよい。",
+    "illustrator": "マノ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "power_mod"
+        ],
+        "condition": {
+          "kind": "log_count",
+          "owner": "self",
+          "op": ">=",
+          "value": 20
+        },
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": -4000,
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-013",
+        "rarity": "SDR",
+        "illustrator": "マノ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-013S",
+        "rarity": "SDR★",
+        "illustrator": "マノ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD02-013SS",
+        "rarity": "SDR★★",
+        "illustrator": "マノ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-014",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "SDR",
+    "type": "EVENT",
+    "name": "遊戯開始",
+    "cardClass": "luna",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "相手のLv5以下のライバー1枚を選び、このターン中、パワー-10000。この効果で選んだカードのパワーが0以下になった場合、選んだカードをログに置く。",
+    "illustrator": "荒野",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": -10000,
+            "scope": "self"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-014",
+        "rarity": "SDR",
+        "illustrator": "荒野",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-014S",
+        "rarity": "SDR★",
+        "illustrator": "荒野",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD02-014SS",
+        "rarity": "SDR★★",
+        "illustrator": "荒野",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-015",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "SDR",
+    "type": "EVENT",
+    "name": "英雄の一撃",
+    "cardClass": "luna",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [],
+    "text": "■このターン中、相手のライバー1枚のパワー-3000。その後、自分のログのLv2以下の「エクス・アルビオ」のライバー1枚を登場させてもよい。",
+    "illustrator": "ニジハヤシ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "power_mod",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": -3000,
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-015",
+        "rarity": "SDR",
+        "illustrator": "ニジハヤシ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-015S",
+        "rarity": "SDR★",
+        "illustrator": "ニジハヤシ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD02-015SS",
+        "rarity": "SDR★★",
+        "illustrator": "ニジハヤシ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD02-016",
+    "setCode": "SD02",
+    "product": "SD02 スターターデッキ　葛葉",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "吸血鬼の夜",
+    "cardClass": "luna",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "【限定:同じ#】\n【起動メイン】【ターン1回】自分のデッキの上から1枚をこのカードの下に置く。その後、このカードの下のカードが3枚以上の場合、このカードとそれらを好きな順番でデッキの下に置き、自分のログのLv4以下の「葛葉」のライバー1枚を登場させる。",
+    "illustrator": "タカヤマ トシアキ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "log_recycle",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "summon_from_zone",
+            "zone": "deck",
+            "orientation": "vertical",
+            "optional": false,
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "log"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "name",
+                  "value": "葛葉"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 4
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD02-016",
+        "rarity": "N",
+        "illustrator": "タカヤマ トシアキ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD02-016S",
+        "rarity": "N★",
+        "illustrator": "タカヤマ トシアキ",
+        "product": "SD02 スターターデッキ　葛葉",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  }
+]

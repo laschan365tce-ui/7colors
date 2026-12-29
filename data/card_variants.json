@@ -1,0 +1,3497 @@
+{
+  "NJ-BP01-001": [
+    {
+      "managementNo": "NJ-BP01-001",
+      "rarity": "CH",
+      "illustrator": "スオウ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-001S",
+      "rarity": "CH★",
+      "illustrator": "スオウ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-001SS",
+      "rarity": "CH★★",
+      "illustrator": "ウミ乃",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-030": [
+    {
+      "managementNo": "NJ-BP01-030",
+      "rarity": "N",
+      "illustrator": "竹花ノート/ねづみどし/ほーじろ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-030S",
+      "rarity": "N★",
+      "illustrator": "竹花ノート/ねづみどし/ほーじろ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-004": [
+    {
+      "managementNo": "NJ-BP01-004",
+      "rarity": "N",
+      "illustrator": "竹花ノート",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-004S",
+      "rarity": "N★",
+      "illustrator": "竹花ノート",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-005": [
+    {
+      "managementNo": "NJ-BP01-005",
+      "rarity": "N",
+      "illustrator": "ほーじろ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-005S",
+      "rarity": "N★",
+      "illustrator": "ほーじろ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-022": [
+    {
+      "managementNo": "NJ-BP01-022",
+      "rarity": "N",
+      "illustrator": "ほーじろ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-022S",
+      "rarity": "N★",
+      "illustrator": "ほーじろ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-024": [
+    {
+      "managementNo": "NJ-BP01-024",
+      "rarity": "N",
+      "illustrator": "ねづみどし",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-024S",
+      "rarity": "N★",
+      "illustrator": "ねづみどし",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-008": [
+    {
+      "managementNo": "NJ-BP01-008",
+      "rarity": "SR",
+      "illustrator": "心⑩",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-008S",
+      "rarity": "SR★",
+      "illustrator": "内河",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-008SS",
+      "rarity": "SR★★",
+      "illustrator": "内河",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-003": [
+    {
+      "managementNo": "NJ-BP01-003",
+      "rarity": "R",
+      "illustrator": "すわだ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-003S",
+      "rarity": "R★",
+      "illustrator": "すわだ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-009": [
+    {
+      "managementNo": "NJ-BP01-009",
+      "rarity": "N",
+      "illustrator": "タカヤマ トシアキ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-009S",
+      "rarity": "N★",
+      "illustrator": "タカヤマ トシアキ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-021": [
+    {
+      "managementNo": "NJ-BP01-021",
+      "rarity": "R",
+      "illustrator": "soy太郎",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-021S",
+      "rarity": "R★",
+      "illustrator": "soy太郎",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-023": [
+    {
+      "managementNo": "NJ-BP01-023",
+      "rarity": "R",
+      "illustrator": "めばる",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-023S",
+      "rarity": "R★",
+      "illustrator": "めばる",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-006": [
+    {
+      "managementNo": "NJ-BP01-006",
+      "rarity": "N",
+      "illustrator": "むじ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-006S",
+      "rarity": "N★",
+      "illustrator": "むじ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-007": [
+    {
+      "managementNo": "NJ-BP01-007",
+      "rarity": "N",
+      "illustrator": "まっぷ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-007S",
+      "rarity": "N★",
+      "illustrator": "まっぷ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-016": [
+    {
+      "managementNo": "NJ-BP01-016",
+      "rarity": "SR",
+      "illustrator": "Kii",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-016S",
+      "rarity": "SR★",
+      "illustrator": "えすけー",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-016SS",
+      "rarity": "SR★★",
+      "illustrator": "えすけー",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-032": [
+    {
+      "managementNo": "NJ-BP01-032",
+      "rarity": "CH",
+      "illustrator": "ne-on",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-032S",
+      "rarity": "CH★",
+      "illustrator": "ne-on",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-032SS",
+      "rarity": "CH★★",
+      "illustrator": "ゲソきんぐ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-033": [
+    {
+      "managementNo": "NJ-BP01-033",
+      "rarity": "R",
+      "illustrator": "すなれ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-033S",
+      "rarity": "R★",
+      "illustrator": "すなれ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-041": [
+    {
+      "managementNo": "NJ-BP01-041",
+      "rarity": "N",
+      "illustrator": "喜ノ崎ユオ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-041S",
+      "rarity": "N★",
+      "illustrator": "喜ノ崎ユオ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-053": [
+    {
+      "managementNo": "NJ-BP01-053",
+      "rarity": "N",
+      "illustrator": "黒井ススム",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-053S",
+      "rarity": "N★",
+      "illustrator": "黒井ススム",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-055": [
+    {
+      "managementNo": "NJ-BP01-055",
+      "rarity": "N",
+      "illustrator": "夕子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-055S",
+      "rarity": "N★",
+      "illustrator": "夕子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-043": [
+    {
+      "managementNo": "NJ-BP01-043",
+      "rarity": "SR",
+      "illustrator": "ももしき",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-043S",
+      "rarity": "SR★",
+      "illustrator": "おおたけおかゆ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-043SS",
+      "rarity": "SR★★",
+      "illustrator": "おおたけおかゆ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-123": [
+    {
+      "managementNo": "NJ-BP01-123",
+      "rarity": "IO",
+      "illustrator": "501",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-123S",
+      "rarity": "IO★",
+      "illustrator": "501",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-034": [
+    {
+      "managementNo": "NJ-BP01-034",
+      "rarity": "N",
+      "illustrator": "chilcy",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-034S",
+      "rarity": "N★",
+      "illustrator": "chilcy",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-054": [
+    {
+      "managementNo": "NJ-BP01-054",
+      "rarity": "N",
+      "illustrator": "山本明慶",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-054S",
+      "rarity": "N★",
+      "illustrator": "山本明慶",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-059": [
+    {
+      "managementNo": "NJ-BP01-059",
+      "rarity": "N",
+      "illustrator": "おおたけおかゆ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-059S",
+      "rarity": "N★",
+      "illustrator": "おおたけおかゆ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-001": [
+    {
+      "managementNo": "NJ-SD01-001",
+      "rarity": "CH",
+      "illustrator": "ももしき",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-001S",
+      "rarity": "CH★",
+      "illustrator": "ももしき",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-002": [
+    {
+      "managementNo": "NJ-SD01-002",
+      "rarity": "N",
+      "illustrator": "★",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-002S",
+      "rarity": "N★",
+      "illustrator": "★",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-003": [
+    {
+      "managementNo": "NJ-SD01-003",
+      "rarity": "N",
+      "illustrator": "祀花よう子",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-003S",
+      "rarity": "N★",
+      "illustrator": "祀花よう子",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-004": [
+    {
+      "managementNo": "NJ-SD01-004",
+      "rarity": "SDR",
+      "illustrator": "竹花ノート",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-004S",
+      "rarity": "SDR★",
+      "illustrator": "竹花ノート",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD01-004SS",
+      "rarity": "SDR★★",
+      "illustrator": "竹花ノート",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-005": [
+    {
+      "managementNo": "NJ-SD01-005",
+      "rarity": "N",
+      "illustrator": "まっぷ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-005S",
+      "rarity": "N★",
+      "illustrator": "まっぷ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-006": [
+    {
+      "managementNo": "NJ-SD01-006",
+      "rarity": "N",
+      "illustrator": "さいね",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-006S",
+      "rarity": "N★",
+      "illustrator": "さいね",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-007": [
+    {
+      "managementNo": "NJ-SD01-007",
+      "rarity": "N",
+      "illustrator": "ひややっこ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-007S",
+      "rarity": "N★",
+      "illustrator": "ひややっこ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-008": [
+    {
+      "managementNo": "NJ-SD01-008",
+      "rarity": "N",
+      "illustrator": "すなれ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-008S",
+      "rarity": "N★",
+      "illustrator": "すなれ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-009": [
+    {
+      "managementNo": "NJ-SD01-009",
+      "rarity": "SDR",
+      "illustrator": "ねづみどし",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-009S",
+      "rarity": "SDR★",
+      "illustrator": "ねづみどし",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD01-009SS",
+      "rarity": "SDR★★",
+      "illustrator": "ねづみどし",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-010": [
+    {
+      "managementNo": "NJ-SD01-010",
+      "rarity": "N",
+      "illustrator": "haluaki",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-010S",
+      "rarity": "N★",
+      "illustrator": "haluaki",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-011": [
+    {
+      "managementNo": "NJ-SD01-011",
+      "rarity": "N",
+      "illustrator": "hiro",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-011S",
+      "rarity": "N★",
+      "illustrator": "hiro",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-012": [
+    {
+      "managementNo": "NJ-SD01-012",
+      "rarity": "N",
+      "illustrator": "しょ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-012S",
+      "rarity": "N★",
+      "illustrator": "しょ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-013": [
+    {
+      "managementNo": "NJ-SD01-013",
+      "rarity": "SDR",
+      "illustrator": "ねづみどし",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-013S",
+      "rarity": "SDR★",
+      "illustrator": "ねづみどし",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD01-013SS",
+      "rarity": "SDR★★",
+      "illustrator": "ねづみどし",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-014": [
+    {
+      "managementNo": "NJ-SD01-014",
+      "rarity": "N",
+      "illustrator": "鳴瀬ジュン",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-014S",
+      "rarity": "N★",
+      "illustrator": "鳴瀬ジュン",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-015": [
+    {
+      "managementNo": "NJ-SD01-015",
+      "rarity": "SDR",
+      "illustrator": "Dohyo",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-015S",
+      "rarity": "SDR★",
+      "illustrator": "Dohyo",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD01-015SS",
+      "rarity": "SDR★★",
+      "illustrator": "Dohyo",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD01-016": [
+    {
+      "managementNo": "NJ-SD01-016",
+      "rarity": "SDR",
+      "illustrator": "さくろ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD01-016S",
+      "rarity": "SDR★",
+      "illustrator": "さくろ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD01-016SS",
+      "rarity": "SDR★★",
+      "illustrator": "さくろ",
+      "product": "SD01 スターターデッキ　月ノ美兎",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-001": [
+    {
+      "managementNo": "NJ-SD02-001",
+      "rarity": "CH",
+      "illustrator": "さらちよみ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-001S",
+      "rarity": "CH★",
+      "illustrator": "さらちよみ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-002": [
+    {
+      "managementNo": "NJ-SD02-002",
+      "rarity": "N",
+      "illustrator": "もったり",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-002S",
+      "rarity": "N★",
+      "illustrator": "もったり",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-003": [
+    {
+      "managementNo": "NJ-SD02-003",
+      "rarity": "N",
+      "illustrator": "熊田じゅにあ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-003S",
+      "rarity": "N★",
+      "illustrator": "熊田じゅにあ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-004": [
+    {
+      "managementNo": "NJ-SD02-004",
+      "rarity": "N",
+      "illustrator": "しょ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-004S",
+      "rarity": "N★",
+      "illustrator": "しょ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-005": [
+    {
+      "managementNo": "NJ-SD02-005",
+      "rarity": "SDR",
+      "illustrator": "ニジハヤシ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-005S",
+      "rarity": "SDR★",
+      "illustrator": "ニジハヤシ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD02-005SS",
+      "rarity": "SDR★★",
+      "illustrator": "ニジハヤシ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-006": [
+    {
+      "managementNo": "NJ-SD02-006",
+      "rarity": "N",
+      "illustrator": "もったり",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-006S",
+      "rarity": "N★",
+      "illustrator": "もったり",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-007": [
+    {
+      "managementNo": "NJ-SD02-007",
+      "rarity": "N",
+      "illustrator": "百田楼",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-007S",
+      "rarity": "N★",
+      "illustrator": "百田楼",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-008": [
+    {
+      "managementNo": "NJ-SD02-008",
+      "rarity": "N",
+      "illustrator": "高山しのぶ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-008S",
+      "rarity": "N★",
+      "illustrator": "高山しのぶ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-009": [
+    {
+      "managementNo": "NJ-SD02-009",
+      "rarity": "SDR",
+      "illustrator": "タカヤマ トシアキ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-009S",
+      "rarity": "SDR★",
+      "illustrator": "タカヤマ トシアキ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD02-009SS",
+      "rarity": "SDR★★",
+      "illustrator": "タカヤマ トシアキ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-010": [
+    {
+      "managementNo": "NJ-SD02-010",
+      "rarity": "N",
+      "illustrator": "イサム",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-010S",
+      "rarity": "N★",
+      "illustrator": "イサム",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-011": [
+    {
+      "managementNo": "NJ-SD02-011",
+      "rarity": "N",
+      "illustrator": "三上 憂",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-011S",
+      "rarity": "N★",
+      "illustrator": "三上 憂",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-012": [
+    {
+      "managementNo": "NJ-SD02-012",
+      "rarity": "N",
+      "illustrator": "巡",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-012S",
+      "rarity": "N★",
+      "illustrator": "巡",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-013": [
+    {
+      "managementNo": "NJ-SD02-013",
+      "rarity": "SDR",
+      "illustrator": "マノ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-013S",
+      "rarity": "SDR★",
+      "illustrator": "マノ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD02-013SS",
+      "rarity": "SDR★★",
+      "illustrator": "マノ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-014": [
+    {
+      "managementNo": "NJ-SD02-014",
+      "rarity": "SDR",
+      "illustrator": "荒野",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-014S",
+      "rarity": "SDR★",
+      "illustrator": "荒野",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD02-014SS",
+      "rarity": "SDR★★",
+      "illustrator": "荒野",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-015": [
+    {
+      "managementNo": "NJ-SD02-015",
+      "rarity": "SDR",
+      "illustrator": "ニジハヤシ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-015S",
+      "rarity": "SDR★",
+      "illustrator": "ニジハヤシ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD02-015SS",
+      "rarity": "SDR★★",
+      "illustrator": "ニジハヤシ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD02-016": [
+    {
+      "managementNo": "NJ-SD02-016",
+      "rarity": "N",
+      "illustrator": "タカヤマ トシアキ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD02-016S",
+      "rarity": "N★",
+      "illustrator": "タカヤマ トシアキ",
+      "product": "SD02 スターターデッキ　葛葉",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-001": [
+    {
+      "managementNo": "NJ-SD03-001",
+      "rarity": "CH",
+      "illustrator": "あかびの",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-001S",
+      "rarity": "CH★",
+      "illustrator": "あかびの",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-002": [
+    {
+      "managementNo": "NJ-SD03-002",
+      "rarity": "N",
+      "illustrator": "さり",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-002S",
+      "rarity": "N★",
+      "illustrator": "さり",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-003": [
+    {
+      "managementNo": "NJ-SD03-003",
+      "rarity": "N",
+      "illustrator": "山本明慶",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-003S",
+      "rarity": "N★",
+      "illustrator": "山本明慶",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-004": [
+    {
+      "managementNo": "NJ-SD03-004",
+      "rarity": "N",
+      "illustrator": "芳月みちる",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-004S",
+      "rarity": "N★",
+      "illustrator": "芳月みちる",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-005": [
+    {
+      "managementNo": "NJ-SD03-005",
+      "rarity": "SDR",
+      "illustrator": "左近堂絵里",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-005S",
+      "rarity": "SDR★",
+      "illustrator": "左近堂絵里",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD03-005SS",
+      "rarity": "SDR★★",
+      "illustrator": "左近堂絵里",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-006": [
+    {
+      "managementNo": "NJ-SD03-006",
+      "rarity": "N",
+      "illustrator": "Ranha",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-006S",
+      "rarity": "N★",
+      "illustrator": "Ranha",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-007": [
+    {
+      "managementNo": "NJ-SD03-007",
+      "rarity": "N",
+      "illustrator": "タクワンコ",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-007S",
+      "rarity": "N★",
+      "illustrator": "タクワンコ",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-008": [
+    {
+      "managementNo": "NJ-SD03-008",
+      "rarity": "N",
+      "illustrator": "夕子",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-008S",
+      "rarity": "N★",
+      "illustrator": "夕子",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-009": [
+    {
+      "managementNo": "NJ-SD03-009",
+      "rarity": "SDR",
+      "illustrator": "Hitoto*",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-009S",
+      "rarity": "SDR★",
+      "illustrator": "Hitoto*",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD03-009SS",
+      "rarity": "SDR★★",
+      "illustrator": "Hitoto*",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-010": [
+    {
+      "managementNo": "NJ-SD03-010",
+      "rarity": "N",
+      "illustrator": "芳月みちる",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-010S",
+      "rarity": "N★",
+      "illustrator": "芳月みちる",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-011": [
+    {
+      "managementNo": "NJ-SD03-011",
+      "rarity": "N",
+      "illustrator": "あんのあーの",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-011S",
+      "rarity": "N★",
+      "illustrator": "あんのあーの",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-012": [
+    {
+      "managementNo": "NJ-SD03-012",
+      "rarity": "N",
+      "illustrator": "きばとり",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-012S",
+      "rarity": "N★",
+      "illustrator": "きばとり",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-013": [
+    {
+      "managementNo": "NJ-SD03-013",
+      "rarity": "SDR",
+      "illustrator": "るび様",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-013S",
+      "rarity": "SDR★",
+      "illustrator": "るび様",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD03-013SS",
+      "rarity": "SDR★★",
+      "illustrator": "るび様",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-014": [
+    {
+      "managementNo": "NJ-SD03-014",
+      "rarity": "SDR",
+      "illustrator": "ミーたろう",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-014S",
+      "rarity": "SDR★",
+      "illustrator": "ミーたろう",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD03-014SS",
+      "rarity": "SDR★★",
+      "illustrator": "ミーたろう",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-015": [
+    {
+      "managementNo": "NJ-SD03-015",
+      "rarity": "SDR",
+      "illustrator": "Ranha",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-015S",
+      "rarity": "SDR★",
+      "illustrator": "Ranha",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD03-015SS",
+      "rarity": "SDR★★",
+      "illustrator": "Ranha",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD03-016": [
+    {
+      "managementNo": "NJ-SD03-016",
+      "rarity": "N",
+      "illustrator": "Enn",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD03-016S",
+      "rarity": "N★",
+      "illustrator": "Enn",
+      "product": "SD03 スターターデッキ　笹木咲",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-001": [
+    {
+      "managementNo": "NJ-SD04-001",
+      "rarity": "CH",
+      "illustrator": "hncl",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-001S",
+      "rarity": "CH★",
+      "illustrator": "hncl",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-002": [
+    {
+      "managementNo": "NJ-SD04-002",
+      "rarity": "N",
+      "illustrator": "マノ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-002S",
+      "rarity": "N★",
+      "illustrator": "マノ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-003": [
+    {
+      "managementNo": "NJ-SD04-003",
+      "rarity": "N",
+      "illustrator": "タケバヤシ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-003S",
+      "rarity": "N★",
+      "illustrator": "タケバヤシ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-004": [
+    {
+      "managementNo": "NJ-SD04-004",
+      "rarity": "N",
+      "illustrator": "イサム",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-004S",
+      "rarity": "N★",
+      "illustrator": "イサム",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-005": [
+    {
+      "managementNo": "NJ-SD04-005",
+      "rarity": "SDR",
+      "illustrator": "小路さこ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-005S",
+      "rarity": "SDR★",
+      "illustrator": "小路さこ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD04-005SS",
+      "rarity": "SDR★★",
+      "illustrator": "小路さこ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-006": [
+    {
+      "managementNo": "NJ-SD04-006",
+      "rarity": "N",
+      "illustrator": "ナナシ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-006S",
+      "rarity": "N★",
+      "illustrator": "ナナシ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-007": [
+    {
+      "managementNo": "NJ-SD04-007",
+      "rarity": "N",
+      "illustrator": "ゲソきんぐ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-007S",
+      "rarity": "N★",
+      "illustrator": "ゲソきんぐ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-008": [
+    {
+      "managementNo": "NJ-SD04-008",
+      "rarity": "N",
+      "illustrator": "しょ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-008S",
+      "rarity": "N★",
+      "illustrator": "しょ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-009": [
+    {
+      "managementNo": "NJ-SD04-009",
+      "rarity": "SDR",
+      "illustrator": "mmu",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-009S",
+      "rarity": "SDR★",
+      "illustrator": "mmu",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD04-009SS",
+      "rarity": "SDR★★",
+      "illustrator": "mmu",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-010": [
+    {
+      "managementNo": "NJ-SD04-010",
+      "rarity": "N",
+      "illustrator": "あんのあーの",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-010S",
+      "rarity": "N★",
+      "illustrator": "あんのあーの",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-011": [
+    {
+      "managementNo": "NJ-SD04-011",
+      "rarity": "N",
+      "illustrator": "haluaki",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-011S",
+      "rarity": "N★",
+      "illustrator": "haluaki",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-012": [
+    {
+      "managementNo": "NJ-SD04-012",
+      "rarity": "N",
+      "illustrator": "Enn",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-012S",
+      "rarity": "N★",
+      "illustrator": "Enn",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-013": [
+    {
+      "managementNo": "NJ-SD04-013",
+      "rarity": "SDR",
+      "illustrator": "菊月",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-013S",
+      "rarity": "SDR★",
+      "illustrator": "菊月",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD04-013SS",
+      "rarity": "SDR★★",
+      "illustrator": "菊月",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-014": [
+    {
+      "managementNo": "NJ-SD04-014",
+      "rarity": "N",
+      "illustrator": "星月信乃",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-014S",
+      "rarity": "N★",
+      "illustrator": "星月信乃",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-015": [
+    {
+      "managementNo": "NJ-SD04-015",
+      "rarity": "SDR",
+      "illustrator": "つなかわ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-015S",
+      "rarity": "SDR★",
+      "illustrator": "つなかわ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD04-015SS",
+      "rarity": "SDR★★",
+      "illustrator": "つなかわ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD04-016": [
+    {
+      "managementNo": "NJ-SD04-016",
+      "rarity": "SDR",
+      "illustrator": "はなだ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-SD04-016S",
+      "rarity": "SDR★",
+      "illustrator": "はなだ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-SD04-016SS",
+      "rarity": "SDR★★",
+      "illustrator": "はなだ",
+      "product": "SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-035": [
+    {
+      "managementNo": "NJ-BP01-035",
+      "rarity": "SR",
+      "illustrator": "クロがねや",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-035S",
+      "rarity": "SR★",
+      "illustrator": "Genyaky",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-035SS",
+      "rarity": "SR★★",
+      "illustrator": "Genyaky",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-042": [
+    {
+      "managementNo": "NJ-BP01-042",
+      "rarity": "N",
+      "illustrator": "Ginlear",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-042S",
+      "rarity": "N★",
+      "illustrator": "Ginlear",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-044": [
+    {
+      "managementNo": "NJ-BP01-044",
+      "rarity": "N",
+      "illustrator": "Ranha",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-044S",
+      "rarity": "N★",
+      "illustrator": "Ranha",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-057": [
+    {
+      "managementNo": "NJ-BP01-057",
+      "rarity": "N",
+      "illustrator": "祷八",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-057S",
+      "rarity": "N★",
+      "illustrator": "祷八",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-061": [
+    {
+      "managementNo": "NJ-BP01-061",
+      "rarity": "CH",
+      "illustrator": "イサム",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-061S",
+      "rarity": "CH★",
+      "illustrator": "イサム",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-061SS",
+      "rarity": "CH★★",
+      "illustrator": "Re*non",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-089": [
+    {
+      "managementNo": "NJ-BP01-089",
+      "rarity": "N",
+      "illustrator": "巡",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-089S",
+      "rarity": "N★",
+      "illustrator": "巡",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-067": [
+    {
+      "managementNo": "NJ-BP01-067",
+      "rarity": "N",
+      "illustrator": "巡",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-067S",
+      "rarity": "N★",
+      "illustrator": "巡",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-070": [
+    {
+      "managementNo": "NJ-BP01-070",
+      "rarity": "N",
+      "illustrator": "まっぷ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-070S",
+      "rarity": "N★",
+      "illustrator": "まっぷ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-073": [
+    {
+      "managementNo": "NJ-BP01-073",
+      "rarity": "R",
+      "illustrator": "馬車馬よしかず",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-073S",
+      "rarity": "R★",
+      "illustrator": "馬車馬よしかず",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-076": [
+    {
+      "managementNo": "NJ-BP01-076",
+      "rarity": "N",
+      "illustrator": "むじ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-076S",
+      "rarity": "N★",
+      "illustrator": "むじ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-072": [
+    {
+      "managementNo": "NJ-BP01-072",
+      "rarity": "SR",
+      "illustrator": "軟骨",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-072S",
+      "rarity": "SR★",
+      "illustrator": "DSマイル",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-072SS",
+      "rarity": "SR★★",
+      "illustrator": "DSマイル",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-078": [
+    {
+      "managementNo": "NJ-BP01-078",
+      "rarity": "SR",
+      "illustrator": "ボダックス",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-078S",
+      "rarity": "SR★",
+      "illustrator": "501",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-078SS",
+      "rarity": "SR★★",
+      "illustrator": "501",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-068": [
+    {
+      "managementNo": "NJ-BP01-068",
+      "rarity": "SR",
+      "illustrator": "soy太郎",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-068S",
+      "rarity": "SR★",
+      "illustrator": "Re*non",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-068SS",
+      "rarity": "SR★★",
+      "illustrator": "Re*non",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-069": [
+    {
+      "managementNo": "NJ-BP01-069",
+      "rarity": "N",
+      "illustrator": "心⑩",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-069S",
+      "rarity": "N★",
+      "illustrator": "心⑩",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-071": [
+    {
+      "managementNo": "NJ-BP01-071",
+      "rarity": "N",
+      "illustrator": "ぴろぴろ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-071S",
+      "rarity": "N★",
+      "illustrator": "ぴろぴろ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-074": [
+    {
+      "managementNo": "NJ-BP01-074",
+      "rarity": "N",
+      "illustrator": "soy太郎",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-074S",
+      "rarity": "N★",
+      "illustrator": "soy太郎",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-075": [
+    {
+      "managementNo": "NJ-BP01-075",
+      "rarity": "N",
+      "illustrator": "ヨシヲサヤ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-075S",
+      "rarity": "N★",
+      "illustrator": "ヨシヲサヤ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-077": [
+    {
+      "managementNo": "NJ-BP01-077",
+      "rarity": "N",
+      "illustrator": "もったり",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-077S",
+      "rarity": "N★",
+      "illustrator": "もったり",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-087": [
+    {
+      "managementNo": "NJ-BP01-087",
+      "rarity": "N",
+      "illustrator": "ORSO inc.",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-087S",
+      "rarity": "N★",
+      "illustrator": "ORSO inc.",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-SD-C01": [
+    {
+      "managementNo": "NJ-SD-C01",
+      "rarity": "C",
+      "illustrator": null,
+      "product": "SD01 スターターデッキ　月ノ美兎 / SD02 スターターデッキ　葛葉 / SD03 スターターデッキ　笹木咲 / SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    }
+  ],
+  "NJ-SD-C02": [
+    {
+      "managementNo": "NJ-SD-C02",
+      "rarity": "C",
+      "illustrator": null,
+      "product": "SD01 スターターデッキ　月ノ美兎 / SD02 スターターデッキ　葛葉 / SD03 スターターデッキ　笹木咲 / SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    }
+  ],
+  "NJ-SD-C03": [
+    {
+      "managementNo": "NJ-SD-C03",
+      "rarity": "C",
+      "illustrator": null,
+      "product": "SD01 スターターデッキ　月ノ美兎 / SD02 スターターデッキ　葛葉 / SD03 スターターデッキ　笹木咲 / SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    }
+  ],
+  "NJ-SD-C04": [
+    {
+      "managementNo": "NJ-SD-C04",
+      "rarity": "C",
+      "illustrator": null,
+      "product": "SD01 スターターデッキ　月ノ美兎 / SD02 スターターデッキ　葛葉 / SD03 スターターデッキ　笹木咲 / SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    }
+  ],
+  "NJ-SD-C05": [
+    {
+      "managementNo": "NJ-SD-C05",
+      "rarity": "C",
+      "illustrator": null,
+      "product": "SD01 スターターデッキ　月ノ美兎 / SD02 スターターデッキ　葛葉 / SD03 スターターデッキ　笹木咲 / SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    }
+  ],
+  "NJ-SD-C06": [
+    {
+      "managementNo": "NJ-SD-C06",
+      "rarity": "C",
+      "illustrator": null,
+      "product": "SD01 スターターデッキ　月ノ美兎 / SD02 スターターデッキ　葛葉 / SD03 スターターデッキ　笹木咲 / SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    }
+  ],
+  "NJ-SD-C07": [
+    {
+      "managementNo": "NJ-SD-C07",
+      "rarity": "C",
+      "illustrator": null,
+      "product": "SD01 スターターデッキ　月ノ美兎 / SD02 スターターデッキ　葛葉 / SD03 スターターデッキ　笹木咲 / SD04 スターターデッキ　加賀美ハヤト",
+      "isDefault": true
+    }
+  ],
+  "NJ-BP01-091": [
+    {
+      "managementNo": "NJ-BP01-091",
+      "rarity": "CH",
+      "illustrator": "SuNa",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-091S",
+      "rarity": "CH★",
+      "illustrator": "SuNa",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-091SS",
+      "rarity": "CH★★",
+      "illustrator": "国府田ハヤト",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-119": [
+    {
+      "managementNo": "NJ-BP01-119",
+      "rarity": "N",
+      "illustrator": "ORSO inc.",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-119S",
+      "rarity": "N★",
+      "illustrator": "ORSO inc.",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-097": [
+    {
+      "managementNo": "NJ-BP01-097",
+      "rarity": "R",
+      "illustrator": "あみゆー",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-097S",
+      "rarity": "R★",
+      "illustrator": "あみゆー",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-103": [
+    {
+      "managementNo": "NJ-BP01-103",
+      "rarity": "R",
+      "illustrator": "あみゆー",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-103S",
+      "rarity": "R★",
+      "illustrator": "あみゆー",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-107": [
+    {
+      "managementNo": "NJ-BP01-107",
+      "rarity": "R",
+      "illustrator": "あみゆー",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-107S",
+      "rarity": "R★",
+      "illustrator": "あみゆー",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-104": [
+    {
+      "managementNo": "NJ-BP01-104",
+      "rarity": "SR",
+      "illustrator": "ドルストイ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-104S",
+      "rarity": "SR★",
+      "illustrator": "三守なかば",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-104SS",
+      "rarity": "SR★★",
+      "illustrator": "三守なかば",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-096": [
+    {
+      "managementNo": "NJ-BP01-096",
+      "rarity": "N",
+      "illustrator": "chilcy",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-096S",
+      "rarity": "N★",
+      "illustrator": "chilcy",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-098": [
+    {
+      "managementNo": "NJ-BP01-098",
+      "rarity": "N",
+      "illustrator": "とり餡子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-098S",
+      "rarity": "N★",
+      "illustrator": "とり餡子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-101": [
+    {
+      "managementNo": "NJ-BP01-101",
+      "rarity": "N",
+      "illustrator": "芳月みちる",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-101S",
+      "rarity": "N★",
+      "illustrator": "芳月みちる",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-105": [
+    {
+      "managementNo": "NJ-BP01-105",
+      "rarity": "N",
+      "illustrator": "ナナシ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-105S",
+      "rarity": "N★",
+      "illustrator": "ナナシ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-108": [
+    {
+      "managementNo": "NJ-BP01-108",
+      "rarity": "SR",
+      "illustrator": "いちかわはる",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-108S",
+      "rarity": "SR★",
+      "illustrator": "緜",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-108SS",
+      "rarity": "SR★★",
+      "illustrator": "緜",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-099": [
+    {
+      "managementNo": "NJ-BP01-099",
+      "rarity": "N",
+      "illustrator": "巻羊",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-099S",
+      "rarity": "N★",
+      "illustrator": "巻羊",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-102": [
+    {
+      "managementNo": "NJ-BP01-102",
+      "rarity": "N",
+      "illustrator": "とり餡子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-102S",
+      "rarity": "N★",
+      "illustrator": "とり餡子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-106": [
+    {
+      "managementNo": "NJ-BP01-106",
+      "rarity": "N",
+      "illustrator": "喜ノ崎ユオ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-106S",
+      "rarity": "N★",
+      "illustrator": "喜ノ崎ユオ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-126": [
+    {
+      "managementNo": "NJ-BP01-126",
+      "rarity": "IO",
+      "illustrator": "ne-on",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-126S",
+      "rarity": "IO★",
+      "illustrator": "ne-on",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-002": [
+    {
+      "managementNo": "NJ-BP01-002",
+      "rarity": "CH",
+      "illustrator": "TAPI岡",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-002S",
+      "rarity": "CH★",
+      "illustrator": "TAPI岡",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-002SS",
+      "rarity": "CH★★",
+      "illustrator": "巻羊",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-013": [
+    {
+      "managementNo": "NJ-BP01-013",
+      "rarity": "N",
+      "illustrator": "タクワンコ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-013S",
+      "rarity": "N★",
+      "illustrator": "タクワンコ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-017": [
+    {
+      "managementNo": "NJ-BP01-017",
+      "rarity": "N",
+      "illustrator": ".suke",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-017S",
+      "rarity": "N★",
+      "illustrator": ".suke",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-015": [
+    {
+      "managementNo": "NJ-BP01-015",
+      "rarity": "SR",
+      "illustrator": "おしぷ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-015S",
+      "rarity": "SR★",
+      "illustrator": "中村エイト",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-015SS",
+      "rarity": "SR★★",
+      "illustrator": "中村エイト",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-019": [
+    {
+      "managementNo": "NJ-BP01-019",
+      "rarity": "SR",
+      "illustrator": "おしぷ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-019S",
+      "rarity": "SR★",
+      "illustrator": "おしぷ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-019SS",
+      "rarity": "SR★★",
+      "illustrator": "おしぷ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-028": [
+    {
+      "managementNo": "NJ-BP01-028",
+      "rarity": "R",
+      "illustrator": "トナミカンジ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-028S",
+      "rarity": "R★",
+      "illustrator": "トナミカンジ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-025": [
+    {
+      "managementNo": "NJ-BP01-025",
+      "rarity": "N",
+      "illustrator": "REO",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-025S",
+      "rarity": "N★",
+      "illustrator": "REO",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-026": [
+    {
+      "managementNo": "NJ-BP01-026",
+      "rarity": "R",
+      "illustrator": "もったり",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-026S",
+      "rarity": "R★",
+      "illustrator": "もったり",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-027": [
+    {
+      "managementNo": "NJ-BP01-027",
+      "rarity": "N",
+      "illustrator": "縫典",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-027S",
+      "rarity": "N★",
+      "illustrator": "縫典",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-014": [
+    {
+      "managementNo": "NJ-BP01-014",
+      "rarity": "N",
+      "illustrator": "国府田ハヤト",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-014S",
+      "rarity": "N★",
+      "illustrator": "国府田ハヤト",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-018": [
+    {
+      "managementNo": "NJ-BP01-018",
+      "rarity": "N",
+      "illustrator": "塗壁",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-018S",
+      "rarity": "N★",
+      "illustrator": "塗壁",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-029": [
+    {
+      "managementNo": "NJ-BP01-029",
+      "rarity": "N",
+      "illustrator": "黒井ススム",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-029S",
+      "rarity": "N★",
+      "illustrator": "黒井ススム",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-012": [
+    {
+      "managementNo": "NJ-BP01-012",
+      "rarity": "R",
+      "illustrator": "ひと和",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-012S",
+      "rarity": "R★",
+      "illustrator": "ひと和",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-031": [
+    {
+      "managementNo": "NJ-BP01-031",
+      "rarity": "CH",
+      "illustrator": "わいあっと",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-031S",
+      "rarity": "CH★",
+      "illustrator": "わいあっと",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-031SS",
+      "rarity": "CH★★",
+      "illustrator": "犬月煙",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-060": [
+    {
+      "managementNo": "NJ-BP01-060",
+      "rarity": "N",
+      "illustrator": "mowa",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-060S",
+      "rarity": "N★",
+      "illustrator": "mowa",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-038": [
+    {
+      "managementNo": "NJ-BP01-038",
+      "rarity": "R",
+      "illustrator": "犬月煙",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-038S",
+      "rarity": "R★",
+      "illustrator": "犬月煙",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-048": [
+    {
+      "managementNo": "NJ-BP01-048",
+      "rarity": "R",
+      "illustrator": "さいのすけ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-048S",
+      "rarity": "R★",
+      "illustrator": "さいのすけ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-052": [
+    {
+      "managementNo": "NJ-BP01-052",
+      "rarity": "R",
+      "illustrator": "HICO",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-052S",
+      "rarity": "R★",
+      "illustrator": "HICO",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-058": [
+    {
+      "managementNo": "NJ-BP01-058",
+      "rarity": "N",
+      "illustrator": "umio",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-058S",
+      "rarity": "N★",
+      "illustrator": "umio",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-039": [
+    {
+      "managementNo": "NJ-BP01-039",
+      "rarity": "SR",
+      "illustrator": "マノ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-039S",
+      "rarity": "SR★",
+      "illustrator": "en",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-039SS",
+      "rarity": "SR★★",
+      "illustrator": "en",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-036": [
+    {
+      "managementNo": "NJ-BP01-036",
+      "rarity": "N",
+      "illustrator": "モサコ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-036S",
+      "rarity": "N★",
+      "illustrator": "モサコ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-037": [
+    {
+      "managementNo": "NJ-BP01-037",
+      "rarity": "N",
+      "illustrator": "夕城",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-037S",
+      "rarity": "N★",
+      "illustrator": "夕城",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-047": [
+    {
+      "managementNo": "NJ-BP01-047",
+      "rarity": "N",
+      "illustrator": "ぶい",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-047S",
+      "rarity": "N★",
+      "illustrator": "ぶい",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-051": [
+    {
+      "managementNo": "NJ-BP01-051",
+      "rarity": "N",
+      "illustrator": "海原カイロ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-051S",
+      "rarity": "N★",
+      "illustrator": "海原カイロ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-056": [
+    {
+      "managementNo": "NJ-BP01-056",
+      "rarity": "N",
+      "illustrator": "SENNSU",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-056S",
+      "rarity": "N★",
+      "illustrator": "SENNSU",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-040": [
+    {
+      "managementNo": "NJ-BP01-040",
+      "rarity": "SR",
+      "illustrator": "P-POCO",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-040S",
+      "rarity": "SR★",
+      "illustrator": "狂zip",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-040SS",
+      "rarity": "SR★★",
+      "illustrator": "狂zip",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-045": [
+    {
+      "managementNo": "NJ-BP01-045",
+      "rarity": "R",
+      "illustrator": "西沢5㍉",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-045S",
+      "rarity": "R★",
+      "illustrator": "西沢5㍉",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-046": [
+    {
+      "managementNo": "NJ-BP01-046",
+      "rarity": "N",
+      "illustrator": "もったり",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-046S",
+      "rarity": "N★",
+      "illustrator": "もったり",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-049": [
+    {
+      "managementNo": "NJ-BP01-049",
+      "rarity": "R",
+      "illustrator": "ジワタネホ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-049S",
+      "rarity": "R★",
+      "illustrator": "ジワタネホ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-050": [
+    {
+      "managementNo": "NJ-BP01-050",
+      "rarity": "N",
+      "illustrator": "キリタチ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-050S",
+      "rarity": "N★",
+      "illustrator": "キリタチ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-124": [
+    {
+      "managementNo": "NJ-BP01-124",
+      "rarity": "IO",
+      "illustrator": "小路さこ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-124S",
+      "rarity": "IO★",
+      "illustrator": "小路さこ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-062": [
+    {
+      "managementNo": "NJ-BP01-062",
+      "rarity": "CH",
+      "illustrator": "美和野らぐ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-062S",
+      "rarity": "CH★",
+      "illustrator": "美和野らぐ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-062SS",
+      "rarity": "CH★★",
+      "illustrator": "藤ちょこ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-082": [
+    {
+      "managementNo": "NJ-BP01-082",
+      "rarity": "N",
+      "illustrator": "さいね",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-082S",
+      "rarity": "N★",
+      "illustrator": "さいね",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-083": [
+    {
+      "managementNo": "NJ-BP01-083",
+      "rarity": "N",
+      "illustrator": "mowa",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-083S",
+      "rarity": "N★",
+      "illustrator": "mowa",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-084": [
+    {
+      "managementNo": "NJ-BP01-084",
+      "rarity": "N",
+      "illustrator": "柚葉わさ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-084S",
+      "rarity": "N★",
+      "illustrator": "柚葉わさ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-088": [
+    {
+      "managementNo": "NJ-BP01-088",
+      "rarity": "R",
+      "illustrator": "umio",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-088S",
+      "rarity": "R★",
+      "illustrator": "umio",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-090": [
+    {
+      "managementNo": "NJ-BP01-090",
+      "rarity": "N",
+      "illustrator": "つなかわ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-090S",
+      "rarity": "N★",
+      "illustrator": "つなかわ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-085": [
+    {
+      "managementNo": "NJ-BP01-085",
+      "rarity": "SR",
+      "illustrator": "Hitoto*",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-085S",
+      "rarity": "SR★",
+      "illustrator": "さいね",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-085SS",
+      "rarity": "SR★★",
+      "illustrator": "さいね",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-125": [
+    {
+      "managementNo": "NJ-BP01-125",
+      "rarity": "IO",
+      "illustrator": "いちかわはる",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-125S",
+      "rarity": "IO★",
+      "illustrator": "いちかわはる",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-063": [
+    {
+      "managementNo": "NJ-BP01-063",
+      "rarity": "R",
+      "illustrator": "西花えま",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-063S",
+      "rarity": "R★",
+      "illustrator": "西花えま",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-079": [
+    {
+      "managementNo": "NJ-BP01-079",
+      "rarity": "R",
+      "illustrator": "西花えま",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-079S",
+      "rarity": "R★",
+      "illustrator": "西花えま",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-086": [
+    {
+      "managementNo": "NJ-BP01-086",
+      "rarity": "N",
+      "illustrator": "西花えま",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-086S",
+      "rarity": "N★",
+      "illustrator": "西花えま",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-064": [
+    {
+      "managementNo": "NJ-BP01-064",
+      "rarity": "N",
+      "illustrator": "三瀬ゆづき",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-064S",
+      "rarity": "N★",
+      "illustrator": "三瀬ゆづき",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-065": [
+    {
+      "managementNo": "NJ-BP01-065",
+      "rarity": "N",
+      "illustrator": "祷八",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-065S",
+      "rarity": "N★",
+      "illustrator": "祷八",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-080": [
+    {
+      "managementNo": "NJ-BP01-080",
+      "rarity": "N",
+      "illustrator": "三瀬ゆづき",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-080S",
+      "rarity": "N★",
+      "illustrator": "三瀬ゆづき",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-081": [
+    {
+      "managementNo": "NJ-BP01-081",
+      "rarity": "N",
+      "illustrator": "ラムベ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-081S",
+      "rarity": "N★",
+      "illustrator": "ラムベ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-066": [
+    {
+      "managementNo": "NJ-BP01-066",
+      "rarity": "SR",
+      "illustrator": "さまてる",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-066S",
+      "rarity": "SR★",
+      "illustrator": "ne-on",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-066SS",
+      "rarity": "SR★★",
+      "illustrator": "ne-on",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-092": [
+    {
+      "managementNo": "NJ-BP01-092",
+      "rarity": "CH",
+      "illustrator": "鳴鹿",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-092S",
+      "rarity": "CH★",
+      "illustrator": "鳴鹿",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-092SS",
+      "rarity": "CH★★",
+      "illustrator": "パセリ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-109": [
+    {
+      "managementNo": "NJ-BP01-109",
+      "rarity": "N",
+      "illustrator": "ゆずしお",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-109S",
+      "rarity": "N★",
+      "illustrator": "ゆずしお",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-114": [
+    {
+      "managementNo": "NJ-BP01-114",
+      "rarity": "N",
+      "illustrator": "すなれ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-114S",
+      "rarity": "N★",
+      "illustrator": "すなれ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-120": [
+    {
+      "managementNo": "NJ-BP01-120",
+      "rarity": "N",
+      "illustrator": "茶椿",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-120S",
+      "rarity": "N★",
+      "illustrator": "茶椿",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-122": [
+    {
+      "managementNo": "NJ-BP01-122",
+      "rarity": "CH",
+      "illustrator": "yu-ri",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-122S",
+      "rarity": "CH★",
+      "illustrator": "yu-ri",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-122SS",
+      "rarity": "CH★★",
+      "illustrator": "雨傘ゆん",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-115": [
+    {
+      "managementNo": "NJ-BP01-115",
+      "rarity": "SR",
+      "illustrator": "yu-ri",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-115S",
+      "rarity": "SR★",
+      "illustrator": "しんいし智歩",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-115SS",
+      "rarity": "SR★★",
+      "illustrator": "しんいし智歩",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-100": [
+    {
+      "managementNo": "NJ-BP01-100",
+      "rarity": "R",
+      "illustrator": "荒野",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-100S",
+      "rarity": "R★",
+      "illustrator": "荒野",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-116": [
+    {
+      "managementNo": "NJ-BP01-116",
+      "rarity": "N",
+      "illustrator": "つなかわ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-116S",
+      "rarity": "N★",
+      "illustrator": "つなかわ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-117": [
+    {
+      "managementNo": "NJ-BP01-117",
+      "rarity": "N",
+      "illustrator": "東子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-117S",
+      "rarity": "N★",
+      "illustrator": "東子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-095": [
+    {
+      "managementNo": "NJ-BP01-095",
+      "rarity": "SR",
+      "illustrator": "中村エイト",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-095S",
+      "rarity": "SR★",
+      "illustrator": "さとうぽて",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-095SS",
+      "rarity": "SR★★",
+      "illustrator": "さとうぽて",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-093": [
+    {
+      "managementNo": "NJ-BP01-093",
+      "rarity": "N",
+      "illustrator": "ɐuɐu",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-093S",
+      "rarity": "N★",
+      "illustrator": "ɐuɐu",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-094": [
+    {
+      "managementNo": "NJ-BP01-094",
+      "rarity": "N",
+      "illustrator": "ミーたろう",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-094S",
+      "rarity": "N★",
+      "illustrator": "ミーたろう",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-110": [
+    {
+      "managementNo": "NJ-BP01-110",
+      "rarity": "R",
+      "illustrator": "むぎちゃ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-110S",
+      "rarity": "R★",
+      "illustrator": "むぎちゃ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-111": [
+    {
+      "managementNo": "NJ-BP01-111",
+      "rarity": "N",
+      "illustrator": "つのしまくじら",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-111S",
+      "rarity": "N★",
+      "illustrator": "つのしまくじら",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-118": [
+    {
+      "managementNo": "NJ-BP01-118",
+      "rarity": "N",
+      "illustrator": "mowa",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-118S",
+      "rarity": "N★",
+      "illustrator": "mowa",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-121": [
+    {
+      "managementNo": "NJ-BP01-121",
+      "rarity": "CH",
+      "illustrator": "Inooka",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-121S",
+      "rarity": "CH★",
+      "illustrator": "Inooka",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    },
+    {
+      "managementNo": "NJ-BP01-121SS",
+      "rarity": "CH★★",
+      "illustrator": null,
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-020": [
+    {
+      "managementNo": "NJ-BP01-020",
+      "rarity": "N",
+      "illustrator": "SOWAO。",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-020S",
+      "rarity": "N★",
+      "illustrator": "SOWAO。",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-112": [
+    {
+      "managementNo": "NJ-BP01-112",
+      "rarity": "R",
+      "illustrator": "もきゅ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-112S",
+      "rarity": "R★",
+      "illustrator": "もきゅ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-113": [
+    {
+      "managementNo": "NJ-BP01-113",
+      "rarity": "N",
+      "illustrator": "夕子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-113S",
+      "rarity": "N★",
+      "illustrator": "夕子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-010": [
+    {
+      "managementNo": "NJ-BP01-010",
+      "rarity": "N",
+      "illustrator": "ゆっ子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-010S",
+      "rarity": "N★",
+      "illustrator": "ゆっ子",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-011": [
+    {
+      "managementNo": "NJ-BP01-011",
+      "rarity": "R",
+      "illustrator": "ジワタネホ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    },
+    {
+      "managementNo": "NJ-BP01-011S",
+      "rarity": "R★",
+      "illustrator": "ジワタネホ",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": false
+    }
+  ],
+  "NJ-BP01-C01": [
+    {
+      "managementNo": "NJ-BP01-C01",
+      "rarity": "C★",
+      "illustrator": "煎茶",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    }
+  ],
+  "NJ-BP01-C02": [
+    {
+      "managementNo": "NJ-BP01-C02",
+      "rarity": "C★",
+      "illustrator": "ハル",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    }
+  ],
+  "NJ-BP01-C03": [
+    {
+      "managementNo": "NJ-BP01-C03",
+      "rarity": "C★",
+      "illustrator": "しのたろう",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    }
+  ],
+  "NJ-BP01-C04": [
+    {
+      "managementNo": "NJ-BP01-C04",
+      "rarity": "C★",
+      "illustrator": "ねづみどし",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    }
+  ],
+  "NJ-BP01-C05": [
+    {
+      "managementNo": "NJ-BP01-C05",
+      "rarity": "C★",
+      "illustrator": "さまてる",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    }
+  ],
+  "NJ-BP01-C06": [
+    {
+      "managementNo": "NJ-BP01-C06",
+      "rarity": "C★",
+      "illustrator": "REO",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    }
+  ],
+  "NJ-BP01-C07": [
+    {
+      "managementNo": "NJ-BP01-C07",
+      "rarity": "C★",
+      "illustrator": "たま",
+      "product": "BP01 COLORS IGNITION 虹の幕開け",
+      "isDefault": true
+    }
+  ]
+}

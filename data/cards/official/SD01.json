@@ -1,0 +1,1062 @@
+[
+  {
+    "cardNumber": "NJ-SD01-001",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "R",
+      "G"
+    ],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "■【自分のターン中】【ターン1回】自分のライバーがバトルに勝利した時、相手のカラーカード1枚を表にする。\n■【トリガー：R G】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\nこのターン中、相手のライバー1枚はカラーコールできない。",
+    "illustrator": "ももしき",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_battle_win",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "triggerColors": [
+          "R",
+          "G"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-001",
+        "rarity": "CH",
+        "illustrator": "ももしき",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-001S",
+        "rarity": "CH★",
+        "illustrator": "ももしき",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-002",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "静凛",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 3000,
+    "colors": [
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#ミッドナイト"
+    ],
+    "text": "■【ブロッカー】（相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする）",
+    "illustrator": "★",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [
+          "blocker"
+        ],
+        "categories": [
+          "orientation_control",
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-002",
+        "rarity": "N",
+        "illustrator": "★",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-002S",
+        "rarity": "N★",
+        "illustrator": "★",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-003",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "静凛",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "G",
+      "B",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#ミッドナイト"
+    ],
+    "text": "",
+    "illustrator": "祀花よう子",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-003",
+        "rarity": "N",
+        "illustrator": "祀花よう子",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-003S",
+        "rarity": "N★",
+        "illustrator": "祀花よう子",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-004",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "静凛",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#ミッドナイト"
+    ],
+    "text": "■【登場時】自分の手札のLv1以下の#JKを持つライバー1枚を選び、登場させてもよい。自分のにじエリアのカラーカードが5枚以上の場合、代わりにLv2以下を選ぶ。",
+    "illustrator": "竹花ノート",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "color_control",
+          "summon",
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-004",
+        "rarity": "SDR",
+        "illustrator": "竹花ノート",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-004S",
+        "rarity": "SDR★",
+        "illustrator": "竹花ノート",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD01-004SS",
+        "rarity": "SDR★★",
+        "illustrator": "竹花ノート",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-005",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "静凛",
+    "cardClass": "sol",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#ミッドナイト"
+    ],
+    "text": "",
+    "illustrator": "まっぷ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-005",
+        "rarity": "N",
+        "illustrator": "まっぷ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-005S",
+        "rarity": "N★",
+        "illustrator": "まっぷ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-006",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "限定:同じ#",
+    "illustrator": "さいね",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-006",
+        "rarity": "N",
+        "illustrator": "さいね",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-006S",
+        "rarity": "N★",
+        "illustrator": "さいね",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-007",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "",
+    "illustrator": "ひややっこ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-007",
+        "rarity": "N",
+        "illustrator": "ひややっこ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-007S",
+        "rarity": "N★",
+        "illustrator": "ひややっこ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-008",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "■【登場時】このカード以外の自分のライバー1枚を選ぶ。このターン中、選んだカードのパワー+3000。選んだカードの元々のパワーが7000以上の場合、代わりに+5000。",
+    "illustrator": "すなれ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod",
+          "defense"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 3000,
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-008",
+        "rarity": "N",
+        "illustrator": "すなれ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-008S",
+        "rarity": "N★",
+        "illustrator": "すなれ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-009",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "G",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "■【バトル勝利時】自分のログのLv0の#JKを持つライバー1枚をヨコで登場させてもよい。",
+    "illustrator": "ねづみどし",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_battle_win",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-009",
+        "rarity": "SDR",
+        "illustrator": "ねづみどし",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-009S",
+        "rarity": "SDR★",
+        "illustrator": "ねづみどし",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD01-009SS",
+        "rarity": "SDR★★",
+        "illustrator": "ねづみどし",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-010",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "樋口楓",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#生徒会"
+    ],
+    "text": "■【登場時】相手のLv2以下のヨコのライバー1枚は、次の相手のスタートフェイズにタテにならない。",
+    "illustrator": "haluaki",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "freeze",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 2
+                },
+                {
+                  "field": "orientation",
+                  "value": "horizontal"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-010",
+        "rarity": "N",
+        "illustrator": "haluaki",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-010S",
+        "rarity": "N★",
+        "illustrator": "haluaki",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-011",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "樋口楓",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "O",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#生徒会"
+    ],
+    "text": "■【バトル勝利時】このカードでSPコールする。（SPコールは【ブロッカー】などで中止されない）",
+    "illustrator": "hiro",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_battle_win",
+        "oncePerTurn": false,
+        "keywords": [
+          "sp_call"
+        ],
+        "categories": []
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-011",
+        "rarity": "N",
+        "illustrator": "hiro",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-011S",
+        "rarity": "N★",
+        "illustrator": "hiro",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-012",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "樋口楓",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "Y",
+      "G",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#生徒会"
+    ],
+    "text": "",
+    "illustrator": "しょ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-012",
+        "rarity": "N",
+        "illustrator": "しょ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-012S",
+        "rarity": "N★",
+        "illustrator": "しょ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-013",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "樋口楓",
+    "cardClass": "sol",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#生徒会"
+    ],
+    "text": "■【登場時】相手のヨコのライバー1枚は、次の相手のスタートフェイズにタテにならない。",
+    "illustrator": "ねづみどし",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "freeze",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "orientation",
+                  "value": "horizontal"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-013",
+        "rarity": "SDR",
+        "illustrator": "ねづみどし",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-013S",
+        "rarity": "SDR★",
+        "illustrator": "ねづみどし",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD01-013SS",
+        "rarity": "SDR★★",
+        "illustrator": "ねづみどし",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-014",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "筋肉愛",
+    "cardClass": "sol",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#ミッドナイト"
+    ],
+    "text": "■このターン中、自分のライバー1枚のパワー+5000。",
+    "illustrator": "鳴瀬ジュン",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 5000,
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-014",
+        "rarity": "N",
+        "illustrator": "鳴瀬ジュン",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-014S",
+        "rarity": "N★",
+        "illustrator": "鳴瀬ジュン",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-015",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "SDR",
+    "type": "EVENT",
+    "name": "圧",
+    "cardClass": "sol",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#生徒会"
+    ],
+    "text": "■相手のLv6以下のヨコのライバー1枚をログに置く。",
+    "illustrator": "Dohyo",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [],
+        "actions": [
+          {
+            "type": "send_to_log",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 6
+                },
+                {
+                  "field": "orientation",
+                  "value": "horizontal"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-015",
+        "rarity": "SDR",
+        "illustrator": "Dohyo",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-015S",
+        "rarity": "SDR★",
+        "illustrator": "Dohyo",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD01-015SS",
+        "rarity": "SDR★★",
+        "illustrator": "Dohyo",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD01-016",
+    "setCode": "SD01",
+    "product": "SD01 スターターデッキ　月ノ美兎",
+    "rarity": "SDR",
+    "type": "STAGE",
+    "name": "NEVER GLOW UP",
+    "cardClass": "sol",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#JK"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分の#JKを持つライバーが3枚以上いる場合、このターン中、自分のライバー1枚のパワー+1000。",
+    "illustrator": "さくろ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "power_mod"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 1000,
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD01-016",
+        "rarity": "SDR",
+        "illustrator": "さくろ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD01-016S",
+        "rarity": "SDR★",
+        "illustrator": "さくろ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD01-016SS",
+        "rarity": "SDR★★",
+        "illustrator": "さくろ",
+        "product": "SD01 スターターデッキ　月ノ美兎",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  }
+]

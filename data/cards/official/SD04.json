@@ -1,0 +1,1070 @@
+[
+  {
+    "cardNumber": "NJ-SD04-001",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "O",
+      "I"
+    ],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "■【自分のターン終了時】相手に自分の裏のカラーカード1枚を表にさせてもよい。こうした場合、自分のLv1以下のライバー1枚をタテにする。\n■【トリガー：O I】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)相手のカラーカード1枚を表にする。",
+    "illustrator": "hncl",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_turn_end",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control",
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "set_orientation",
+            "orientation": "vertical",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 1
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "triggerColors": [
+          "O",
+          "I"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-001",
+        "rarity": "CH",
+        "illustrator": "hncl",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-001S",
+        "rarity": "CH★",
+        "illustrator": "hncl",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-002",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 3000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "■【ブロッカー】(相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする)",
+    "illustrator": "マノ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [
+          "blocker"
+        ],
+        "categories": [
+          "orientation_control",
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-002",
+        "rarity": "N",
+        "illustrator": "マノ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-002S",
+        "rarity": "N★",
+        "illustrator": "マノ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-003",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "O",
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "",
+    "illustrator": "タケバヤシ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-003",
+        "rarity": "N",
+        "illustrator": "タケバヤシ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-003S",
+        "rarity": "N★",
+        "illustrator": "タケバヤシ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-004",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "",
+    "illustrator": "イサム",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-004",
+        "rarity": "N",
+        "illustrator": "イサム",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-004S",
+        "rarity": "N★",
+        "illustrator": "イサム",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-005",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】相手のカラーカードがすべて表の場合、このカードと同じ#を持つ、「加賀美ハヤト」以外の自分のライバー1枚をタテにする。",
+    "illustrator": "小路さこ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "orientation_control",
+          "color_control"
+        ],
+        "condition": {
+          "kind": "all_colors_face_up",
+          "owner": "opp"
+        },
+        "actions": [
+          {
+            "type": "set_orientation",
+            "orientation": "vertical",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "logic": "NOT",
+                  "child": {
+                    "field": "name",
+                    "value": "加賀美ハヤト"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-005",
+        "rarity": "SDR",
+        "illustrator": "小路さこ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-005S",
+        "rarity": "SDR★",
+        "illustrator": "小路さこ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD04-005SS",
+        "rarity": "SDR★★",
+        "illustrator": "小路さこ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-006",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葉加瀬冬雪",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "",
+    "illustrator": "ナナシ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-006",
+        "rarity": "N",
+        "illustrator": "ナナシ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-006S",
+        "rarity": "N★",
+        "illustrator": "ナナシ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-007",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葉加瀬冬雪",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■【登場時】このカード以外の自分のライバー1枚を選ぶ。このターン中、選んだカードのパワー+3000。選んだカードの元々のパワーが7000以上の場合、代わりに+5000。",
+    "illustrator": "ゲソきんぐ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod",
+          "defense"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 3000,
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-007",
+        "rarity": "N",
+        "illustrator": "ゲソきんぐ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-007S",
+        "rarity": "N★",
+        "illustrator": "ゲソきんぐ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-008",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葉加瀬冬雪",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "O",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■【バトル勝利時】このカードでSPコールする。(SPコールは【ブロッカー】などで中止されない)",
+    "illustrator": "しょ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_battle_win",
+        "oncePerTurn": false,
+        "keywords": [
+          "sp_call"
+        ],
+        "categories": []
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-008",
+        "rarity": "N",
+        "illustrator": "しょ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-008S",
+        "rarity": "N★",
+        "illustrator": "しょ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-009",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "葉加瀬冬雪",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 6000,
+    "colors": [
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】自分のログのLv2以下の#エンカウンターを持つイベント1枚を発動してもよい。その後、発動したイベントをデッキの下に置く。",
+    "illustrator": "mmu",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "log_recycle"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-009",
+        "rarity": "SDR",
+        "illustrator": "mmu",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-009S",
+        "rarity": "SDR★",
+        "illustrator": "mmu",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD04-009SS",
+        "rarity": "SDR★★",
+        "illustrator": "mmu",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-010",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "限定:同じ#",
+    "illustrator": "あんのあーの",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-010",
+        "rarity": "N",
+        "illustrator": "あんのあーの",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-010S",
+        "rarity": "N★",
+        "illustrator": "あんのあーの",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-011",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "■【タテになった時】相手のカラーカード1枚を表にする。",
+    "illustrator": "haluaki",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_stand",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control",
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-011",
+        "rarity": "N",
+        "illustrator": "haluaki",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-011S",
+        "rarity": "N★",
+        "illustrator": "haluaki",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-012",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "■【登場時】自分と相手は対戦相手のカラーカード1枚ずつを表にする。",
+    "illustrator": "Enn",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-012",
+        "rarity": "N",
+        "illustrator": "Enn",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-012S",
+        "rarity": "N★",
+        "illustrator": "Enn",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-013",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "■【相手のターン中】このカードがバトルによってログに置かれた時、自分のデッキの上から3枚を見て、その中からこのカードと同じ#を持つLv2以下のライバー1枚までをヨコで登場させ、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "菊月",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-013",
+        "rarity": "SDR",
+        "illustrator": "菊月",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-013S",
+        "rarity": "SDR★",
+        "illustrator": "菊月",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD04-013SS",
+        "rarity": "SDR★★",
+        "illustrator": "菊月",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-014",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "スリーブ交換",
+    "cardClass": "stella",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "■相手のカラーカード1枚を表にする。その後、相手のカラーカードがすべて表の場合、このカードと同じ#を持つ、自分のログのLv1以下のライバー1枚をヨコで登場させてもよい。",
+    "illustrator": "星月信乃",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "color_control",
+          "summon"
+        ],
+        "condition": {
+          "kind": "all_colors_face_up",
+          "owner": "opp"
+        },
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-014",
+        "rarity": "N",
+        "illustrator": "星月信乃",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-014S",
+        "rarity": "N★",
+        "illustrator": "星月信乃",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-015",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "SDR",
+    "type": "EVENT",
+    "name": "大爆発",
+    "cardClass": "stella",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■相手のLv5以下のライバー1枚を手札に戻す。",
+    "illustrator": "つなかわ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [],
+        "actions": [
+          {
+            "type": "return_to_hand",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 5
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-015",
+        "rarity": "SDR",
+        "illustrator": "つなかわ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-015S",
+        "rarity": "SDR★",
+        "illustrator": "つなかわ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD04-015SS",
+        "rarity": "SDR★★",
+        "illustrator": "つなかわ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-SD04-016",
+    "setCode": "SD04",
+    "product": "SD04 スターターデッキ　加賀美ハヤト",
+    "rarity": "SDR",
+    "type": "STAGE",
+    "name": "アンコールステージ",
+    "cardClass": "stella",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■自分の#エンカウンターを持つライバーがカラーコールに成功した時、相手のカラーカードがすべて表の場合、このカードをログに置いてもよい。こうした場合、自分のログのLv3以下の#エンカウンターを持つライバー1枚を登場させる。",
+    "illustrator": "はなだ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "color_control",
+          "summon"
+        ],
+        "condition": {
+          "kind": "all_colors_face_up",
+          "owner": "opp"
+        }
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-SD04-016",
+        "rarity": "SDR",
+        "illustrator": "はなだ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-SD04-016S",
+        "rarity": "SDR★",
+        "illustrator": "はなだ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-SD04-016SS",
+        "rarity": "SDR★★",
+        "illustrator": "はなだ",
+        "product": "SD04 スターターデッキ　加賀美ハヤト",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  }
+]

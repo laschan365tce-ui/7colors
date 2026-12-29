@@ -1,0 +1,8167 @@
+[
+  {
+    "cardNumber": "NJ-BP01-001",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "V"
+    ],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "■【起動メイン】【ターン1回】「剣持刀也」以外の自分の#弾丸を持つライバー1枚をヨコにすることで、このターン中、自分の「剣持刀也」のライバー1枚のパワーをヨコにしたカードのパワー分+する。その後、相手に自分のカラーカード1枚を表にさせる。\n■【トリガー：V】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\n相手のヨコのライバー1枚は、次の相手のスタートフェイズにタテにならない。",
+    "illustrator": "スオウ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "power_mod",
+          "orientation_control",
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "self",
+            "count": 1
+          },
+          {
+            "type": "set_orientation",
+            "orientation": "horizontal",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "logic": "NOT",
+                  "child": {
+                    "field": "name",
+                    "value": "剣持刀也"
+                  }
+                },
+                {
+                  "field": "tag",
+                  "value": "#弾丸"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control",
+          "color_control"
+        ],
+        "triggerColors": [
+          "V"
+        ],
+        "actions": [
+          {
+            "type": "freeze",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "orientation",
+                  "value": "horizontal"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-001",
+        "rarity": "CH",
+        "illustrator": "スオウ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-001S",
+        "rarity": "CH★",
+        "illustrator": "スオウ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-001SS",
+        "rarity": "CH★★",
+        "illustrator": "ウミ乃",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-002",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "でびでび・でびる",
+    "cardClass": "sol",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "V"
+    ],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "■各ターン中、相手が初めてカラーコールした時、自分のヨコの「でびでび・でびる」のライバー1枚をログに置いてもよい。こうした場合、このカラーコールを中止する。\n■【トリガー：V】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\n自分のデッキを見て、その中からLv1以下の「でびでび・でびる」のライバー1枚までを登場させ、デッキをシャッフルする。",
+    "illustrator": "TAP岡",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "defense"
+        ]
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "color_control",
+          "summon"
+        ],
+        "triggerColors": [
+          "V"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-002",
+        "rarity": "CH",
+        "illustrator": "TAPI岡",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-002S",
+        "rarity": "CH★",
+        "illustrator": "TAPI岡",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-002SS",
+        "rarity": "CH★★",
+        "illustrator": "巻羊",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-003",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "家長むぎ",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#弾丸"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を見て、その中から#弾丸を持つカード1枚までを公開し、手札に加え、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "すわだ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ],
+        "actions": [
+          {
+            "type": "search_top_to_hand",
+            "count": 3,
+            "filter": {
+              "field": "tag",
+              "value": "#弾丸"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-003",
+        "rarity": "R",
+        "illustrator": "すわだ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-003S",
+        "rarity": "R★",
+        "illustrator": "すわだ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-004",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "家長むぎ",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "O",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#弾丸"
+    ],
+    "text": "",
+    "illustrator": "竹花ノート",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-004",
+        "rarity": "N",
+        "illustrator": "竹花ノート",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-004S",
+        "rarity": "N★",
+        "illustrator": "竹花ノート",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-005",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "【限定:同じ#】",
+    "illustrator": "ほーじろ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-005",
+        "rarity": "N",
+        "illustrator": "ほーじろ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-005S",
+        "rarity": "N★",
+        "illustrator": "ほーじろ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-006",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "■「剣持刀也」以外の自分のライバーが攻撃された時、ヨコのこのカードをログに置いてもよい。こうした場合、このバトルを中止する。",
+    "illustrator": "むじ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-006",
+        "rarity": "N",
+        "illustrator": "むじ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-006S",
+        "rarity": "N★",
+        "illustrator": "むじ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-007",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "■【相手のターン中】このカードがバトルによってログに置かれた時、自分のログの#弾丸を持つライバーが4枚以上の場合、相手のカラーカード1枚を表にする。",
+    "illustrator": "まっぷ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-007",
+        "rarity": "N",
+        "illustrator": "まっぷ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-007S",
+        "rarity": "N★",
+        "illustrator": "まっぷ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-008",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "■【バトル勝利時】「剣持刀也」以外の自分の#弾丸を持つライバー1枚をタテにする。",
+    "illustrator": "心⑩",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_battle_win",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "set_orientation",
+            "orientation": "vertical",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "logic": "NOT",
+                  "child": {
+                    "field": "name",
+                    "value": "剣持刀也"
+                  }
+                },
+                {
+                  "field": "tag",
+                  "value": "#弾丸"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-008",
+        "rarity": "SR",
+        "illustrator": "心⑩",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-008S",
+        "rarity": "SR★",
+        "illustrator": "内河",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-008SS",
+        "rarity": "SR★★",
+        "illustrator": "内河",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-009",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "■【登場時】自分のログにライバーの、「家長むぎ」と「伏見ガク」と「夕陽リリ」がある場合、このターン中、このカードはすべての色を得る。",
+    "illustrator": "タカヤマ トシアキ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": []
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-009",
+        "rarity": "N",
+        "illustrator": "タカヤマ トシアキ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-009S",
+        "rarity": "N★",
+        "illustrator": "タカヤマ トシアキ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-010",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "シェリン・バーガンディ",
+    "cardClass": "sol",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#フラワー",
+      "#益荒男",
+      "#Brown"
+    ],
+    "text": "【限定:同じ#】",
+    "illustrator": "ゆっ子",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-010",
+        "rarity": "N",
+        "illustrator": "ゆっ子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-010S",
+        "rarity": "N★",
+        "illustrator": "ゆっ子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-011",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "シェリン・バーガンディ",
+    "cardClass": "sol",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "O",
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#フラワー",
+      "#益荒男",
+      "#Brown"
+    ],
+    "text": "■【登場時】色を1つ宣言し、相手の裏のカラーカード1枚を表にする。表にしたカードが宣言した色の場合、このカードをタテにし、このターン中、パワー+2000。",
+    "illustrator": "ジワタネホ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod",
+          "orientation_control",
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 2000,
+            "scope": "self"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-011",
+        "rarity": "R",
+        "illustrator": "ジワタネホ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-011S",
+        "rarity": "R★",
+        "illustrator": "ジワタネホ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-012",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "鷹宮リオン",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 2000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#お嬢様"
+    ],
+    "text": "限定:「でびでび・でびる」\n■【登場時】自分のデッキの上から3枚を見て、その中から#お嬢様か#ふわふわを持つカード1枚までを公開し、手札に加え、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "ひと和",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ],
+        "actions": [
+          {
+            "type": "search_top_to_hand",
+            "count": 3,
+            "filter": {
+              "field": "tag",
+              "value": "#お嬢様"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-012",
+        "rarity": "R",
+        "illustrator": "ひと和",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-012S",
+        "rarity": "R★",
+        "illustrator": "ひと和",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-013",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "鷹宮リオン",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#お嬢様"
+    ],
+    "text": "■【ターン1回】「鷹宮リオン」以外の自分のライバーが攻撃された時、このバトル中、攻撃されたカードのパワー+1000。",
+    "illustrator": "タクワンコ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "power_mod"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 1000,
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-013",
+        "rarity": "N",
+        "illustrator": "タクワンコ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-013S",
+        "rarity": "N★",
+        "illustrator": "タクワンコ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-014",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "鷹宮リオン",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#お嬢様"
+    ],
+    "text": "■【登場時】このカード以外の自分のライバー1枚をログに置いてもよい。こうした場合、相手のLv2以下のヨコのライバー1枚をログに置く。",
+    "illustrator": "国府田ハヤト",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [],
+        "actions": [
+          {
+            "type": "send_to_log",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 2
+                },
+                {
+                  "field": "orientation",
+                  "value": "horizontal"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-014",
+        "rarity": "N",
+        "illustrator": "国府田ハヤト",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-014S",
+        "rarity": "N★",
+        "illustrator": "国府田ハヤト",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-015",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR★★",
+    "type": "LIVER",
+    "name": "鷹宮リオン",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#お嬢様"
+    ],
+    "text": "■各ターン中、このカードが初めて攻撃された時、このカード以外の自分のライバー1枚をログに置いてもよい。こうした場合、この攻撃を中止する。",
+    "illustrator": "中村エイト",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-015",
+        "rarity": "SR",
+        "illustrator": "おしぷ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-015S",
+        "rarity": "SR★",
+        "illustrator": "中村エイト",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-015SS",
+        "rarity": "SR★★",
+        "illustrator": "中村エイト",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-016",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "■【タテになった時】相手は自身のタテのライバー1枚をヨコにする。",
+    "illustrator": "KII",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_stand",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "set_orientation",
+            "orientation": "horizontal",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "orientation",
+                  "value": "vertical"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-016",
+        "rarity": "SR",
+        "illustrator": "Kii",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-016S",
+        "rarity": "SR★",
+        "illustrator": "えすけー",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-016SS",
+        "rarity": "SR★★",
+        "illustrator": "えすけー",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-017",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "でびでび・でびる",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "",
+    "illustrator": ".suke",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-017",
+        "rarity": "N",
+        "illustrator": ".suke",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-017S",
+        "rarity": "N★",
+        "illustrator": ".suke",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-018",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "でびでび・でびる",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "",
+    "illustrator": "塗壁",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-018",
+        "rarity": "N",
+        "illustrator": "塗壁",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-018S",
+        "rarity": "N★",
+        "illustrator": "塗壁",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-019",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR★★",
+    "type": "LIVER",
+    "name": "でびでび・でびる",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "■フィールドのこのカードが自分の効果によってログに置かれた時、相手のライバー1枚を選び、ヨコにする。選んだカードは、次の相手のスタートフェイズにタテにならない。",
+    "illustrator": "おしぶ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control",
+          "removal"
+        ],
+        "actions": [
+          {
+            "type": "freeze",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-019",
+        "rarity": "SR",
+        "illustrator": "おしぷ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-019S",
+        "rarity": "SR★",
+        "illustrator": "おしぷ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-019SS",
+        "rarity": "SR★★",
+        "illustrator": "おしぷ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-020",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "でびでび・でびる",
+    "cardClass": "sol",
+    "level": 4,
+    "power": 9000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "■【登場時】このカードをタテにし、このターン中、パワー+2000。",
+    "illustrator": "SOWAO。",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod",
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 2000,
+            "scope": "self"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-020",
+        "rarity": "N",
+        "illustrator": "SOWAO。",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-020S",
+        "rarity": "N★",
+        "illustrator": "SOWAO。",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-021",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "伏見ガク",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#勝負師",
+      "#弾丸",
+      "#トウライユーン"
+    ],
+    "text": "■このカード以外の自分の#弾丸を持つライバーがバトルに勝利した時、このカードと自分の手札1枚をログに置いてもよい。こうした場合、自分のログのLv4以下の「剣持刀也」のライバー1枚を登場させる。",
+    "illustrator": "soy太郎",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_battle_win",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-021",
+        "rarity": "R",
+        "illustrator": "soy太郎",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-021S",
+        "rarity": "R★",
+        "illustrator": "soy太郎",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-022",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "伏見ガク",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "O",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#勝負師",
+      "#弾丸",
+      "#トゥライユーン"
+    ],
+    "text": "",
+    "illustrator": "ほーじろ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-022",
+        "rarity": "N",
+        "illustrator": "ほーじろ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-022S",
+        "rarity": "N★",
+        "illustrator": "ほーじろ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-023",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "夕陽リリ",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#弾丸"
+    ],
+    "text": "■【ターン1回】このカード以外の自分の#弾丸を持つライバーがバトルに勝利した時、相手のカラーカード1枚を表にする。",
+    "illustrator": "めばる",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_battle_win",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-023",
+        "rarity": "R",
+        "illustrator": "めばる",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-023S",
+        "rarity": "R★",
+        "illustrator": "めばる",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-024",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夕陽リリ",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#弾丸"
+    ],
+    "text": "",
+    "illustrator": "ねづみどし",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-024",
+        "rarity": "N",
+        "illustrator": "ねづみどし",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-024S",
+        "rarity": "N★",
+        "illustrator": "ねづみどし",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-025",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "レン ゾット",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#異能学科"
+    ],
+    "text": "■【ブロッカー】（相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする）",
+    "illustrator": "REO",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [
+          "blocker"
+        ],
+        "categories": [
+          "orientation_control",
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-025",
+        "rarity": "N",
+        "illustrator": "REO",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-025S",
+        "rarity": "N★",
+        "illustrator": "REO",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-026",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "レン ゾット",
+    "cardClass": "sol",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "O",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#異能学科"
+    ],
+    "text": "■【登場時】自分のログのLv1以下の#ふわふわを持つライバー1枚を選び、ヨコで登場させてもよい。自分のにじエリアのカラーカードが6枚以上の場合、代わりに3枚までを選ぶ。",
+    "illustrator": "もったり",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "color_control",
+          "summon",
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-026",
+        "rarity": "R",
+        "illustrator": "もったり",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-026S",
+        "rarity": "R★",
+        "illustrator": "もったり",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-027",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "寝かしつけ",
+    "cardClass": "sol",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "■相手のヨコのライバー1枚は、次の相手のスタートフェイズにタテにならない。",
+    "illustrator": "縫典",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "freeze",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "orientation",
+                  "value": "horizontal"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-027",
+        "rarity": "N",
+        "illustrator": "縫典",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-027S",
+        "rarity": "N★",
+        "illustrator": "縫典",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-028",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "EVENT",
+    "name": "月夜にかかる魔法",
+    "cardClass": "sol",
+    "level": 4,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#お嬢様",
+      "#ふわふわ"
+    ],
+    "text": "限定:「でびでび・でびる」\n■自分のログが20枚以上の場合、Lvの合計が4以下になるように、自分のログのライバーの、「でびでび・でびる」と「鷹宮リオン」1枚ずつまでを登場させる。",
+    "illustrator": "トナミカンジ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "summon"
+        ],
+        "condition": {
+          "kind": "log_count",
+          "owner": "self",
+          "op": ">=",
+          "value": 20
+        }
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-028",
+        "rarity": "R",
+        "illustrator": "トナミカンジ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-028S",
+        "rarity": "R★",
+        "illustrator": "トナミカンジ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-029",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "あくまのす",
+    "cardClass": "sol",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "■【相手のターン中】自分の「でびでび・でびる」のライバーがバトルによってログに置かれた時、そのライバーをこのカードの下に置く。その後、このカードの下のカードが3枚以上の場合、このカードをログに置き、自分のログのLv3以下の「でびでび・でびる」のライバー1枚をヨコで登場させる。",
+    "illustrator": "黒井ススム",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-029",
+        "rarity": "N",
+        "illustrator": "黒井ススム",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-029S",
+        "rarity": "N★",
+        "illustrator": "黒井ススム",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-030",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "4発の弾丸",
+    "cardClass": "sol",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#弾丸"
+    ],
+    "text": "■【ターン1回】自分の#弾丸を持つライバーがバトルに勝利した時、そのカードで相手の裏のカラーカードにSPコールする。（SPコールは【ブロッカー】などで中止されない）",
+    "illustrator": "竹花ノート/ねづみどし/ほーじろ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_battle_win",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-030",
+        "rarity": "N",
+        "illustrator": "竹花ノート/ねづみどし/ほーじろ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-030S",
+        "rarity": "N★",
+        "illustrator": "竹花ノート/ねづみどし/ほーじろ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-031",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "B"
+    ],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分の手札の「熱き勝負師たち」のステージ1枚を登場させてもよい。\n■【トリガー：B】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\n自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべて同じLvだった場合、相手のパワー8000以下のヨコのライバー1枚をログに置く。",
+    "illustrator": "わいあっと",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "summon"
+        ]
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "color_control",
+          "removal"
+        ],
+        "triggerColors": [
+          "B"
+        ],
+        "actions": [
+          {
+            "type": "send_to_log",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "power",
+                  "op": "<=",
+                  "value": 8000
+                },
+                {
+                  "field": "orientation",
+                  "value": "horizontal"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-031",
+        "rarity": "CH",
+        "illustrator": "わいあっと",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-031S",
+        "rarity": "CH★",
+        "illustrator": "わいあっと",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-031SS",
+        "rarity": "CH★★",
+        "illustrator": "犬月煙",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-032",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "椎名唯華",
+    "cardClass": "luna",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "R",
+      "O",
+      "B"
+    ],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "■【トリガー：R O B】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\n自分のデッキをシャッフルし、デッキの上から1枚をログに置く。そのカードが#ゲーマーを持つイベントの場合、発動する。",
+    "illustrator": "ne-on",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "color_control"
+        ],
+        "triggerColors": [
+          "R",
+          "O",
+          "B"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-032",
+        "rarity": "CH",
+        "illustrator": "ne-on",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-032S",
+        "rarity": "CH★",
+        "illustrator": "ne-on",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-032SS",
+        "rarity": "CH★★",
+        "illustrator": "ゲソきんぐ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-033",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "赤羽葉子",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 2000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "【限定:同じ#】\n■【登場時】自分のログの#ゲーマーを持つイベント1枚をデッキの下に置いてもよい。こうした場合、カード1枚を引く。",
+    "illustrator": "すなれ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "draw",
+          "log_recycle"
+        ],
+        "actions": [
+          {
+            "type": "draw",
+            "target": "self",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-033",
+        "rarity": "R",
+        "illustrator": "すなれ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-033S",
+        "rarity": "R★",
+        "illustrator": "すなれ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-034",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "赤羽葉子",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "■【ブロッカー】（相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする）",
+    "illustrator": "chilcy",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [
+          "blocker"
+        ],
+        "categories": [
+          "orientation_control",
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-034",
+        "rarity": "N",
+        "illustrator": "chilcy",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-034S",
+        "rarity": "N★",
+        "illustrator": "chilcy",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-035",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "赤羽葉子",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 5000,
+    "colors": [
+      "O",
+      "G",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "■このカードがバトルによってログに置かれた時、自分のログのLv3以下の#ゲーマーを持つイベント1枚を発動してもよい。その後、発動したイベントをデッキの下に置く。",
+    "illustrator": "クロがねや",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-035",
+        "rarity": "SR",
+        "illustrator": "クロがねや",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-035S",
+        "rarity": "SR★",
+        "illustrator": "Genyaky",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-035SS",
+        "rarity": "SR★★",
+        "illustrator": "Genyaky",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-036",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 0,
+    "power": 6000,
+    "colors": [
+      "Y",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。その中にLv3ではないカードがある場合、このカードをログに置く。",
+    "illustrator": "モサコ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-036",
+        "rarity": "N",
+        "illustrator": "モサコ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-036S",
+        "rarity": "N★",
+        "illustrator": "モサコ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-037",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "",
+    "illustrator": "夕城",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-037",
+        "rarity": "N",
+        "illustrator": "夕城",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-037S",
+        "rarity": "N★",
+        "illustrator": "夕城",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-038",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "Y",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべて同じLvの場合、相手のカラーカード1枚を表にする。その後、このターン中、自分の#勝負師を持つライバー1枚はすべての色を得る。",
+    "illustrator": "犬月煙",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-038",
+        "rarity": "R",
+        "illustrator": "犬月煙",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-038S",
+        "rarity": "R★",
+        "illustrator": "犬月煙",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-039",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR★★",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべて同じLvの場合、自分のログのLv3以下の#勝負師を持つライバー1枚をヨコで登場させてもよい。それ以外の場合、相手のカラーカード1枚を表にする。",
+    "illustrator": "en",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "log_recycle",
+          "color_control",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          },
+          {
+            "type": "summon_from_zone",
+            "zone": "deck",
+            "orientation": "horizontal",
+            "optional": true,
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "log"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "tag",
+                  "value": "#勝負師"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 3
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-039",
+        "rarity": "SR",
+        "illustrator": "マノ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-039S",
+        "rarity": "SR★",
+        "illustrator": "en",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-039SS",
+        "rarity": "SR★★",
+        "illustrator": "en",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-040",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "■【登場時】自分のログが20枚以上の場合、このカードで相手の裏のカラーカードにSPコールする。(SPコールは【ブロッカー】などで中止されない)",
+    "illustrator": "P-POCO",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "condition": {
+          "kind": "log_count",
+          "owner": "self",
+          "op": ">=",
+          "value": 20
+        }
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-040",
+        "rarity": "SR",
+        "illustrator": "P-POCO",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-040S",
+        "rarity": "SR★",
+        "illustrator": "狂zip",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-040SS",
+        "rarity": "SR★★",
+        "illustrator": "狂zip",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-041",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "椎名唯華",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "■このカードと同じ#を持つイベントを発動する際、フィールドのこのカードは2枚分のコストにできる。",
+    "illustrator": "喜ノ崎ユオ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "continuous",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": []
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-041",
+        "rarity": "N",
+        "illustrator": "喜ノ崎ユオ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-041S",
+        "rarity": "N★",
+        "illustrator": "喜ノ崎ユオ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-042",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "椎名唯華",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "",
+    "illustrator": "Ginlear",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-042",
+        "rarity": "N",
+        "illustrator": "Ginlear",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-042S",
+        "rarity": "N★",
+        "illustrator": "Ginlear",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-043",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "椎名唯華",
+    "cardClass": "luna",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "Y",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "■【登場時】自分のデッキをシャッフルし、デッキの上から1枚をログに置く。そのカードが#ゲーマーを持つイベントの場合、発動する。それ以外の場合、自分のログの「霊の導き」のイベント1枚を手札に加えてもよい。",
+    "illustrator": "ももしき",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "log_recycle"
+        ],
+        "actions": [
+          {
+            "type": "recycle_log_to_hand",
+            "optional": true,
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "log"
+                },
+                {
+                  "field": "type",
+                  "value": "event"
+                },
+                {
+                  "field": "name",
+                  "value": "霊の導き"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-043",
+        "rarity": "SR",
+        "illustrator": "ももしき",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-043S",
+        "rarity": "SR★",
+        "illustrator": "おおたけおかゆ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-043SS",
+        "rarity": "SR★★",
+        "illustrator": "おおたけおかゆ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-044",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "椎名唯華",
+    "cardClass": "luna",
+    "level": 7,
+    "power": 16000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "",
+    "illustrator": "Ranha",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-044",
+        "rarity": "N",
+        "illustrator": "Ranha",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-044S",
+        "rarity": "N★",
+        "illustrator": "Ranha",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-045",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "早瀬走",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 7000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#フラワー",
+      "#B級"
+    ],
+    "text": "■【カラーコール成功時】このカードをログに置いてもよい。こうした場合、このカードと同じ#を持つ、自分のLv5以下のライバー1枚をタテにする。",
+    "illustrator": "西沢5㍉",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "set_orientation",
+            "orientation": "vertical",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 5
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-045",
+        "rarity": "R",
+        "illustrator": "西沢5㍉",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-045S",
+        "rarity": "R★",
+        "illustrator": "西沢5㍉",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-046",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "早瀬走",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "Y",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#フラワー",
+      "#B級"
+    ],
+    "text": "■【タテになった時】このカードをログに置いてもよい。こうした場合、カード1枚を引き、このカードと同じ#を持つ、自分の手札のLv5以下のライバー1枚を登場させてもよい。",
+    "illustrator": "もったり",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_stand",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "draw",
+            "target": "self",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-046",
+        "rarity": "N",
+        "illustrator": "もったり",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-046S",
+        "rarity": "N★",
+        "illustrator": "もったり",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-047",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "舞元啓介",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "Y",
+      "G",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#益荒男"
+    ],
+    "text": "■【登場時】自分の手札1枚をログに置いてもよい。こうした場合、自分のデッキの上から3枚を見て、その中からこのカードと同じ#を持つカード1枚までを公開し、手札に加え、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "ぶい",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ],
+        "actions": [
+          {
+            "type": "search_top_to_hand",
+            "count": 3
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-047",
+        "rarity": "N",
+        "illustrator": "ぶい",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-047S",
+        "rarity": "N★",
+        "illustrator": "ぶい",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-048",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "舞元啓介",
+    "cardClass": "luna",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#益荒男"
+    ],
+    "text": "限定:#勝負師\n■デッキのこのカードはLv3として扱う。",
+    "illustrator": "さいのすけ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "continuous",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": []
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-048",
+        "rarity": "R",
+        "illustrator": "さいのすけ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-048S",
+        "rarity": "R★",
+        "illustrator": "さいのすけ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-049",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "社築",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 4000,
+    "colors": [
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#いつメン",
+      "#音ゲーマー",
+      "#家族",
+      "#カードゲーマー",
+      "#クリエイター"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を見て、その中から1枚を手札に加え、1枚をログに置き、残りをデッキの上に置く。",
+    "illustrator": "ジワタネホ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-049",
+        "rarity": "R",
+        "illustrator": "ジワタネホ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-049S",
+        "rarity": "R★",
+        "illustrator": "ジワタネホ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-050",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "社築",
+    "cardClass": "luna",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "O",
+      "Y",
+      "G",
+      "B",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#いつメン",
+      "#音ゲーマー",
+      "#家族",
+      "#カードゲーマー",
+      "#クリエイター"
+    ],
+    "text": "■【登場時】相手の裏のカラーカード1枚を表にする。表にしたカードがこのカードの持つ色の場合、自分のデッキの上から2枚を見て、その中から1枚を手札に加え、残りをデッキの上に置く。",
+    "illustrator": "キリタチ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "color_control"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-050",
+        "rarity": "N",
+        "illustrator": "キリタチ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-050S",
+        "rarity": "N★",
+        "illustrator": "キリタチ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-051",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "レイン・パターソン",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#アイドルダンス",
+      "#勝負師",
+      "#楽園",
+      "#ロックオン"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべてLv3の場合、カード1枚を引き、このターン中、このカードのパワー+4000。",
+    "illustrator": "海原カイロ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "power_mod"
+        ],
+        "actions": [
+          {
+            "type": "draw",
+            "target": "self",
+            "count": 1
+          },
+          {
+            "type": "power_mod",
+            "amount": 4000,
+            "scope": "self"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-051",
+        "rarity": "N",
+        "illustrator": "海原カイロ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-051S",
+        "rarity": "N★",
+        "illustrator": "海原カイロ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-052",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "レイン・パターソン",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#アイドルダンス",
+      "#勝負師",
+      "#楽園",
+      "#ロックオン"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべて同じLvの場合、このターン中、相手のライバー1枚は【ブロッカー】を発動できない。",
+    "illustrator": "HICO",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-052",
+        "rarity": "R",
+        "illustrator": "HICO",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-052S",
+        "rarity": "R★",
+        "illustrator": "HICO",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-053",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "赤羽葉子のこわいはなし",
+    "cardClass": "luna",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "■相手のライバー1枚を選ぶ。このターン中、選んだカードのパワー-2000し、さらに、攻撃とカラーコールができず、【ブロッカー】を発動できない。",
+    "illustrator": "黒井ススム",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": -2000,
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-053",
+        "rarity": "N",
+        "illustrator": "黒井ススム",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-053S",
+        "rarity": "N★",
+        "illustrator": "黒井ススム",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-054",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "憑依バトル",
+    "cardClass": "luna",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "■パワーが異なるライバー合計2枚を選ぶ。2枚のうち、パワーの小さいライバー1枚をログに置く。",
+    "illustrator": "山本明慶",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": []
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-054",
+        "rarity": "N",
+        "illustrator": "山本明慶",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-054S",
+        "rarity": "N★",
+        "illustrator": "山本明慶",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-055",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "霊の導き",
+    "cardClass": "luna",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "【限定:同じ#】\n■自分のデッキをシャッフルし、デッキの上から1枚をログに置く。そのカードが「椎名唯華」のライバーの場合、登場させる。#ゲーマーを持つイベントの場合、発動する。",
+    "illustrator": "夕子",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-055",
+        "rarity": "N",
+        "illustrator": "夕子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-055S",
+        "rarity": "N★",
+        "illustrator": "夕子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-056",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "勝負師の祈り",
+    "cardClass": "luna",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#益荒男"
+    ],
+    "text": "■自分のデッキの上から3枚を見て、その中からLv3以下の#勝負師を持つライバー1枚を登場させてもよい。残りを好きな順番で並び替え、デッキの上か下に置く。",
+    "illustrator": "SENNSU",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "summon_from_zone",
+            "zone": "deck",
+            "orientation": "vertical",
+            "optional": true,
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "deck"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "tag",
+                  "value": "#勝負師"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 3
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-056",
+        "rarity": "N",
+        "illustrator": "SENNSU",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-056S",
+        "rarity": "N★",
+        "illustrator": "SENNSU",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-057",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "虹の怪異",
+    "cardClass": "luna",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "限定:同じ#\n■相手のカラーカード1枚を表にする。その後、自分のログのLv2以下の#オカルトを持つライバー1枚を登場させてもよい。",
+    "illustrator": "稀八",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "color_control",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-057",
+        "rarity": "N",
+        "illustrator": "祷八",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-057S",
+        "rarity": "N★",
+        "illustrator": "祷八",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-058",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "早撃ち",
+    "cardClass": "luna",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#アイドルダンス",
+      "#勝負師",
+      "#楽園",
+      "#ロックオン"
+    ],
+    "text": "■相手のパワー6000以下のライバー1枚をログに置く。その後、自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。公開したカードがすべて同じLvの場合、さらに相手のパワー6000以下のライバー1枚をログに置く。",
+    "illustrator": "umio",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "removal"
+        ],
+        "actions": [
+          {
+            "type": "send_to_log",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "power",
+                  "op": "<=",
+                  "value": 6000
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-058",
+        "rarity": "N",
+        "illustrator": "umio",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-058S",
+        "rarity": "N★",
+        "illustrator": "umio",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-059",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "必中必殺",
+    "cardClass": "luna",
+    "level": 7,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "■相手のライバー3枚をログに置く。",
+    "illustrator": "おおたけおかゆ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "removal"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-059",
+        "rarity": "N",
+        "illustrator": "おおたけおかゆ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-059S",
+        "rarity": "N★",
+        "illustrator": "おおたけおかゆ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-060",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "熱き勝負師たち",
+    "cardClass": "luna",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師"
+    ],
+    "text": "限定:#勝負師\n■【自分のメインフェイズ開始時】このカードをログに置いてもよい。こうした場合、自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべて同じLvの場合、自分の手札かセットエリアのLv5の#勝負師を持つライバー1枚をヨコで登場させてもよい。",
+    "illustrator": "mowa",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_main_start",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "summon_from_zone",
+            "zone": "deck",
+            "orientation": "horizontal",
+            "optional": true,
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "deck"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "tag",
+                  "value": "#勝負師"
+                },
+                {
+                  "field": "level",
+                  "op": "==",
+                  "value": 5
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-060",
+        "rarity": "N",
+        "illustrator": "mowa",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-060S",
+        "rarity": "N★",
+        "illustrator": "mowa",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-061",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "皇れお",
+    "cardClass": "comet",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "R",
+      "B"
+    ],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分の手札1枚をログに置くことで、相手のカラーカード1枚を表にする。\n■【トリガー：R B】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\n自分のログの「学園の保健室」のステージ1枚を登場させてもよい。",
+    "illustrator": "イサム",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "color_control",
+          "summon"
+        ],
+        "triggerColors": [
+          "R",
+          "B"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-061",
+        "rarity": "CH",
+        "illustrator": "イサム",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-061S",
+        "rarity": "CH★",
+        "illustrator": "イサム",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-061SS",
+        "rarity": "CH★★",
+        "illustrator": "Re*non",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-062",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "B",
+      "I"
+    ],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分のセットエリアのカード1枚を手札に戻すことで、自分の手札1枚をセットエリアに置く。\n■【トリガー：B,I】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\n自分のログのLv4かLv5の「リゼ・ヘルエスタ」のライバー1枚をセットエリアに置いてもよい。(セットエリアにカードを置く際、すでに置いてあるカードはログに置く)",
+    "illustrator": "美和野らぐ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": []
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "color_control"
+        ],
+        "triggerColors": [
+          "B",
+          "I"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-062",
+        "rarity": "CH",
+        "illustrator": "美和野らぐ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-062S",
+        "rarity": "CH★",
+        "illustrator": "美和野らぐ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-062SS",
+        "rarity": "CH★★",
+        "illustrator": "藤ちょこ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-063",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "卯月コウ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#クリエイター",
+      "#少年魂"
+    ],
+    "text": "■【タテになった時】自分のデッキの上から3枚を見て、その中から1枚までをセットエリアに置き、残りを好きな順番でデッキの下に置く。(セットエリアにカードを置く際、すでに置いてあるカードはログに置く)",
+    "illustrator": "西花えま",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_stand",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "orientation_control"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-063",
+        "rarity": "R",
+        "illustrator": "西花えま",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-063S",
+        "rarity": "R★",
+        "illustrator": "西花えま",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-064",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "卯月コウ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#クリエイター",
+      "#少年魂"
+    ],
+    "text": "",
+    "illustrator": "三瀬ゆづき",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-064",
+        "rarity": "N",
+        "illustrator": "三瀬ゆづき",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-064S",
+        "rarity": "N★",
+        "illustrator": "三瀬ゆづき",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-065",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "卯月コウ",
+    "cardClass": "comet",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#クリエイター",
+      "#少年魂"
+    ],
+    "text": "■【自分のターン終了時】このカードがヨコの場合、自分のLv1以下の「魔界ノりりむ」のライバー1枚をタテにする。",
+    "illustrator": "祷八",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_turn_end",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "set_orientation",
+            "orientation": "vertical",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "name",
+                  "value": "魔界ノりりむ"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 1
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-065",
+        "rarity": "N",
+        "illustrator": "祷八",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-065S",
+        "rarity": "N★",
+        "illustrator": "祷八",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-066",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "笹木咲",
+    "cardClass": "comet",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#囚人",
+      "#バンド"
+    ],
+    "text": "■【タテになった時】カード1枚を引く。",
+    "illustrator": "さまてる",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_stand",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "draw",
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "draw",
+            "target": "self",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-066",
+        "rarity": "SR",
+        "illustrator": "さまてる",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-066S",
+        "rarity": "SR★",
+        "illustrator": "ne-on",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-066SS",
+        "rarity": "SR★★",
+        "illustrator": "ne-on",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-067",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "篠宮ゆの",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【相手のターン中】このカードがバトルによってログに置かれた時、自分のログの#学園を持つライバーが4枚以上の場合、相手のカラーカード1枚を表にする。",
+    "illustrator": "巡",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-067",
+        "rarity": "N",
+        "illustrator": "巡",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-067S",
+        "rarity": "N★",
+        "illustrator": "巡",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-068",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "篠宮ゆの",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】「篠宮ゆの」以外の自分の#学園を持つライバー1枚をタテにする。",
+    "illustrator": "soy太郎",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "set_orientation",
+            "orientation": "vertical",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "logic": "NOT",
+                  "child": {
+                    "field": "name",
+                    "value": "篠宮ゆの"
+                  }
+                },
+                {
+                  "field": "tag",
+                  "value": "#学園"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-068",
+        "rarity": "SR",
+        "illustrator": "soy太郎",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-068S",
+        "rarity": "SR★",
+        "illustrator": "Re*non",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-068SS",
+        "rarity": "SR★★",
+        "illustrator": "Re*non",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-069",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "篠宮ゆの",
+    "cardClass": "comet",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "",
+    "illustrator": "心⑩",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-069",
+        "rarity": "N",
+        "illustrator": "心⑩",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-069S",
+        "rarity": "N★",
+        "illustrator": "心⑩",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-070",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "城瀬いすみ",
+    "cardClass": "comet",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "限定:#学園",
+    "illustrator": "まっぷ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-070",
+        "rarity": "N",
+        "illustrator": "まっぷ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-070S",
+        "rarity": "N★",
+        "illustrator": "まっぷ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-071",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "城瀬いすみ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "",
+    "illustrator": "ぴろぴろ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-071",
+        "rarity": "N",
+        "illustrator": "ぴろぴろ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-071S",
+        "rarity": "N★",
+        "illustrator": "ぴろぴろ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-072",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "城瀬いすみ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】相手のカラーカード2枚を表にする。",
+    "illustrator": "軟骨",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 2
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-072",
+        "rarity": "SR",
+        "illustrator": "軟骨",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-072S",
+        "rarity": "SR★",
+        "illustrator": "DSマイル",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-072SS",
+        "rarity": "SR★★",
+        "illustrator": "DSマイル",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-073",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "皇れお",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 2000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "限定:#学園\n■【登場時】自分のデッキを見て、その中から「学園の保健室」のステージ1枚までを公開し、手札に加え、デッキをシャッフルする。",
+    "illustrator": "馬車馬よしかず",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-073",
+        "rarity": "R",
+        "illustrator": "馬車馬よしかず",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-073S",
+        "rarity": "R★",
+        "illustrator": "馬車馬よしかず",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-074",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "皇れお",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "O",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【登場時】自分のログにライバーの、「篠宮ゆの」と「城瀬いすみ」と「花籠つばさ」がある場合、このターン中、このカードはすべての色を得る。",
+    "illustrator": "soy太郎",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": []
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-074",
+        "rarity": "N",
+        "illustrator": "soy太郎",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-074S",
+        "rarity": "N★",
+        "illustrator": "soy太郎",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-075",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "皇れお",
+    "cardClass": "comet",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】自分のログのLv0の#学園を持つライバー1枚を登場させてもよい。",
+    "illustrator": "ヨシヲサヤ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-075",
+        "rarity": "N",
+        "illustrator": "ヨシヲサヤ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-075S",
+        "rarity": "N★",
+        "illustrator": "ヨシヲサヤ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-076",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "花籠つばさ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■「花籠つばさ」以外の自分のライバーが攻撃された時、ヨコのこのカードをログに置いてもよい。こうした場合、このバトルを中止する。",
+    "illustrator": "むじ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-076",
+        "rarity": "N",
+        "illustrator": "むじ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-076S",
+        "rarity": "N★",
+        "illustrator": "むじ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-077",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "花籠つばさ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "",
+    "illustrator": "もったり",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-077",
+        "rarity": "N",
+        "illustrator": "もったり",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-077S",
+        "rarity": "N★",
+        "illustrator": "もったり",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-078",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "花籠つばさ",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "O",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】自分のログの「学園の校章」のイベント1枚を発動してもよい。その後、発動したイベントをデッキの下に置く。",
+    "illustrator": "ボダックス",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "log_recycle"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-078",
+        "rarity": "SR",
+        "illustrator": "ボダックス",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-078S",
+        "rarity": "SR★",
+        "illustrator": "501",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-078SS",
+        "rarity": "SR★★",
+        "illustrator": "501",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-079",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "魔界ノりりむ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 2000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を見て、その中からイベントか「卯月コウ」のライバー1枚までを公開し、手札に加え、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "西花えま",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ],
+        "actions": [
+          {
+            "type": "search_top_to_hand",
+            "count": 3,
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "name",
+                  "value": "卯月コウ"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-079",
+        "rarity": "R",
+        "illustrator": "西花えま",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-079S",
+        "rarity": "R★",
+        "illustrator": "西花えま",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-080",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "魔界ノりりむ",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "■【ブロッカー】(相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする)",
+    "illustrator": "三瀬ゆづき",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [
+          "blocker"
+        ],
+        "categories": [
+          "orientation_control",
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-080",
+        "rarity": "N",
+        "illustrator": "三瀬ゆづき",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-080S",
+        "rarity": "N★",
+        "illustrator": "三瀬ゆづき",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-081",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "魔界ノりりむ",
+    "cardClass": "comet",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "■【自分のターン終了時】このカードがヨコの場合、自分のLv1以下の「卯月コウ」のライバー1枚をタテにする。",
+    "illustrator": "ラムベ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_turn_end",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "set_orientation",
+            "orientation": "vertical",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "name",
+                  "value": "卯月コウ"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 1
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-081",
+        "rarity": "N",
+        "illustrator": "ラムベ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-081S",
+        "rarity": "N★",
+        "illustrator": "ラムベ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-082",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "",
+    "illustrator": "さいね",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-082",
+        "rarity": "N",
+        "illustrator": "さいね",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-082S",
+        "rarity": "N★",
+        "illustrator": "さいね",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-083",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "B",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "■【自分のターン終了時】このカードがヨコの場合、自分のデッキの上から3枚を見て、その中から1枚までをセットエリアに置き、残りを好きな順番でデッキの下に置く。(セットエリアにカードを置く際、すでに置いてあるカードはログに置く)",
+    "illustrator": "mowa",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_turn_end",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-083",
+        "rarity": "N",
+        "illustrator": "mowa",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-083S",
+        "rarity": "N★",
+        "illustrator": "mowa",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-084",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "",
+    "illustrator": "柚葉わさ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-084",
+        "rarity": "N",
+        "illustrator": "柚葉わさ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-084S",
+        "rarity": "N★",
+        "illustrator": "柚葉わさ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-085",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "O",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "■相手がカラーコールした時、このカードがヨコの場合、各ターン中1度だけ相手に自分の裏のカラーカード1枚を表にさせてもよい。こうした場合、このカラーコールを中止する。",
+    "illustrator": "Hitoto*",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "color_control",
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-085",
+        "rarity": "SR",
+        "illustrator": "Hitoto*",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-085S",
+        "rarity": "SR★",
+        "illustrator": "さいね",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-085SS",
+        "rarity": "SR★★",
+        "illustrator": "さいね",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-086",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "一休み",
+    "cardClass": "comet",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [],
+    "text": "■自分のライバーの、「卯月コウ」か「魔界ノりりむ」がいる場合、自分のデッキの上から3枚を見て、その中から1枚までをセットエリアに置き、残りを好きな順番でデッキの下に置く。(セットエリアにカードを置く際、すでに置いてあるカードはログに置く)",
+    "illustrator": "西花えま",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-086",
+        "rarity": "N",
+        "illustrator": "西花えま",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-086S",
+        "rarity": "N★",
+        "illustrator": "西花えま",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-087",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "学園の校章",
+    "cardClass": "comet",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "【限定:#学園】\n■このターン中、自分の#学園を持つライバー1枚はすべての色を得る。",
+    "illustrator": "ORSO Inc.",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": "#学園"
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": []
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-087",
+        "rarity": "N",
+        "illustrator": "ORSO inc.",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-087S",
+        "rarity": "N★",
+        "illustrator": "ORSO inc.",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-088",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "EVENT",
+    "name": "皇女の威光",
+    "cardClass": "comet",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "■自分のセットエリアのLv5以下の#カーニバル を持つライバー1枚を登場させてもよい。その後、相手に自分のカラーカード1枚を表にさせる。",
+    "illustrator": "umio",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "color_control",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "self",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-088",
+        "rarity": "R",
+        "illustrator": "umio",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-088S",
+        "rarity": "R★",
+        "illustrator": "umio",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-089",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "学園の保健室",
+    "cardClass": "comet",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "限定:#学園\n■【相手のターン中】自分の#学園を持つライバーがバトルによってログに置かれた時、このカードをログに置いてもよい。こうした場合、そのバトルによってログに置かれた自分のライバーをヨコで登場させる。",
+    "illustrator": "巡",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-089",
+        "rarity": "N",
+        "illustrator": "巡",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-089S",
+        "rarity": "N★",
+        "illustrator": "巡",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-090",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "Rainy Day",
+    "cardClass": "comet",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分のデッキの上から1枚をこのカードの下に置く。その後、このカードの下のカードが3枚以上の場合、このカードとそれらを好きな順番でデッキの下に置き、自分のログのLv4以下の「リゼ・ヘルエスタ」のライバー1枚を登場させる。",
+    "illustrator": "つなかわ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "log_recycle",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "summon_from_zone",
+            "zone": "deck",
+            "orientation": "vertical",
+            "optional": false,
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "log"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "name",
+                  "value": "リゼ・ヘルエスタ"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 4
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-090",
+        "rarity": "N",
+        "illustrator": "つなかわ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-090S",
+        "rarity": "N★",
+        "illustrator": "つなかわ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-091",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "V"
+    ],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【ターン1回】自分のLv2の#特異性を持つライバーがカラーコールした時、相手のカラーカード1枚を表にする。\n■トリガー:V(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\n自分のログのLv2以下の#特異性を持つライバー1枚をヨコで登場させてもよい。",
+    "illustrator": "SuNa",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "reveal_color",
+            "target": "opp",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "log_recycle",
+          "color_control",
+          "summon"
+        ],
+        "triggerColors": [
+          "V"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-091",
+        "rarity": "CH",
+        "illustrator": "SuNa",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-091S",
+        "rarity": "CH★",
+        "illustrator": "SuNa",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-091SS",
+        "rarity": "CH★★",
+        "illustrator": "国府田ハヤト",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-092",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "Y",
+      "V"
+    ],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分の「夜見れな」のライバー1枚をデッキの下に置くことで、自分のデッキの上から1枚をログに置く。ログに置いたカードが、デッキの下に置いたライバーのLvよりLvが1大きい同じ#を持つライバーの場合、登場させる。\n■【トリガー：Y,V】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\nこのターン中、相手のライバー1枚はカラーコールできない。",
+    "illustrator": "鳴鹿",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "mill",
+            "target": "self",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "triggerColors": [
+          "Y",
+          "V"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-092",
+        "rarity": "CH",
+        "illustrator": "鳴鹿",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-092S",
+        "rarity": "CH★",
+        "illustrator": "鳴鹿",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-092SS",
+        "rarity": "CH★★",
+        "illustrator": "パセリ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-093",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "アルス・アルマル",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ちる",
+      "#ミッドナイト",
+      "#ロックオン"
+    ],
+    "text": "■【ブロッカー】(相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする)",
+    "illustrator": "ɐuɐu",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_attacked",
+        "oncePerTurn": false,
+        "keywords": [
+          "blocker"
+        ],
+        "categories": [
+          "orientation_control",
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-093",
+        "rarity": "N",
+        "illustrator": "ɐuɐu",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-093S",
+        "rarity": "N★",
+        "illustrator": "ɐuɐu",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-094",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "アルス・アルマル",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ちる",
+      "#ミッドナイト",
+      "#ロックオン"
+    ],
+    "text": "",
+    "illustrator": "ミーたろう",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-094",
+        "rarity": "N",
+        "illustrator": "ミーたろう",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-094S",
+        "rarity": "N★",
+        "illustrator": "ミーたろう",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-095",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "アルス・アルマル",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 7000,
+    "colors": [
+      "O",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ちる",
+      "#ミッドナイト",
+      "#ロックオン"
+    ],
+    "text": "■【相手のターン中】このカードがバトルによってログに置かれた時、そのバトルで勝利した相手のライバーを手札に戻してもよい。",
+    "illustrator": "中村エイト",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "removal"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-095",
+        "rarity": "SR",
+        "illustrator": "中村エイト",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-095S",
+        "rarity": "SR★",
+        "illustrator": "さとうぽて",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-095SS",
+        "rarity": "SR★★",
+        "illustrator": "さとうぽて",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-096",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "限定:#特異性",
+    "illustrator": "chilcy",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-096",
+        "rarity": "N",
+        "illustrator": "chilcy",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-096S",
+        "rarity": "N★",
+        "illustrator": "chilcy",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-097",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "限定:#特異性\n■【カラーコール成功時】このカードを手札に戻してもよい。こうした場合、自分のデッキの上から3枚を見て、その中からLv4以下の#特異性を持つライバー1枚までをヨコで登場させ、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "あみゅー",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-097",
+        "rarity": "R",
+        "illustrator": "あみゆー",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-097S",
+        "rarity": "R★",
+        "illustrator": "あみゆー",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-098",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "G",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "",
+    "illustrator": "とり餡子",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-098",
+        "rarity": "N",
+        "illustrator": "とり餡子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-098S",
+        "rarity": "N★",
+        "illustrator": "とり餡子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-099",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "O",
+      "G",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【登場時】相手の裏のカラーカード1枚を表にする。表にしたカードがこのカードの持つ色の場合、このターン中、このカードのパワー+3000。",
+    "illustrator": "巻羊",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod",
+          "color_control"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 3000,
+            "scope": "self"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-099",
+        "rarity": "N",
+        "illustrator": "巻羊",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-099S",
+        "rarity": "N★",
+        "illustrator": "巻羊",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-100",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 7000,
+    "colors": [
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "■【自分のターン中】このカード以外の自分のライバーすべてのパワー+1000。",
+    "illustrator": "荒野",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_my_turn",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 1000,
+            "scope": "all",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "is_self",
+                  "value": false
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-100",
+        "rarity": "R",
+        "illustrator": "荒野",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-100S",
+        "rarity": "R★",
+        "illustrator": "荒野",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-101",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "倉持めると",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■自分のLv3以上の#特異性を持つライバーがいる場合、このカードのパワー+2000。",
+    "illustrator": "芳月みちる",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "continuous",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 2000,
+            "scope": "self"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-101",
+        "rarity": "N",
+        "illustrator": "芳月みちる",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-101S",
+        "rarity": "N★",
+        "illustrator": "芳月みちる",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-102",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "倉持めると",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【登場時】このカード以外の自分の#特異性を持つライバー1枚をログに置いてもよい。こうした場合、相手のLv1以下のライバー1枚を手札に戻す。",
+    "illustrator": "とり餡子",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [],
+        "actions": [
+          {
+            "type": "return_to_hand",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 1
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-102",
+        "rarity": "N",
+        "illustrator": "とり餡子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-102S",
+        "rarity": "N★",
+        "illustrator": "とり餡子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-103",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "倉持めると",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "限定:#特異性\n■【カラーコール成功時】このカードを手札に戻してもよい。こうした場合、自分のデッキの上から3枚を見て、その中からLv4以下の#特異性を持つライバー1枚までをヨコで登場させ、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "あみゅー",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-103",
+        "rarity": "R",
+        "illustrator": "あみゆー",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-103S",
+        "rarity": "R★",
+        "illustrator": "あみゆー",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-104",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "倉持めると",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 7000,
+    "colors": [
+      "R",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【登場時】自分の手札1枚をログに置いてもよい。こうした場合、このカードをタテにし、このターン中、パワー+2000。",
+    "illustrator": "ドルストイ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod",
+          "orientation_control"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 2000,
+            "scope": "self"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-104",
+        "rarity": "SR",
+        "illustrator": "ドルストイ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-104S",
+        "rarity": "SR★",
+        "illustrator": "三守なかば",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-104SS",
+        "rarity": "SR★★",
+        "illustrator": "三守なかば",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-105",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "獅子堂あかり",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【登場時】カード1枚を引き、自分の手札1枚をデッキの上に置く。",
+    "illustrator": "ナナシ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [],
+        "actions": [
+          {
+            "type": "draw",
+            "target": "self",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-105",
+        "rarity": "N",
+        "illustrator": "ナナシ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-105S",
+        "rarity": "N★",
+        "illustrator": "ナナシ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-106",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "獅子堂あかり",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【相手のターン中】このカードがヨコの場合、「獅子堂あかり」以外の自分の#特異性を持つライバーすべてのパワー+1000。",
+    "illustrator": "喜ノ崎ユオ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_opp_turn",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 1000,
+            "scope": "all",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "self"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "logic": "NOT",
+                  "child": {
+                    "field": "name",
+                    "value": "獅子堂あかり"
+                  }
+                },
+                {
+                  "field": "tag",
+                  "value": "#特異性"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-106",
+        "rarity": "N",
+        "illustrator": "喜ノ崎ユオ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-106S",
+        "rarity": "N★",
+        "illustrator": "喜ノ崎ユオ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-107",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "獅子堂あかり",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "O",
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "限定:#特異性\n■【カラーコール成功時】このカードを手札に戻してもよい。こうした場合、自分のデッキの上から3枚を見て、その中からLv4以下の#特異性を持つライバー1枚までをヨコで登場させ、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "あみゅー",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_color_call",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "summon"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-107",
+        "rarity": "R",
+        "illustrator": "あみゆー",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-107S",
+        "rarity": "R★",
+        "illustrator": "あみゆー",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-108",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR★★",
+    "type": "LIVER",
+    "name": "獅子堂あかり",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■各ターン中、相手の攻撃によってこのカードが初めてログに置かれる際、このカードをログに置く代わりに自分の手札の#特異性を持つカード1枚をログに置くことができる。",
+    "illustrator": "栖",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "defense"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-108",
+        "rarity": "SR",
+        "illustrator": "いちかわはる",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-108S",
+        "rarity": "SR★",
+        "illustrator": "緜",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-108SS",
+        "rarity": "SR★★",
+        "illustrator": "緜",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-109",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葉加瀬冬雪",
+    "cardClass": "stella",
+    "level": 9,
+    "power": 0,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■【登場時】相手のライバーすべてをログに置く。その後、このターン中、このカードのパワー+3000000000000し、相手の効果によってログに置かれない。",
+    "illustrator": "ゆずしお",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "power_mod",
+          "removal"
+        ],
+        "actions": [
+          {
+            "type": "power_mod",
+            "amount": 3000000000000,
+            "scope": "self"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-109",
+        "rarity": "N",
+        "illustrator": "ゆずしお",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-109S",
+        "rarity": "N★",
+        "illustrator": "ゆずしお",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-110",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "葉山舞鈴",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ミッドナイト"
+    ],
+    "text": "■【登場時】自分のデッキの上から5枚を見て、好きな順番で並び替え、デッキの上か下に置く。",
+    "illustrator": "むぎちゃ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-110",
+        "rarity": "R",
+        "illustrator": "むぎちゃ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-110S",
+        "rarity": "R★",
+        "illustrator": "むぎちゃ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-111",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葉山舞鈴",
+    "cardClass": "stella",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "G",
+      "B",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ミッドナイト"
+    ],
+    "text": "",
+    "illustrator": "つのしまくじら",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-111",
+        "rarity": "N",
+        "illustrator": "つのしまくじら",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-111S",
+        "rarity": "N★",
+        "illustrator": "つのしまくじら",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-112",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "魔使マオ",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 4000,
+    "colors": [
+      "Y",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#クリエイター",
+      "#組織",
+      "#Brown"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を見て、その中から1枚を手札に加え、1枚をデッキの上に置き、残りをデッキの下に置く。",
+    "illustrator": "もきゅ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-112",
+        "rarity": "R",
+        "illustrator": "もきゅ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-112S",
+        "rarity": "R★",
+        "illustrator": "もきゅ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-113",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "魔使マオ",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#クリエイター",
+      "#組織",
+      "#Brown"
+    ],
+    "text": "■フィールドのこのカードが自分の効果によってログに置かれた時、相手のLv1以下のライバー1枚を手札に戻してもよい。",
+    "illustrator": "夕子",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_sent_to_log",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": []
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-113",
+        "rarity": "N",
+        "illustrator": "夕子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-113S",
+        "rarity": "N★",
+        "illustrator": "夕子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-114",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "【限定:同じ#】\n■【登場時】相手のカラーカードがすべて表の場合、相手のLv1以下のライバー1枚を手札に戻す。",
+    "illustrator": "すなれ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "condition": {
+          "kind": "all_colors_face_up",
+          "owner": "opp"
+        },
+        "actions": [
+          {
+            "type": "return_to_hand",
+            "scope": "pick_one",
+            "filter": {
+              "logic": "AND",
+              "children": [
+                {
+                  "field": "owner",
+                  "value": "opp"
+                },
+                {
+                  "field": "zone",
+                  "value": "field"
+                },
+                {
+                  "field": "type",
+                  "value": "liver"
+                },
+                {
+                  "field": "level",
+                  "op": "<=",
+                  "value": 1
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-114",
+        "rarity": "N",
+        "illustrator": "すなれ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-114S",
+        "rarity": "N★",
+        "illustrator": "すなれ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-115",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 6000,
+    "colors": [
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "■【登場時】自分のデッキの上から1枚をログに置く。ログに置いたカードがこのカードと同じ#を持つ、Lv2以下のライバーの場合、登場させる。",
+    "illustrator": "yu-ri",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_play",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "summon"
+        ],
+        "actions": [
+          {
+            "type": "mill",
+            "target": "self",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-115",
+        "rarity": "SR",
+        "illustrator": "yu-ri",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-115S",
+        "rarity": "SR★",
+        "illustrator": "しんいし智歩",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-115SS",
+        "rarity": "SR★★",
+        "illustrator": "しんいし智歩",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-116",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "Y",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "",
+    "illustrator": "つなかわ",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-116",
+        "rarity": "N",
+        "illustrator": "つなかわ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-116S",
+        "rarity": "N★",
+        "illustrator": "つなかわ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-117",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "手品の準備",
+    "cardClass": "stella",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "【限定:同じ#】\n■カード3枚を引き、自分の手札3枚を好きな順番で並び替え、デッキの上か下に置く。",
+    "illustrator": "東子",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [],
+        "actions": [
+          {
+            "type": "draw",
+            "target": "self",
+            "count": 3
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-117",
+        "rarity": "N",
+        "illustrator": "東子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-117S",
+        "rarity": "N★",
+        "illustrator": "東子",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-118",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "大敗",
+    "cardClass": "stella",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師"
+    ],
+    "text": "■自分の手札のLv3以下のカード1枚をログに置いてもよい。ログに置いたカードと同じLvの相手のライバーすべてを手札に戻す。",
+    "illustrator": "mowa",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "event",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "removal"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-118",
+        "rarity": "N",
+        "illustrator": "mowa",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-118S",
+        "rarity": "N★",
+        "illustrator": "mowa",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-119",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "掴み取るためのステージ",
+    "cardClass": "stella",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "限定:#特異性\n■【起動メイン】【ターン1回】自分のデッキの上から3枚を見て、その中からを#特異性持つカード1枚までを公開し、手札に加え、残りを好きな順番でデッキの上に置く。その後、自分の手札1枚をデッキの上に置く。",
+    "illustrator": "ORSO Inc.",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ],
+        "actions": [
+          {
+            "type": "search_top_to_hand",
+            "count": 3,
+            "filter": {
+              "field": "tag",
+              "value": "#特異性"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-119",
+        "rarity": "N",
+        "illustrator": "ORSO inc.",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-119S",
+        "rarity": "N★",
+        "illustrator": "ORSO inc.",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-120",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "マジックステージ",
+    "cardClass": "stella",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "【限定:同じ#】\n■【起動メイン】【ターン1回】カード1枚を引き、自分の手札1枚をデッキの上に置く。",
+    "illustrator": "茶椿",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": true,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "activate_main",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [],
+        "actions": [
+          {
+            "type": "draw",
+            "target": "self",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-120",
+        "rarity": "N",
+        "illustrator": "茶椿",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-120S",
+        "rarity": "N★",
+        "illustrator": "茶椿",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-121",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "おせき班",
+    "cardClass": "sol",
+    "cardClasses": [
+      "sol",
+      "stella"
+    ],
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "O"
+    ],
+    "tags": [
+      "#Brown"
+    ],
+    "text": "■【自分のターン終了時】自分の#Brown を持つライバー1枚をログに置いてもよい。こうした場合、ログに置いたカードよりLvが1大きい、自分の手札の#Brown を持つライバー1枚をヨコで登場させてもよい。\n■【トリガー：O】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\nこのターン中、相手のOの色を持たないライバー1枚は、攻撃とカラーコールができない。",
+    "illustrator": "Inooka",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "on_turn_end",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "summon"
+        ]
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "color_control"
+        ],
+        "triggerColors": [
+          "O"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-121",
+        "rarity": "CH",
+        "illustrator": "Inooka",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-121S",
+        "rarity": "CH★",
+        "illustrator": "Inooka",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-121SS",
+        "rarity": "CH★★",
+        "illustrator": null,
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-122",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "さくゆい",
+    "cardClass": "luna",
+    "cardClasses": [
+      "luna",
+      "comet"
+    ],
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "R"
+    ],
+    "tags": [
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "■【ターン1回】自分のLv5以上の#ゲーマー を持つライバーが登場した時、自分のデッキの上から1枚をログに置く。ログに置いたカードがライバーの、「笹木咲」か「椎名唯華」の場合、手札に加えてもよい。\n■【トリガー：R】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\n自分のデッキをシャッフルし、デッキの上から1枚をログに置く。そのカードが、#ゲーマー を持つイベントの場合、発動する。",
+    "illustrator": "yu-ri",
+    "deckRules": {
+      "upperLimit": 4,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [
+      {
+        "id": "ab1",
+        "blockIndex": 0,
+        "timing": "continuous",
+        "oncePerTurn": true,
+        "keywords": [],
+        "categories": [
+          "deck_search"
+        ],
+        "actions": [
+          {
+            "type": "mill",
+            "target": "self",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "ab2",
+        "blockIndex": 1,
+        "timing": "trigger",
+        "oncePerTurn": false,
+        "keywords": [],
+        "categories": [
+          "deck_search",
+          "color_control"
+        ],
+        "triggerColors": [
+          "R"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-122",
+        "rarity": "CH",
+        "illustrator": "yu-ri",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-122S",
+        "rarity": "CH★",
+        "illustrator": "yu-ri",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      },
+      {
+        "managementNo": "NJ-BP01-122SS",
+        "rarity": "CH★★",
+        "illustrator": "雨傘ゆん",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-123",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "IO★",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "",
+    "illustrator": "501",
+    "deckRules": {
+      "upperLimit": 1,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-123",
+        "rarity": "IO",
+        "illustrator": "501",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-123S",
+        "rarity": "IO★",
+        "illustrator": "501",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-124",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "IO",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "",
+    "illustrator": "小路さこ",
+    "deckRules": {
+      "upperLimit": 1,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-124",
+        "rarity": "IO",
+        "illustrator": "小路さこ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-124S",
+        "rarity": "IO★",
+        "illustrator": "小路さこ",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-125",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "IO",
+    "type": "LIVER",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "",
+    "illustrator": "いちかわはる",
+    "deckRules": {
+      "upperLimit": 1,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-125",
+        "rarity": "IO",
+        "illustrator": "いちかわはる",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-125S",
+        "rarity": "IO★",
+        "illustrator": "いちかわはる",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  },
+  {
+    "cardNumber": "NJ-BP01-126",
+    "setCode": "BP01",
+    "product": "BP01 COLORS IGNITION 虹の幕開け",
+    "rarity": "IO★",
+    "type": "LIVER",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "",
+    "illustrator": "ne-on",
+    "deckRules": {
+      "upperLimit": 1,
+      "limitedSameTag": false,
+      "limitedTag": null
+    },
+    "abilities": [],
+    "variants": [
+      {
+        "managementNo": "NJ-BP01-126",
+        "rarity": "IO",
+        "illustrator": "ne-on",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": true
+      },
+      {
+        "managementNo": "NJ-BP01-126S",
+        "rarity": "IO★",
+        "illustrator": "ne-on",
+        "product": "BP01 COLORS IGNITION 虹の幕開け",
+        "isDefault": false
+      }
+    ],
+    "source": "official"
+  }
+]

@@ -1,0 +1,4622 @@
+[
+  {
+    "file": "HVlerffb0AAm2KE.jpg",
+    "cardNumber": "NJ-BP01-001",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "V"
+    ],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "■【起動メイン】【ターン1回】「剣持刀也」以外の自分の#弾丸を持つライバー1枚をヨコにすることで、このターン中、自分の「剣持刀也」のライバー1枚のパワーをヨコにしたカードのパワー分+する。その後、相手に自分のカラーカード1枚を表にさせる。\n■【トリガー：V】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\n相手のヨコのライバー1枚は、次の相手のスタートフェイズにタテにならない。",
+    "illustrator": "スオウ",
+    "files": [
+      "HVlerffb0AAm2KE.jpg",
+      "HVmjW7saMAA5vP6.jpg"
+    ]
+  },
+  {
+    "file": "HXhFOwIakAAU1u2.jpg",
+    "cardNumber": "NJ-BP01-002",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "でびでび・でびる",
+    "cardClass": "sol",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "V"
+    ],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "■各ターン中、相手が初めてカラーコールした時、自分のヨコの「でびでび・でびる」のライバー1枚をログに置いてもよい。こうした場合、このカラーコールを中止する。\n■【トリガー：V】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\n自分のデッキを見て、その中からLv1以下の「でびでび・でびる」のライバー1枚までを登場させ、デッキをシャッフルする。",
+    "illustrator": "TAP岡",
+    "files": [
+      "HXhFOwIakAAU1u2.jpg"
+    ]
+  },
+  {
+    "file": "HV2G-mEbIAAHRRW.jpg",
+    "cardNumber": "NJ-BP01-003",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "家長むぎ",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#弾丸"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を見て、その中から#弾丸を持つカード1枚までを公開し、手札に加え、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "すわだ",
+    "files": [
+      "HV2G-mEbIAAHRRW.jpg"
+    ]
+  },
+  {
+    "file": "HVrzfMsagAAYsPG.jpg",
+    "cardNumber": "NJ-BP01-004",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "家長むぎ",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "O",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#弾丸"
+    ],
+    "text": "",
+    "illustrator": "竹花ノート",
+    "files": [
+      "HVrzfMsagAAYsPG.jpg"
+    ]
+  },
+  {
+    "file": "HVqoQ4sbIAAqZ4H.jpg",
+    "cardNumber": "NJ-BP01-005",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "【限定:同じ#】",
+    "illustrator": "ほーじろ",
+    "files": [
+      "HVqoQ4sbIAAqZ4H.jpg"
+    ]
+  },
+  {
+    "file": "HV6FLrYbYAAEBj-.jpg",
+    "cardNumber": "NJ-BP01-006",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "■「剣持刀也」以外の自分のライバーが攻撃された時、ヨコのこのカードをログに置いてもよい。こうした場合、このバトルを中止する。",
+    "illustrator": "むじ",
+    "files": [
+      "HV6FLrYbYAAEBj-.jpg"
+    ]
+  },
+  {
+    "file": "HV7Jhuda0AAzJrH.jpg",
+    "cardNumber": "NJ-BP01-007",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "■【相手のターン中】このカードがバトルによってログに置かれた時、自分のログの#弾丸を持つライバーが4枚以上の場合、相手のカラーカード1枚を表にする。",
+    "illustrator": "まっぷ",
+    "files": [
+      "HV7Jhuda0AAzJrH.jpg"
+    ]
+  },
+  {
+    "file": "HVvx--2bQAAzhrR.jpg",
+    "cardNumber": "NJ-BP01-008",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "■【バトル勝利時】「剣持刀也」以外の自分の#弾丸を持つライバー1枚をタテにする。",
+    "illustrator": "心⑩",
+    "files": [
+      "HVvx--2bQAAzhrR.jpg"
+    ]
+  },
+  {
+    "file": "HV07lcgagAA2RVr.jpg",
+    "cardNumber": "NJ-BP01-009",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "■【登場時】自分のログにライバーの、「家長むぎ」と「伏見ガク」と「夕陽リリ」がある場合、このターン中、このカードはすべての色を得る。",
+    "illustrator": "タカヤマ トシアキ",
+    "files": [
+      "HV07lcgagAA2RVr.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-010.png",
+    "cardNumber": "NJ-BP01-010",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "シェリン・バーガンディ",
+    "cardClass": "sol",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#フラワー",
+      "#益荒男",
+      "#Brown"
+    ],
+    "text": "【限定:同じ#】",
+    "illustrator": "ゆっ子",
+    "files": [
+      "NJ-BP01-010.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-011.png",
+    "cardNumber": "NJ-BP01-011",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "シェリン・バーガンディ",
+    "cardClass": "sol",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "O",
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#フラワー",
+      "#益荒男",
+      "#Brown"
+    ],
+    "text": "■【登場時】色を1つ宣言し、相手の裏のカラーカード1枚を表にする。表にしたカードが宣言した色の場合、このカードをタテにし、このターン中、パワー+2000。",
+    "illustrator": "ジワタネホ",
+    "files": [
+      "NJ-BP01-011.png"
+    ]
+  },
+  {
+    "file": "HX75Wz_a8AA8Xi8.jpg",
+    "cardNumber": "NJ-BP01-012",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "鷹宮リオン",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 2000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#お嬢様"
+    ],
+    "text": "限定:「でびでび・でびる」\n■【登場時】自分のデッキの上から3枚を見て、その中から#お嬢様か#ふわふわを持つカード1枚までを公開し、手札に加え、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "ひと和",
+    "files": [
+      "HX75Wz_a8AA8Xi8.jpg"
+    ]
+  },
+  {
+    "file": "HXnSwxybAAAzRzF.jpg",
+    "cardNumber": "NJ-BP01-013",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "鷹宮リオン",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#お嬢様"
+    ],
+    "text": "■【ターン1回】「鷹宮リオン」以外の自分のライバーが攻撃された時、このバトル中、攻撃されたカードのパワー+1000。",
+    "illustrator": "タクワンコ",
+    "files": [
+      "HXnSwxybAAAzRzF.jpg"
+    ]
+  },
+  {
+    "file": "HX60ciqbEAAbvXT.jpg",
+    "cardNumber": "NJ-BP01-014",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "鷹宮リオン",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#お嬢様"
+    ],
+    "text": "■【登場時】このカード以外の自分のライバー1枚をログに置いてもよい。こうした場合、相手のLv2以下のヨコのライバー1枚をログに置く。",
+    "illustrator": "国府田ハヤト",
+    "files": [
+      "HX60ciqbEAAbvXT.jpg"
+    ]
+  },
+  {
+    "file": "HXxl4MAaoAErHNf.jpg",
+    "cardNumber": "NJ-BP01-015",
+    "rarity": "SR★★",
+    "type": "LIVER",
+    "name": "鷹宮リオン",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#お嬢様"
+    ],
+    "text": "■各ターン中、このカードが初めて攻撃された時、このカード以外の自分のライバー1枚をログに置いてもよい。こうした場合、この攻撃を中止する。",
+    "illustrator": "中村エイト",
+    "files": [
+      "HXxl4MAaoAErHNf.jpg"
+    ]
+  },
+  {
+    "file": "HV_ObIkaUAAieS4.jpg",
+    "cardNumber": "NJ-BP01-016",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "■【タテになった時】相手は自身のタテのライバー1枚をヨコにする。",
+    "illustrator": "KII",
+    "files": [
+      "HV_ObIkaUAAieS4.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-017.png",
+    "cardNumber": "NJ-BP01-017",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "でびでび・でびる",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "",
+    "illustrator": ".suke",
+    "files": [
+      "NJ-BP01-017.png"
+    ]
+  },
+  {
+    "file": "HX67UVxaYAARHKA.jpg",
+    "cardNumber": "NJ-BP01-018",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "でびでび・でびる",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "",
+    "illustrator": "塗壁",
+    "files": [
+      "HX67UVxaYAARHKA.jpg"
+    ]
+  },
+  {
+    "file": "HXwhQN2bAAAyiNw.jpg",
+    "cardNumber": "NJ-BP01-019",
+    "rarity": "SR★★",
+    "type": "LIVER",
+    "name": "でびでび・でびる",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "■フィールドのこのカードが自分の効果によってログに置かれた時、相手のライバー1枚を選び、ヨコにする。選んだカードは、次の相手のスタートフェイズにタテにならない。",
+    "illustrator": "おしぶ",
+    "files": [
+      "HXwhQN2bAAAyiNw.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-020.png",
+    "cardNumber": "NJ-BP01-020",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "でびでび・でびる",
+    "cardClass": "sol",
+    "level": 4,
+    "power": 9000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "■【登場時】このカードをタテにし、このターン中、パワー+2000。",
+    "illustrator": "SOWAO。",
+    "files": [
+      "NJ-BP01-020.png"
+    ]
+  },
+  {
+    "file": "HV2Ah5za0AAGSNG.jpg",
+    "cardNumber": "NJ-BP01-021",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "伏見ガク",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#勝負師",
+      "#弾丸",
+      "#トウライユーン"
+    ],
+    "text": "■このカード以外の自分の#弾丸を持つライバーがバトルに勝利した時、このカードと自分の手札1枚をログに置いてもよい。こうした場合、自分のログのLv4以下の「剣持刀也」のライバー1枚を登場させる。",
+    "illustrator": "soy太郎",
+    "files": [
+      "HV2Ah5za0AAGSNG.jpg"
+    ]
+  },
+  {
+    "file": "HVrs55Xa0AAajvP.jpg",
+    "cardNumber": "NJ-BP01-022",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "伏見ガク",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "O",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#勝負師",
+      "#弾丸",
+      "#トゥライユーン"
+    ],
+    "text": "",
+    "illustrator": "ほーじろ",
+    "files": [
+      "HVrs55Xa0AAajvP.jpg"
+    ]
+  },
+  {
+    "file": "HV1CUowaMAA8AvC.jpg",
+    "cardNumber": "NJ-BP01-023",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "夕陽リリ",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#弾丸"
+    ],
+    "text": "■【ターン1回】このカード以外の自分の#弾丸を持つライバーがバトルに勝利した時、相手のカラーカード1枚を表にする。",
+    "illustrator": "めばる",
+    "files": [
+      "HV1CUowaMAA8AvC.jpg"
+    ]
+  },
+  {
+    "file": "HVqvDVebcAAizwu.jpg",
+    "cardNumber": "NJ-BP01-024",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夕陽リリ",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#弾丸"
+    ],
+    "text": "",
+    "illustrator": "ねづみどし",
+    "files": [
+      "HVqvDVebcAAizwu.jpg"
+    ]
+  },
+  {
+    "file": "HX1q4PKbwAAGGuB.jpg",
+    "cardNumber": "NJ-BP01-025",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "レン ゾット",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#異能学科"
+    ],
+    "text": "■【ブロッカー】（相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする）",
+    "illustrator": "REO",
+    "files": [
+      "HX1q4PKbwAAGGuB.jpg"
+    ]
+  },
+  {
+    "file": "HX1xrzlbQAAXLPO.jpg",
+    "cardNumber": "NJ-BP01-026",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "レン ゾット",
+    "cardClass": "sol",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "O",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#異能学科"
+    ],
+    "text": "■【登場時】自分のログのLv1以下の#ふわふわを持つライバー1枚を選び、ヨコで登場させてもよい。自分のにじエリアのカラーカードが6枚以上の場合、代わりに3枚までを選ぶ。",
+    "illustrator": "もったり",
+    "files": [
+      "HX1xrzlbQAAXLPO.jpg"
+    ]
+  },
+  {
+    "file": "HX2vmmubQAAI1_n.jpg",
+    "cardNumber": "NJ-BP01-027",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "寝かしつけ",
+    "cardClass": "sol",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "■相手のヨコのライバー1枚は、次の相手のスタートフェイズにタテにならない。",
+    "illustrator": "縫典",
+    "files": [
+      "HX2vmmubQAAI1_n.jpg"
+    ]
+  },
+  {
+    "file": "HXsi0GBa0AAfFHq.jpg",
+    "cardNumber": "NJ-BP01-028",
+    "rarity": "R",
+    "type": "EVENT",
+    "name": "月夜にかかる魔法",
+    "cardClass": "sol",
+    "level": 4,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#お嬢様",
+      "#ふわふわ"
+    ],
+    "text": "限定:「でびでび・でびる」\n■自分のログが20枚以上の場合、Lvの合計が4以下になるように、自分のログのライバーの、「でびでび・でびる」と「鷹宮リオン」1枚ずつまでを登場させる。",
+    "illustrator": "トナミカンジ",
+    "files": [
+      "HXsi0GBa0AAfFHq.jpg"
+    ]
+  },
+  {
+    "file": "HX7_0-GbsAAgG_n.jpg",
+    "cardNumber": "NJ-BP01-029",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "あくまのす",
+    "cardClass": "sol",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#ふわふわ",
+      "#B級",
+      "#Brown"
+    ],
+    "text": "■【相手のターン中】自分の「でびでび・でびる」のライバーがバトルによってログに置かれた時、そのライバーをこのカードの下に置く。その後、このカードの下のカードが3枚以上の場合、このカードをログに置き、自分のログのLv3以下の「でびでび・でびる」のライバー1枚をヨコで登場させる。",
+    "illustrator": "黒井ススム",
+    "files": [
+      "HX7_0-GbsAAgG_n.jpg"
+    ]
+  },
+  {
+    "file": "HVr6pPdaEAE6xiB.jpg",
+    "cardNumber": "NJ-BP01-030",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "4発の弾丸",
+    "cardClass": "sol",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#弾丸"
+    ],
+    "text": "■【ターン1回】自分の#弾丸を持つライバーがバトルに勝利した時、そのカードで相手の裏のカラーカードにSPコールする。（SPコールは【ブロッカー】などで中止されない）",
+    "illustrator": "竹花ノート/ねづみどし/ほーじろ",
+    "files": [
+      "HVr6pPdaEAE6xiB.jpg"
+    ]
+  },
+  {
+    "file": "HX_-Ydva4AA6ecv.jpg",
+    "cardNumber": "NJ-BP01-031",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "B"
+    ],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分の手札の「熱き勝負師たち」のステージ1枚を登場させてもよい。\n■【トリガー：B】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\n自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべて同じLvだった場合、相手のパワー8000以下のヨコのライバー1枚をログに置く。",
+    "illustrator": "わいあっと",
+    "files": [
+      "HX_-Ydva4AA6ecv.jpg",
+      "HYBDAeNbkAAlKDu.jpg"
+    ]
+  },
+  {
+    "file": "HWEYLP7bUAAErga.jpg",
+    "cardNumber": "NJ-BP01-032",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "椎名唯華",
+    "cardClass": "luna",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "R",
+      "O",
+      "B"
+    ],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "■【トリガー：R O B】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\n自分のデッキをシャッフルし、デッキの上から1枚をログに置く。そのカードが#ゲーマーを持つイベントの場合、発動する。",
+    "illustrator": "ne-on",
+    "files": [
+      "HWEYLP7bUAAErga.jpg"
+    ]
+  },
+  {
+    "file": "HWKsosuaMAA5OEZ.jpg",
+    "cardNumber": "NJ-BP01-033",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "赤羽葉子",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 2000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "【限定:同じ#】\n■【登場時】自分のログの#ゲーマーを持つイベント1枚をデッキの下に置いてもよい。こうした場合、カード1枚を引く。",
+    "illustrator": "すなれ",
+    "files": [
+      "HWKsosuaMAA5OEZ.jpg"
+    ]
+  },
+  {
+    "file": "HWVHLa_bIAAAruo.jpg",
+    "cardNumber": "NJ-BP01-034",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "赤羽葉子",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "■【ブロッカー】（相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする）",
+    "illustrator": "chilcy",
+    "files": [
+      "HWVHLa_bIAAAruo.jpg"
+    ]
+  },
+  {
+    "file": "HWY-gd3bcAAwqwe.jpg",
+    "cardNumber": "NJ-BP01-035",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "赤羽葉子",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 5000,
+    "colors": [
+      "O",
+      "G",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "■このカードがバトルによってログに置かれた時、自分のログのLv3以下の#ゲーマーを持つイベント1枚を発動してもよい。その後、発動したイベントをデッキの下に置く。",
+    "illustrator": "クロがねや",
+    "files": [
+      "HWY-gd3bcAAwqwe.jpg"
+    ]
+  },
+  {
+    "file": "HYQfX2Fa0AAGVCU.jpg",
+    "cardNumber": "NJ-BP01-036",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 0,
+    "power": 6000,
+    "colors": [
+      "Y",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。その中にLv3ではないカードがある場合、このカードをログに置く。",
+    "illustrator": "モサコ",
+    "files": [
+      "HYQfX2Fa0AAGVCU.jpg"
+    ]
+  },
+  {
+    "file": "HYQsyN6aMAACLpw.jpg",
+    "cardNumber": "NJ-BP01-037",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "",
+    "illustrator": "夕城",
+    "files": [
+      "HYQsyN6aMAACLpw.jpg"
+    ]
+  },
+  {
+    "file": "HYFH_NobUAAlYxA.jpg",
+    "cardNumber": "NJ-BP01-038",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "Y",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべて同じLvの場合、相手のカラーカード1枚を表にする。その後、このターン中、自分の#勝負師を持つライバー1枚はすべての色を得る。",
+    "illustrator": "犬月煙",
+    "files": [
+      "HYFH_NobUAAlYxA.jpg"
+    ]
+  },
+  {
+    "file": "HYLVyV6bgAA7Ul_.jpg",
+    "cardNumber": "NJ-BP01-039",
+    "rarity": "SR★★",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべて同じLvの場合、自分のログのLv3以下の#勝負師を持つライバー1枚をヨコで登場させてもよい。それ以外の場合、相手のカラーカード1枚を表にする。",
+    "illustrator": "en",
+    "files": [
+      "HYLVyV6bgAA7Ul_.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-040.png",
+    "cardNumber": "NJ-BP01-040",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "■【登場時】自分のログが20枚以上の場合、このカードで相手の裏のカラーカードにSPコールする。(SPコールは【ブロッカー】などで中止されない)",
+    "illustrator": "P-POCO",
+    "files": [
+      "NJ-BP01-040.png"
+    ]
+  },
+  {
+    "file": "HWJhYMEbQAAeuxz.jpg",
+    "cardNumber": "NJ-BP01-041",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "椎名唯華",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "■このカードと同じ#を持つイベントを発動する際、フィールドのこのカードは2枚分のコストにできる。",
+    "illustrator": "喜ノ崎ユオ",
+    "files": [
+      "HWJhYMEbQAAeuxz.jpg"
+    ]
+  },
+  {
+    "file": "HWeHsYeaQAAie7U.jpg",
+    "cardNumber": "NJ-BP01-042",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "椎名唯華",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "",
+    "illustrator": "Ginlear",
+    "files": [
+      "HWeHsYeaQAAie7U.jpg"
+    ]
+  },
+  {
+    "file": "HWOrPPdaQAAvVCv.jpg",
+    "cardNumber": "NJ-BP01-043",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "椎名唯華",
+    "cardClass": "luna",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "Y",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "■【登場時】自分のデッキをシャッフルし、デッキの上から1枚をログに置く。そのカードが#ゲーマーを持つイベントの場合、発動する。それ以外の場合、自分のログの「霊の導き」のイベント1枚を手札に加えてもよい。",
+    "illustrator": "ももしき",
+    "files": [
+      "HWOrPPdaQAAvVCv.jpg"
+    ]
+  },
+  {
+    "file": "HWfMfWsbUAAYRcA.jpg",
+    "cardNumber": "NJ-BP01-044",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "椎名唯華",
+    "cardClass": "luna",
+    "level": 7,
+    "power": 16000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "",
+    "illustrator": "Ranha",
+    "files": [
+      "HWfMfWsbUAAYRcA.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-045.png",
+    "cardNumber": "NJ-BP01-045",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "早瀬走",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 7000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#フラワー",
+      "#B級"
+    ],
+    "text": "■【カラーコール成功時】このカードをログに置いてもよい。こうした場合、このカードと同じ#を持つ、自分のLv5以下のライバー1枚をタテにする。",
+    "illustrator": "西沢5㍉",
+    "files": [
+      "NJ-BP01-045.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-046.png",
+    "cardNumber": "NJ-BP01-046",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "早瀬走",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "Y",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#フラワー",
+      "#B級"
+    ],
+    "text": "■【タテになった時】このカードをログに置いてもよい。こうした場合、カード1枚を引き、このカードと同じ#を持つ、自分の手札のLv5以下のライバー1枚を登場させてもよい。",
+    "illustrator": "もったり",
+    "files": [
+      "NJ-BP01-046.png"
+    ]
+  },
+  {
+    "file": "HYPa3QYbkAAbJPh.jpg",
+    "cardNumber": "NJ-BP01-047",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "舞元啓介",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "Y",
+      "G",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#益荒男"
+    ],
+    "text": "■【登場時】自分の手札1枚をログに置いてもよい。こうした場合、自分のデッキの上から3枚を見て、その中からこのカードと同じ#を持つカード1枚までを公開し、手札に加え、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "ぶい",
+    "files": [
+      "HYPa3QYbkAAbJPh.jpg"
+    ]
+  },
+  {
+    "file": "HYGM6JdaIAAsQgv.jpg",
+    "cardNumber": "NJ-BP01-048",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "舞元啓介",
+    "cardClass": "luna",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#益荒男"
+    ],
+    "text": "限定:#勝負師\n■デッキのこのカードはLv3として扱う。",
+    "illustrator": "さいのすけ",
+    "files": [
+      "HYGM6JdaIAAsQgv.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-049.png",
+    "cardNumber": "NJ-BP01-049",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "社築",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 4000,
+    "colors": [
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#いつメン",
+      "#音ゲーマー",
+      "#家族",
+      "#カードゲーマー",
+      "#クリエイター"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を見て、その中から1枚を手札に加え、1枚をログに置き、残りをデッキの上に置く。",
+    "illustrator": "ジワタネホ",
+    "files": [
+      "NJ-BP01-049.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-050.png",
+    "cardNumber": "NJ-BP01-050",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "社築",
+    "cardClass": "luna",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "O",
+      "Y",
+      "G",
+      "B",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#いつメン",
+      "#音ゲーマー",
+      "#家族",
+      "#カードゲーマー",
+      "#クリエイター"
+    ],
+    "text": "■【登場時】相手の裏のカラーカード1枚を表にする。表にしたカードがこのカードの持つ色の場合、自分のデッキの上から2枚を見て、その中から1枚を手札に加え、残りをデッキの上に置く。",
+    "illustrator": "キリタチ",
+    "files": [
+      "NJ-BP01-050.png"
+    ]
+  },
+  {
+    "file": "HYPhrMobYAAY-TC.jpg",
+    "cardNumber": "NJ-BP01-051",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "レイン・パターソン",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#アイドルダンス",
+      "#勝負師",
+      "#楽園",
+      "#ロックオン"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべてLv3の場合、カード1枚を引き、このターン中、このカードのパワー+4000。",
+    "illustrator": "海原カイロ",
+    "files": [
+      "HYPhrMobYAAY-TC.jpg"
+    ]
+  },
+  {
+    "file": "HYGToldbsAA1IjJ.jpg",
+    "cardNumber": "NJ-BP01-052",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "レイン・パターソン",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#アイドルダンス",
+      "#勝負師",
+      "#楽園",
+      "#ロックオン"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべて同じLvの場合、このターン中、相手のライバー1枚は【ブロッカー】を発動できない。",
+    "illustrator": "HICO",
+    "files": [
+      "HYGToldbsAA1IjJ.jpg"
+    ]
+  },
+  {
+    "file": "HWKzgLpasAAarDf.jpg",
+    "cardNumber": "NJ-BP01-053",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "赤羽葉子のこわいはなし",
+    "cardClass": "luna",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "■相手のライバー1枚を選ぶ。このターン中、選んだカードのパワー-2000し、さらに、攻撃とカラーコールができず、【ブロッカー】を発動できない。",
+    "illustrator": "黒井ススム",
+    "files": [
+      "HWKzgLpasAAarDf.jpg"
+    ]
+  },
+  {
+    "file": "HWT0pwRbYAEwK7G.jpg",
+    "cardNumber": "NJ-BP01-054",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "憑依バトル",
+    "cardClass": "luna",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "■パワーが異なるライバー合計2枚を選ぶ。2枚のうち、パワーの小さいライバー1枚をログに置く。",
+    "illustrator": "山本明慶",
+    "files": [
+      "HWT0pwRbYAEwK7G.jpg"
+    ]
+  },
+  {
+    "file": "HWKmBT0aUAAmAvV.jpg",
+    "cardNumber": "NJ-BP01-055",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "霊の導き",
+    "cardClass": "luna",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "【限定:同じ#】\n■自分のデッキをシャッフルし、デッキの上から1枚をログに置く。そのカードが「椎名唯華」のライバーの場合、登場させる。#ゲーマーを持つイベントの場合、発動する。",
+    "illustrator": "夕子",
+    "files": [
+      "HWKmBT0aUAAmAvV.jpg"
+    ]
+  },
+  {
+    "file": "HYQl-lnacAAbyH1.jpg",
+    "cardNumber": "NJ-BP01-056",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "勝負師の祈り",
+    "cardClass": "luna",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#益荒男"
+    ],
+    "text": "■自分のデッキの上から3枚を見て、その中からLv3以下の#勝負師を持つライバー1枚を登場させてもよい。残りを好きな順番で並び替え、デッキの上か下に置く。",
+    "illustrator": "SENNSU",
+    "files": [
+      "HYQl-lnacAAbyH1.jpg"
+    ]
+  },
+  {
+    "file": "HWfTHEhaQAApKlu.jpg",
+    "cardNumber": "NJ-BP01-057",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "虹の怪異",
+    "cardClass": "luna",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "限定:同じ#\n■相手のカラーカード1枚を表にする。その後、自分のログのLv2以下の#オカルトを持つライバー1枚を登場させてもよい。",
+    "illustrator": "稀八",
+    "files": [
+      "HWfTHEhaQAApKlu.jpg"
+    ]
+  },
+  {
+    "file": "HYGapDwa8AA1Rnx.jpg",
+    "cardNumber": "NJ-BP01-058",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "早撃ち",
+    "cardClass": "luna",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#アイドルダンス",
+      "#勝負師",
+      "#楽園",
+      "#ロックオン"
+    ],
+    "text": "■相手のパワー6000以下のライバー1枚をログに置く。その後、自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。公開したカードがすべて同じLvの場合、さらに相手のパワー6000以下のライバー1枚をログに置く。",
+    "illustrator": "umio",
+    "files": [
+      "HYGapDwa8AA1Rnx.jpg"
+    ]
+  },
+  {
+    "file": "HWU5ou-a8AAsnAe.jpg",
+    "cardNumber": "NJ-BP01-059",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "必中必殺",
+    "cardClass": "luna",
+    "level": 7,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#オカルト",
+      "#ゲーマー",
+      "#囚人",
+      "#伝説",
+      "#バンド"
+    ],
+    "text": "■相手のライバー3枚をログに置く。",
+    "illustrator": "おおたけおかゆ",
+    "files": [
+      "HWU5ou-a8AAsnAe.jpg"
+    ]
+  },
+  {
+    "file": "HYBJjS5bAAAYPyk.jpg",
+    "cardNumber": "NJ-BP01-060",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "熱き勝負師たち",
+    "cardClass": "luna",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師"
+    ],
+    "text": "限定:#勝負師\n■【自分のメインフェイズ開始時】このカードをログに置いてもよい。こうした場合、自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。それらがすべて同じLvの場合、自分の手札かセットエリアのLv5の#勝負師を持つライバー1枚をヨコで登場させてもよい。",
+    "illustrator": "mowa",
+    "files": [
+      "HYBJjS5bAAAYPyk.jpg"
+    ]
+  },
+  {
+    "file": "HWjRcWFawAANamb.jpg",
+    "cardNumber": "NJ-BP01-061",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "皇れお",
+    "cardClass": "comet",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "R",
+      "B"
+    ],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分の手札1枚をログに置くことで、相手のカラーカード1枚を表にする。\n■【トリガー：R B】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\n自分のログの「学園の保健室」のステージ1枚を登場させてもよい。",
+    "illustrator": "イサム",
+    "files": [
+      "HWjRcWFawAANamb.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-062.png",
+    "cardNumber": "NJ-BP01-062",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "B",
+      "I"
+    ],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分のセットエリアのカード1枚を手札に戻すことで、自分の手札1枚をセットエリアに置く。\n■【トリガー：B,I】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\n自分のログのLv4かLv5の「リゼ・ヘルエスタ」のライバー1枚をセットエリアに置いてもよい。(セットエリアにカードを置く際、すでに置いてあるカードはログに置く)",
+    "illustrator": "美和野らぐ",
+    "files": [
+      "NJ-BP01-062.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-063.png",
+    "cardNumber": "NJ-BP01-063",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "卯月コウ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#クリエイター",
+      "#少年魂"
+    ],
+    "text": "■【タテになった時】自分のデッキの上から3枚を見て、その中から1枚までをセットエリアに置き、残りを好きな順番でデッキの下に置く。(セットエリアにカードを置く際、すでに置いてあるカードはログに置く)",
+    "illustrator": "西花えま",
+    "files": [
+      "NJ-BP01-063.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-064.png",
+    "cardNumber": "NJ-BP01-064",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "卯月コウ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#クリエイター",
+      "#少年魂"
+    ],
+    "text": "",
+    "illustrator": "三瀬ゆづき",
+    "files": [
+      "NJ-BP01-064.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-065.png",
+    "cardNumber": "NJ-BP01-065",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "卯月コウ",
+    "cardClass": "comet",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#クリエイター",
+      "#少年魂"
+    ],
+    "text": "■【自分のターン終了時】このカードがヨコの場合、自分のLv1以下の「魔界ノりりむ」のライバー1枚をタテにする。",
+    "illustrator": "祷八",
+    "files": [
+      "NJ-BP01-065.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-066.png",
+    "cardNumber": "NJ-BP01-066",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "笹木咲",
+    "cardClass": "comet",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#囚人",
+      "#バンド"
+    ],
+    "text": "■【タテになった時】カード1枚を引く。",
+    "illustrator": "さまてる",
+    "files": [
+      "NJ-BP01-066.png"
+    ]
+  },
+  {
+    "file": "HWoh4j5a4AAolGM.jpg",
+    "cardNumber": "NJ-BP01-067",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "篠宮ゆの",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【相手のターン中】このカードがバトルによってログに置かれた時、自分のログの#学園を持つライバーが4枚以上の場合、相手のカラーカード1枚を表にする。",
+    "illustrator": "巡",
+    "files": [
+      "HWoh4j5a4AAolGM.jpg"
+    ]
+  },
+  {
+    "file": "HWtks-HaEAALCzO.jpg",
+    "cardNumber": "NJ-BP01-068",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "篠宮ゆの",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】「篠宮ゆの」以外の自分の#学園を持つライバー1枚をタテにする。",
+    "illustrator": "soy太郎",
+    "files": [
+      "HWtks-HaEAALCzO.jpg"
+    ]
+  },
+  {
+    "file": "HW-GaGQasAEV-ZF.jpg",
+    "cardNumber": "NJ-BP01-069",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "篠宮ゆの",
+    "cardClass": "comet",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "",
+    "illustrator": "心⑩",
+    "files": [
+      "HW-GaGQasAEV-ZF.jpg"
+    ]
+  },
+  {
+    "file": "HWpf3IHaQAI1hLN.jpg",
+    "cardNumber": "NJ-BP01-070",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "城瀬いすみ",
+    "cardClass": "comet",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "限定:#学園",
+    "illustrator": "まっぷ",
+    "files": [
+      "HWpf3IHaQAI1hLN.jpg"
+    ]
+  },
+  {
+    "file": "HW-NKbHaAAAHJW-.jpg",
+    "cardNumber": "NJ-BP01-071",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "城瀬いすみ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "",
+    "illustrator": "ぴろぴろ",
+    "files": [
+      "HW-NKbHaAAAHJW-.jpg"
+    ]
+  },
+  {
+    "file": "HWyucGVboAAEwgw.jpg",
+    "cardNumber": "NJ-BP01-072",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "城瀬いすみ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】相手のカラーカード2枚を表にする。",
+    "illustrator": "軟骨",
+    "files": [
+      "HWyucGVboAAEwgw.jpg"
+    ]
+  },
+  {
+    "file": "HWobAmQbIAAGL_9.jpg",
+    "cardNumber": "NJ-BP01-073",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "皇れお",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 2000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "限定:#学園\n■【登場時】自分のデッキを見て、その中から「学園の保健室」のステージ1枚までを公開し、手札に加え、デッキをシャッフルする。",
+    "illustrator": "馬車馬よしかず",
+    "files": [
+      "HWobAmQbIAAGL_9.jpg"
+    ]
+  },
+  {
+    "file": "HW9IqFcb0AE_peV.jpg",
+    "cardNumber": "NJ-BP01-074",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "皇れお",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "O",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【登場時】自分のログにライバーの、「篠宮ゆの」と「城瀬いすみ」と「花籠つばさ」がある場合、このターン中、このカードはすべての色を得る。",
+    "illustrator": "soy太郎",
+    "files": [
+      "HW9IqFcb0AE_peV.jpg"
+    ]
+  },
+  {
+    "file": "HW9BkjIasAAUinc.jpg",
+    "cardNumber": "NJ-BP01-075",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "皇れお",
+    "cardClass": "comet",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】自分のログのLv0の#学園を持つライバー1枚を登場させてもよい。",
+    "illustrator": "ヨシヲサヤ",
+    "files": [
+      "HW9BkjIasAAUinc.jpg"
+    ]
+  },
+  {
+    "file": "HWpmff4aoAAwdxy.jpg",
+    "cardNumber": "NJ-BP01-076",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "花籠つばさ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■「花籠つばさ」以外の自分のライバーが攻撃された時、ヨコのこのカードをログに置いてもよい。こうした場合、このバトルを中止する。",
+    "illustrator": "むじ",
+    "files": [
+      "HWpmff4aoAAwdxy.jpg"
+    ]
+  },
+  {
+    "file": "HW-USaEbAAAQD-Z.jpg",
+    "cardNumber": "NJ-BP01-077",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "花籠つばさ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "",
+    "illustrator": "もったり",
+    "files": [
+      "HW-USaEbAAAQD-Z.jpg"
+    ]
+  },
+  {
+    "file": "HW336OHbQAAxwDm.jpg",
+    "cardNumber": "NJ-BP01-078",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "花籠つばさ",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "O",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】自分のログの「学園の校章」のイベント1枚を発動してもよい。その後、発動したイベントをデッキの下に置く。",
+    "illustrator": "ボダックス",
+    "files": [
+      "HW336OHbQAAxwDm.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-079.png",
+    "cardNumber": "NJ-BP01-079",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "魔界ノりりむ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 2000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を見て、その中からイベントか「卯月コウ」のライバー1枚までを公開し、手札に加え、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "西花えま",
+    "files": [
+      "NJ-BP01-079.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-080.png",
+    "cardNumber": "NJ-BP01-080",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "魔界ノりりむ",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "■【ブロッカー】(相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする)",
+    "illustrator": "三瀬ゆづき",
+    "files": [
+      "NJ-BP01-080.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-081.png",
+    "cardNumber": "NJ-BP01-081",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "魔界ノりりむ",
+    "cardClass": "comet",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "■【自分のターン終了時】このカードがヨコの場合、自分のLv1以下の「卯月コウ」のライバー1枚をタテにする。",
+    "illustrator": "ラムベ",
+    "files": [
+      "NJ-BP01-081.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-082.png",
+    "cardNumber": "NJ-BP01-082",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "",
+    "illustrator": "さいね",
+    "files": [
+      "NJ-BP01-082.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-083.png",
+    "cardNumber": "NJ-BP01-083",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "B",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "■【自分のターン終了時】このカードがヨコの場合、自分のデッキの上から3枚を見て、その中から1枚までをセットエリアに置き、残りを好きな順番でデッキの下に置く。(セットエリアにカードを置く際、すでに置いてあるカードはログに置く)",
+    "illustrator": "mowa",
+    "files": [
+      "NJ-BP01-083.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-084.png",
+    "cardNumber": "NJ-BP01-084",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "",
+    "illustrator": "柚葉わさ",
+    "files": [
+      "NJ-BP01-084.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-085.png",
+    "cardNumber": "NJ-BP01-085",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "O",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "■相手がカラーコールした時、このカードがヨコの場合、各ターン中1度だけ相手に自分の裏のカラーカード1枚を表にさせてもよい。こうした場合、このカラーコールを中止する。",
+    "illustrator": "Hitoto*",
+    "files": [
+      "NJ-BP01-085.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-086.png",
+    "cardNumber": "NJ-BP01-086",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "一休み",
+    "cardClass": "comet",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [],
+    "text": "■自分のライバーの、「卯月コウ」か「魔界ノりりむ」がいる場合、自分のデッキの上から3枚を見て、その中から1枚までをセットエリアに置き、残りを好きな順番でデッキの下に置く。(セットエリアにカードを置く際、すでに置いてあるカードはログに置く)",
+    "illustrator": "西花えま",
+    "files": [
+      "NJ-BP01-086.png"
+    ]
+  },
+  {
+    "file": "HW-bImbacAAH9qi.jpg",
+    "cardNumber": "NJ-BP01-087",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "学園の校章",
+    "cardClass": "comet",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "【限定:#学園】\n■このターン中、自分の#学園を持つライバー1枚はすべての色を得る。",
+    "illustrator": "ORSO Inc.",
+    "files": [
+      "HW-bImbacAAH9qi.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-088.png",
+    "cardNumber": "NJ-BP01-088",
+    "rarity": "R",
+    "type": "EVENT",
+    "name": "皇女の威光",
+    "cardClass": "comet",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "■自分のセットエリアのLv5以下の#カーニバル を持つライバー1枚を登場させてもよい。その後、相手に自分のカラーカード1枚を表にさせる。",
+    "illustrator": "umio",
+    "files": [
+      "NJ-BP01-088.png"
+    ]
+  },
+  {
+    "file": "HWptrFxbsAAoKVT.jpg",
+    "cardNumber": "NJ-BP01-089",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "学園の保健室",
+    "cardClass": "comet",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#学園"
+    ],
+    "text": "限定:#学園\n■【相手のターン中】自分の#学園を持つライバーがバトルによってログに置かれた時、このカードをログに置いてもよい。こうした場合、そのバトルによってログに置かれた自分のライバーをヨコで登場させる。",
+    "illustrator": "巡",
+    "files": [
+      "HWptrFxbsAAoKVT.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-090.png",
+    "cardNumber": "NJ-BP01-090",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "Rainy Day",
+    "cardClass": "comet",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分のデッキの上から1枚をこのカードの下に置く。その後、このカードの下のカードが3枚以上の場合、このカードとそれらを好きな順番でデッキの下に置き、自分のログのLv4以下の「リゼ・ヘルエスタ」のライバー1枚を登場させる。",
+    "illustrator": "つなかわ",
+    "files": [
+      "NJ-BP01-090.png"
+    ]
+  },
+  {
+    "file": "HXCK-eOasAAao7S.jpg",
+    "cardNumber": "NJ-BP01-091",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "V"
+    ],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【ターン1回】自分のLv2の#特異性を持つライバーがカラーコールした時、相手のカラーカード1枚を表にする。\n■トリガー:V(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\n自分のログのLv2以下の#特異性を持つライバー1枚をヨコで登場させてもよい。",
+    "illustrator": "SuNa",
+    "files": [
+      "HXCK-eOasAAao7S.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-092.png",
+    "cardNumber": "NJ-BP01-092",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "Y",
+      "V"
+    ],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分の「夜見れな」のライバー1枚をデッキの下に置くことで、自分のデッキの上から1枚をログに置く。ログに置いたカードが、デッキの下に置いたライバーのLvよりLvが1大きい同じ#を持つライバーの場合、登場させる。\n■【トリガー：Y,V】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\nこのターン中、相手のライバー1枚はカラーコールできない。",
+    "illustrator": "鳴鹿",
+    "files": [
+      "NJ-BP01-092.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-093.png",
+    "cardNumber": "NJ-BP01-093",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "アルス・アルマル",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ちる",
+      "#ミッドナイト",
+      "#ロックオン"
+    ],
+    "text": "■【ブロッカー】(相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする)",
+    "illustrator": "ɐuɐu",
+    "files": [
+      "NJ-BP01-093.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-094.png",
+    "cardNumber": "NJ-BP01-094",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "アルス・アルマル",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ちる",
+      "#ミッドナイト",
+      "#ロックオン"
+    ],
+    "text": "",
+    "illustrator": "ミーたろう",
+    "files": [
+      "NJ-BP01-094.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-095.png",
+    "cardNumber": "NJ-BP01-095",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "アルス・アルマル",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 7000,
+    "colors": [
+      "O",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ちる",
+      "#ミッドナイト",
+      "#ロックオン"
+    ],
+    "text": "■【相手のターン中】このカードがバトルによってログに置かれた時、そのバトルで勝利した相手のライバーを手札に戻してもよい。",
+    "illustrator": "中村エイト",
+    "files": [
+      "NJ-BP01-095.png"
+    ]
+  },
+  {
+    "file": "HXSspkza0AIs39Z.jpg",
+    "cardNumber": "NJ-BP01-096",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "限定:#特異性",
+    "illustrator": "chilcy",
+    "files": [
+      "HXSspkza0AIs39Z.jpg"
+    ]
+  },
+  {
+    "file": "HXHUWsdbsAAIonl.jpg",
+    "cardNumber": "NJ-BP01-097",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "限定:#特異性\n■【カラーコール成功時】このカードを手札に戻してもよい。こうした場合、自分のデッキの上から3枚を見て、その中からLv4以下の#特異性を持つライバー1枚までをヨコで登場させ、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "あみゅー",
+    "files": [
+      "HXHUWsdbsAAIonl.jpg"
+    ]
+  },
+  {
+    "file": "HXRnqvOa0AAjO3W.jpg",
+    "cardNumber": "NJ-BP01-098",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "G",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "",
+    "illustrator": "とり餡子",
+    "files": [
+      "HXRnqvOa0AAjO3W.jpg"
+    ]
+  },
+  {
+    "file": "HXb6_GybAAAVway.jpg",
+    "cardNumber": "NJ-BP01-099",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "O",
+      "G",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【登場時】相手の裏のカラーカード1枚を表にする。表にしたカードがこのカードの持つ色の場合、このターン中、このカードのパワー+3000。",
+    "illustrator": "巻羊",
+    "files": [
+      "HXb6_GybAAAVway.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-100.png",
+    "cardNumber": "NJ-BP01-100",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 7000,
+    "colors": [
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "■【自分のターン中】このカード以外の自分のライバーすべてのパワー+1000。",
+    "illustrator": "荒野",
+    "files": [
+      "NJ-BP01-100.png"
+    ]
+  },
+  {
+    "file": "HXSzV8mbwAAhYIj.jpg",
+    "cardNumber": "NJ-BP01-101",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "倉持めると",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■自分のLv3以上の#特異性を持つライバーがいる場合、このカードのパワー+2000。",
+    "illustrator": "芳月みちる",
+    "files": [
+      "HXSzV8mbwAAhYIj.jpg"
+    ]
+  },
+  {
+    "file": "HXcCDnJaIAA3NJI.jpg",
+    "cardNumber": "NJ-BP01-102",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "倉持めると",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【登場時】このカード以外の自分の#特異性を持つライバー1枚をログに置いてもよい。こうした場合、相手のLv1以下のライバー1枚を手札に戻す。",
+    "illustrator": "とり餡子",
+    "files": [
+      "HXcCDnJaIAA3NJI.jpg"
+    ]
+  },
+  {
+    "file": "HXIfq2IagAArkrm.jpg",
+    "cardNumber": "NJ-BP01-103",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "倉持めると",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "限定:#特異性\n■【カラーコール成功時】このカードを手札に戻してもよい。こうした場合、自分のデッキの上から3枚を見て、その中からLv4以下の#特異性を持つライバー1枚までをヨコで登場させ、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "あみゅー",
+    "files": [
+      "HXIfq2IagAArkrm.jpg"
+    ]
+  },
+  {
+    "file": "HXMeLfNaYAA7t2g.jpg",
+    "cardNumber": "NJ-BP01-104",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "倉持めると",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 7000,
+    "colors": [
+      "R",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【登場時】自分の手札1枚をログに置いてもよい。こうした場合、このカードをタテにし、このターン中、パワー+2000。",
+    "illustrator": "ドルストイ",
+    "files": [
+      "HXMeLfNaYAA7t2g.jpg"
+    ]
+  },
+  {
+    "file": "HXTEiana8AAVxmX.jpg",
+    "cardNumber": "NJ-BP01-105",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "獅子堂あかり",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【登場時】カード1枚を引き、自分の手札1枚をデッキの上に置く。",
+    "illustrator": "ナナシ",
+    "files": [
+      "HXTEiana8AAVxmX.jpg"
+    ]
+  },
+  {
+    "file": "HXc_vjtaYAAiwhv.jpg",
+    "cardNumber": "NJ-BP01-106",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "獅子堂あかり",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■【相手のターン中】このカードがヨコの場合、「獅子堂あかり」以外の自分の#特異性を持つライバーすべてのパワー+1000。",
+    "illustrator": "喜ノ崎ユオ",
+    "files": [
+      "HXc_vjtaYAAiwhv.jpg"
+    ]
+  },
+  {
+    "file": "HXIZCSdasAA2vTd.jpg",
+    "cardNumber": "NJ-BP01-107",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "獅子堂あかり",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "O",
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "限定:#特異性\n■【カラーコール成功時】このカードを手札に戻してもよい。こうした場合、自分のデッキの上から3枚を見て、その中からLv4以下の#特異性を持つライバー1枚までをヨコで登場させ、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "あみゅー",
+    "files": [
+      "HXIZCSdasAA2vTd.jpg"
+    ]
+  },
+  {
+    "file": "HXX2KNra4AE1IoD.jpg",
+    "cardNumber": "NJ-BP01-108",
+    "rarity": "SR★★",
+    "type": "LIVER",
+    "name": "獅子堂あかり",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "■各ターン中、相手の攻撃によってこのカードが初めてログに置かれる際、このカードをログに置く代わりに自分の手札の#特異性を持つカード1枚をログに置くことができる。",
+    "illustrator": "栖",
+    "files": [
+      "HXX2KNra4AE1IoD.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-109.png",
+    "cardNumber": "NJ-BP01-109",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葉加瀬冬雪",
+    "cardClass": "stella",
+    "level": 9,
+    "power": 0,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■【登場時】相手のライバーすべてをログに置く。その後、このターン中、このカードのパワー+3000000000000し、相手の効果によってログに置かれない。",
+    "illustrator": "ゆずしお",
+    "files": [
+      "NJ-BP01-109.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-110.png",
+    "cardNumber": "NJ-BP01-110",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "葉山舞鈴",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ミッドナイト"
+    ],
+    "text": "■【登場時】自分のデッキの上から5枚を見て、好きな順番で並び替え、デッキの上か下に置く。",
+    "illustrator": "むぎちゃ",
+    "files": [
+      "NJ-BP01-110.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-111.png",
+    "cardNumber": "NJ-BP01-111",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葉山舞鈴",
+    "cardClass": "stella",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "G",
+      "B",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ミッドナイト"
+    ],
+    "text": "",
+    "illustrator": "つのしまくじら",
+    "files": [
+      "NJ-BP01-111.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-112.png",
+    "cardNumber": "NJ-BP01-112",
+    "rarity": "R",
+    "type": "LIVER",
+    "name": "魔使マオ",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 4000,
+    "colors": [
+      "Y",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#クリエイター",
+      "#組織",
+      "#Brown"
+    ],
+    "text": "■【登場時】自分のデッキの上から3枚を見て、その中から1枚を手札に加え、1枚をデッキの上に置き、残りをデッキの下に置く。",
+    "illustrator": "もきゅ",
+    "files": [
+      "NJ-BP01-112.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-113.png",
+    "cardNumber": "NJ-BP01-113",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "魔使マオ",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#クリエイター",
+      "#組織",
+      "#Brown"
+    ],
+    "text": "■フィールドのこのカードが自分の効果によってログに置かれた時、相手のLv1以下のライバー1枚を手札に戻してもよい。",
+    "illustrator": "夕子",
+    "files": [
+      "NJ-BP01-113.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-114.png",
+    "cardNumber": "NJ-BP01-114",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "【限定:同じ#】\n■【登場時】相手のカラーカードがすべて表の場合、相手のLv1以下のライバー1枚を手札に戻す。",
+    "illustrator": "すなれ",
+    "files": [
+      "NJ-BP01-114.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-115.png",
+    "cardNumber": "NJ-BP01-115",
+    "rarity": "SR",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 6000,
+    "colors": [
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "■【登場時】自分のデッキの上から1枚をログに置く。ログに置いたカードがこのカードと同じ#を持つ、Lv2以下のライバーの場合、登場させる。",
+    "illustrator": "yu-ri",
+    "files": [
+      "NJ-BP01-115.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-116.png",
+    "cardNumber": "NJ-BP01-116",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "Y",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "",
+    "illustrator": "つなかわ",
+    "files": [
+      "NJ-BP01-116.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-117.png",
+    "cardNumber": "NJ-BP01-117",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "手品の準備",
+    "cardClass": "stella",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "【限定:同じ#】\n■カード3枚を引き、自分の手札3枚を好きな順番で並び替え、デッキの上か下に置く。",
+    "illustrator": "東子",
+    "files": [
+      "NJ-BP01-117.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-118.png",
+    "cardNumber": "NJ-BP01-118",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "大敗",
+    "cardClass": "stella",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師"
+    ],
+    "text": "■自分の手札のLv3以下のカード1枚をログに置いてもよい。ログに置いたカードと同じLvの相手のライバーすべてを手札に戻す。",
+    "illustrator": "mowa",
+    "files": [
+      "NJ-BP01-118.png"
+    ]
+  },
+  {
+    "file": "HXImp-MbUAELrJA.jpg",
+    "cardNumber": "NJ-BP01-119",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "掴み取るためのステージ",
+    "cardClass": "stella",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "限定:#特異性\n■【起動メイン】【ターン1回】自分のデッキの上から3枚を見て、その中からを#特異性持つカード1枚までを公開し、手札に加え、残りを好きな順番でデッキの上に置く。その後、自分の手札1枚をデッキの上に置く。",
+    "illustrator": "ORSO Inc.",
+    "files": [
+      "HXImp-MbUAELrJA.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-120.png",
+    "cardNumber": "NJ-BP01-120",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "マジックステージ",
+    "cardClass": "stella",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "【限定:同じ#】\n■【起動メイン】【ターン1回】カード1枚を引き、自分の手札1枚をデッキの上に置く。",
+    "illustrator": "茶椿",
+    "files": [
+      "NJ-BP01-120.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-121.png",
+    "cardNumber": "NJ-BP01-121",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "おせき班",
+    "cardClass": "sol",
+    "cardClasses": [
+      "sol",
+      "stella"
+    ],
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "O"
+    ],
+    "tags": [
+      "#Brown"
+    ],
+    "text": "■【自分のターン終了時】自分の#Brown を持つライバー1枚をログに置いてもよい。こうした場合、ログに置いたカードよりLvが1大きい、自分の手札の#Brown を持つライバー1枚をヨコで登場させてもよい。\n■【トリガー：O】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\nこのターン中、相手のOの色を持たないライバー1枚は、攻撃とカラーコールができない。",
+    "illustrator": "Inooka",
+    "files": [
+      "NJ-BP01-121.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-122.png",
+    "cardNumber": "NJ-BP01-122",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "さくゆい",
+    "cardClass": "luna",
+    "cardClasses": [
+      "luna",
+      "comet"
+    ],
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "R"
+    ],
+    "tags": [
+      "#ゲーマー",
+      "#バンド"
+    ],
+    "text": "■【ターン1回】自分のLv5以上の#ゲーマー を持つライバーが登場した時、自分のデッキの上から1枚をログに置く。ログに置いたカードがライバーの、「笹木咲」か「椎名唯華」の場合、手札に加えてもよい。\n■【トリガー：R】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\n自分のデッキをシャッフルし、デッキの上から1枚をログに置く。そのカードが、#ゲーマー を持つイベントの場合、発動する。",
+    "illustrator": "yu-ri",
+    "files": [
+      "NJ-BP01-122.png"
+    ]
+  },
+  {
+    "file": "HWQ3A7PbAAEKECe.jpg",
+    "cardNumber": "NJ-BP01-123",
+    "rarity": "IO★",
+    "type": "LIVER",
+    "name": "剣持刀也",
+    "cardClass": "sol",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#弾丸",
+      "#メメント"
+    ],
+    "text": "",
+    "illustrator": "501",
+    "files": [
+      "HWQ3A7PbAAEKECe.jpg"
+    ]
+  },
+  {
+    "file": "NJ-BP01-124.png",
+    "cardNumber": "NJ-BP01-124",
+    "rarity": "IO",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "",
+    "illustrator": "小路さこ",
+    "files": [
+      "NJ-BP01-124.png"
+    ]
+  },
+  {
+    "file": "NJ-BP01-125.png",
+    "cardNumber": "NJ-BP01-125",
+    "rarity": "IO",
+    "type": "LIVER",
+    "name": "リゼ・ヘルエスタ",
+    "cardClass": "comet",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#カーニバル",
+      "#クリエイター"
+    ],
+    "text": "",
+    "illustrator": "いちかわはる",
+    "files": [
+      "NJ-BP01-125.png"
+    ]
+  },
+  {
+    "file": "HXdGaN-acAEetYA.jpg",
+    "cardNumber": "NJ-BP01-126",
+    "rarity": "IO★",
+    "type": "LIVER",
+    "name": "石神のぞみ",
+    "cardClass": "stella",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#特異性"
+    ],
+    "text": "",
+    "illustrator": "ne-on",
+    "files": [
+      "HXdGaN-acAEetYA.jpg"
+    ]
+  },
+  {
+    "file": "HUnracjbMAAM1CA.jpg",
+    "cardNumber": "NJ-SD01-001",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "R",
+      "G"
+    ],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "■【自分のターン中】【ターン1回】自分のライバーがバトルに勝利した時、相手のカラーカード1枚を表にする。\n■【トリガー：R G】（相手のターン中、指定の自分のカラーカードが表になった時、発動する）\nこのターン中、相手のライバー1枚はカラーコールできない。",
+    "illustrator": "ももしき",
+    "files": [
+      "HUnracjbMAAM1CA.jpg"
+    ]
+  },
+  {
+    "file": "HUo2tn2bsAEfV59.jpg",
+    "cardNumber": "NJ-SD01-002",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "静凛",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 3000,
+    "colors": [
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#ミッドナイト"
+    ],
+    "text": "■【ブロッカー】（相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする）",
+    "illustrator": "★",
+    "files": [
+      "HUo2tn2bsAEfV59.jpg"
+    ]
+  },
+  {
+    "file": "HUt6HXUakAAwdO2.jpg",
+    "cardNumber": "NJ-SD01-003",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "静凛",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "G",
+      "B",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#ミッドナイト"
+    ],
+    "text": "",
+    "illustrator": "祀花よう子",
+    "files": [
+      "HUt6HXUakAAwdO2.jpg"
+    ]
+  },
+  {
+    "file": "HUs1YYDbEAAepAw.jpg",
+    "cardNumber": "NJ-SD01-004",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "静凛",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#ミッドナイト"
+    ],
+    "text": "■【登場時】自分の手札のLv1以下の#JKを持つライバー1枚を選び、登場させてもよい。自分のにじエリアのカラーカードが5枚以上の場合、代わりにLv2以下を選ぶ。",
+    "illustrator": "竹花ノート",
+    "files": [
+      "HUs1YYDbEAAepAw.jpg"
+    ]
+  },
+  {
+    "file": "HUzJsfHbQAAjAVh.jpg",
+    "cardNumber": "NJ-SD01-005",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "静凛",
+    "cardClass": "sol",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#ミッドナイト"
+    ],
+    "text": "",
+    "illustrator": "まっぷ",
+    "files": [
+      "HUzJsfHbQAAjAVh.jpg"
+    ]
+  },
+  {
+    "file": "HUowC5Ca8AAUzgQ.jpg",
+    "cardNumber": "NJ-SD01-006",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "限定:同じ#",
+    "illustrator": "さいね",
+    "files": [
+      "HUowC5Ca8AAUzgQ.jpg",
+      "HUoxNQBbEAA5rnr.jpg"
+    ]
+  },
+  {
+    "file": "HUuA9UFaYAAXupO.jpg",
+    "cardNumber": "NJ-SD01-007",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "R"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "",
+    "illustrator": "ひややっこ",
+    "files": [
+      "HUuA9UFaYAAXupO.jpg"
+    ]
+  },
+  {
+    "file": "HUzQzhBa0AAQNAX.jpg",
+    "cardNumber": "NJ-SD01-008",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "■【登場時】このカード以外の自分のライバー1枚を選ぶ。このターン中、選んだカードのパワー+3000。選んだカードの元々のパワーが7000以上の場合、代わりに+5000。",
+    "illustrator": "すなれ",
+    "files": [
+      "HUzQzhBa0AAQNAX.jpg"
+    ]
+  },
+  {
+    "file": "HUnyVPAbkAASTKY.jpg",
+    "cardNumber": "NJ-SD01-009",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "月ノ美兎",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "G",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#囚人",
+      "#JK"
+    ],
+    "text": "■【バトル勝利時】自分のログのLv0の#JKを持つライバー1枚をヨコで登場させてもよい。",
+    "illustrator": "ねづみどし",
+    "files": [
+      "HUnyVPAbkAASTKY.jpg"
+    ]
+  },
+  {
+    "file": "HUzDINnbQAA2_xJ.jpg",
+    "cardNumber": "NJ-SD01-010",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "樋口楓",
+    "cardClass": "sol",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#生徒会"
+    ],
+    "text": "■【登場時】相手のLv2以下のヨコのライバー1枚は、次の相手のスタートフェイズにタテにならない。",
+    "illustrator": "haluaki",
+    "files": [
+      "HUzDINnbQAA2_xJ.jpg"
+    ]
+  },
+  {
+    "file": "HUuI1f8bAAAY3ZF.jpg",
+    "cardNumber": "NJ-SD01-011",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "樋口楓",
+    "cardClass": "sol",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "O",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#生徒会"
+    ],
+    "text": "■【バトル勝利時】このカードでSPコールする。（SPコールは【ブロッカー】などで中止されない）",
+    "illustrator": "hiro",
+    "files": [
+      "HUuI1f8bAAAY3ZF.jpg",
+      "HUuIZbla0AA4Iv3.jpg"
+    ]
+  },
+  {
+    "file": "HUo92zzbkAA4hng.jpg",
+    "cardNumber": "NJ-SD01-012",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "樋口楓",
+    "cardClass": "sol",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "O",
+      "Y",
+      "G",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#生徒会"
+    ],
+    "text": "",
+    "illustrator": "しょ",
+    "files": [
+      "HUo92zzbkAA4hng.jpg"
+    ]
+  },
+  {
+    "file": "HUx-k1ZaEAAAYAB.jpg",
+    "cardNumber": "NJ-SD01-013",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "樋口楓",
+    "cardClass": "sol",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#生徒会"
+    ],
+    "text": "■【登場時】相手のヨコのライバー1枚は、次の相手のスタートフェイズにタテにならない。",
+    "illustrator": "ねづみどし",
+    "files": [
+      "HUx-k1ZaEAAAYAB.jpg"
+    ]
+  },
+  {
+    "file": "HUuOpZNbcAAHSkq.jpg",
+    "cardNumber": "NJ-SD01-014",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "筋肉愛",
+    "cardClass": "sol",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#ミッドナイト"
+    ],
+    "text": "■このターン中、自分のライバー1枚のパワー+5000。",
+    "illustrator": "鳴瀬ジュン",
+    "files": [
+      "HUuOpZNbcAAHSkq.jpg"
+    ]
+  },
+  {
+    "file": "HUzXfENaoAAdjRK.jpg",
+    "cardNumber": "NJ-SD01-015",
+    "rarity": "SDR",
+    "type": "EVENT",
+    "name": "圧",
+    "cardClass": "sol",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#JK",
+      "#生徒会"
+    ],
+    "text": "■相手のLv6以下のヨコのライバー1枚をログに置く。",
+    "illustrator": "Dohyo",
+    "files": [
+      "HUzXfENaoAAdjRK.jpg"
+    ]
+  },
+  {
+    "file": "HUpEnvVakAAz_U2.jpg",
+    "cardNumber": "NJ-SD01-016",
+    "rarity": "SDR",
+    "type": "STAGE",
+    "name": "NEVER GLOW UP",
+    "cardClass": "sol",
+    "level": 1,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#JK"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分の#JKを持つライバーが3枚以上いる場合、このターン中、自分のライバー1枚のパワー+1000。",
+    "illustrator": "さくろ",
+    "files": [
+      "HUpEnvVakAAz_U2.jpg"
+    ]
+  },
+  {
+    "file": "HU3IOEZaEAE8uPn.jpg",
+    "cardNumber": "NJ-SD02-001",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "I",
+      "V"
+    ],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "【起動メイン】【ターン1回】自分のデッキの上から1枚をログに置く。\n【トリガー:I・V】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)\n自分のデッキの上から1枚をログに置く。その後、自分のログが20枚以上の場合、相手のパワー4000以下のライバー1枚をログに置く。",
+    "illustrator": "さらちよみ",
+    "files": [
+      "HU3IOEZaEAE8uPn.jpg"
+    ]
+  },
+  {
+    "file": "HU8Yq4VbkAEEW3M.jpg",
+    "cardNumber": "NJ-SD02-002",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 3000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "【ブロッカー】(相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする)",
+    "illustrator": "もったり",
+    "files": [
+      "HU8Yq4VbkAEEW3M.jpg"
+    ]
+  },
+  {
+    "file": "HVCm4SMbMAAcPlH.jpg",
+    "cardNumber": "NJ-SD02-003",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "",
+    "illustrator": "熊田じゅにあ",
+    "files": [
+      "HVCm4SMbMAAcPlH.jpg"
+    ]
+  },
+  {
+    "file": "HU4TKSnaQAAJAGR.jpg",
+    "cardNumber": "NJ-SD02-004",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "【登場時】このカード以外の自分のライバー1枚を選ぶ。このターン中、選んだカードのパワー+3000。選んだカードの元々のパワーが7000以上の場合、代わりに+5000。",
+    "illustrator": "しょ",
+    "files": [
+      "HU4TKSnaQAAJAGR.jpg"
+    ]
+  },
+  {
+    "file": "HU8SGOiaEAE2YE6.jpg",
+    "cardNumber": "NJ-SD02-005",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "イブラヒム",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 0,
+    "colors": [
+      "O",
+      "Y",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "【登場時】自分のデッキの上から3枚を公開し、好きな順番でデッキの下に置く。このターン中、このカードのパワーを公開したライバーのパワーの合計分+する。",
+    "illustrator": "ニジハヤシ",
+    "files": [
+      "HU8SGOiaEAE2YE6.jpg"
+    ]
+  },
+  {
+    "file": "HVBiOa2b0AEN3JC.jpg",
+    "cardNumber": "NJ-SD02-006",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "エクス・アルビオ",
+    "cardClass": "luna",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [],
+    "text": "■「エクス・アルビオ」以外の自分のライバーが攻撃された時、ヨコのこのカードをログに置いてもよい。こうした場合、このバトルを中止する。",
+    "illustrator": "もったり",
+    "files": [
+      "HVBiOa2b0AEN3JC.jpg"
+    ]
+  },
+  {
+    "file": "HU4aaSkaEAAtcWk.jpg",
+    "cardNumber": "NJ-SD02-007",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "エクス・アルビオ",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "O",
+      "G",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [],
+    "text": "【バトル勝利時】このカードでSPコールする。(SPコールは【ブロッカー】などで中止されない)",
+    "illustrator": "百田楼",
+    "files": [
+      "HU4aaSkaEAAtcWk.jpg"
+    ]
+  },
+  {
+    "file": "HU9dDIAagAAT3a_.jpg",
+    "cardNumber": "NJ-SD02-008",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "エクス・アルビオ",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "Y",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [],
+    "text": "",
+    "illustrator": "高山しのぶ",
+    "files": [
+      "HU9dDIAagAAT3a_.jpg"
+    ]
+  },
+  {
+    "file": "HVBbUaMbAAAJi4E.jpg",
+    "cardNumber": "NJ-SD02-009",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "エクス・アルビオ",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [],
+    "text": "■【バトル勝利時】【ターン1回】このカードが登場したターン中の場合、自分の手札1枚をログに置いてもよい。こうした場合、このカードをタテにする。",
+    "illustrator": "タカヤマ トシアキ",
+    "files": [
+      "HVBbUaMbAAAJi4E.jpg"
+    ]
+  },
+  {
+    "file": "HU9WjIba4AENhrr.jpg",
+    "cardNumber": "NJ-SD02-010",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "【限定:同じ#】",
+    "illustrator": "イサム",
+    "files": [
+      "HU9WjIba4AENhrr.jpg"
+    ]
+  },
+  {
+    "file": "HVCgXceaUAAeGZl.jpg",
+    "cardNumber": "NJ-SD02-011",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "■【相手のターン中】このカードがバトルによってログに置かれた時、自分のログのLv0の「葛葉」のライバー1枚を登場させる。",
+    "illustrator": "三上 憂",
+    "files": [
+      "HVCgXceaUAAeGZl.jpg"
+    ]
+  },
+  {
+    "file": "HU4MjlwaUAAHSZ-.jpg",
+    "cardNumber": "NJ-SD02-012",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "",
+    "illustrator": "巡",
+    "files": [
+      "HU4MjlwaUAAHSZ-.jpg"
+    ]
+  },
+  {
+    "file": "HU3O3lNbYAA781v.jpg",
+    "cardNumber": "NJ-SD02-013",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "葛葉",
+    "cardClass": "luna",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "【登場時】自分のログが20枚以上の場合、このターン中、相手のライバー1枚のパワー-4000。その後、自分のログのLv2以下のライバー2枚までを好きな順番でデッキの下に置いてもよい。",
+    "illustrator": "マノ",
+    "files": [
+      "HU3O3lNbYAA781v.jpg"
+    ]
+  },
+  {
+    "file": "HU9kQDfa8AEpEdx.jpg",
+    "cardNumber": "NJ-SD02-014",
+    "rarity": "SDR",
+    "type": "EVENT",
+    "name": "遊戯開始",
+    "cardClass": "luna",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#勝負師",
+      "#バンド",
+      "#B級"
+    ],
+    "text": "相手のLv5以下のライバー1枚を選び、このターン中、パワー-10000。この効果で選んだカードのパワーが0以下になった場合、選んだカードをログに置く。",
+    "illustrator": "荒野",
+    "files": [
+      "HU9kQDfa8AEpEdx.jpg"
+    ]
+  },
+  {
+    "file": "HVCt8WDbUAAkhaS.jpg",
+    "cardNumber": "NJ-SD02-015",
+    "rarity": "SDR",
+    "type": "EVENT",
+    "name": "英雄の一撃",
+    "cardClass": "luna",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [],
+    "text": "■このターン中、相手のライバー1枚のパワー-3000。その後、自分のログのLv2以下の「エクス・アルビオ」のライバー1枚を登場させてもよい。",
+    "illustrator": "ニジハヤシ",
+    "files": [
+      "HVCt8WDbUAAkhaS.jpg"
+    ]
+  },
+  {
+    "file": "HU4g9PqboAE_9ER.jpg",
+    "cardNumber": "NJ-SD02-016",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "吸血鬼の夜",
+    "cardClass": "luna",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー",
+      "#囚人",
+      "#メメント"
+    ],
+    "text": "【限定:同じ#】\n【起動メイン】【ターン1回】自分のデッキの上から1枚をこのカードの下に置く。その後、このカードの下のカードが3枚以上の場合、このカードとそれらを好きな順番でデッキの下に置き、自分のログのLv4以下の「葛葉」のライバー1枚を登場させる。",
+    "illustrator": "タカヤマ トシアキ",
+    "files": [
+      "HU4g9PqboAE_9ER.jpg"
+    ]
+  },
+  {
+    "file": "HVHZEU2aoAAgf42.jpg",
+    "cardNumber": "NJ-SD03-001",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "笹木咲",
+    "cardClass": "comet",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "B"
+    ],
+    "tags": [
+      "#ゲーマー",
+      "#囚人",
+      "#バンド"
+    ],
+    "text": "■【相手のターン中】【ターン1回】自分のライバーがバトルによってログに置かれた時、そのライバーをこのカードの下に置く。その後、このカードの下のカードが3枚以上の場合、それらを好きな順番でデッキの下に置き、自分の手札が5枚になるようにカードを引く。\n■【トリガー：B】(相手のターン中、指定の自分のカラーカードが表になった時、発動する) 自分の手札が5枚になるようにカードを引く。",
+    "illustrator": "あかびの",
+    "files": [
+      "HVHZEU2aoAAgf42.jpg"
+    ]
+  },
+  {
+    "file": "HVMzSYCaEAAUuk9.jpg",
+    "cardNumber": "NJ-SD03-002",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "笹木咲",
+    "cardClass": "comet",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#囚人",
+      "#バンド"
+    ],
+    "text": "限定:同じ#",
+    "illustrator": "さり",
+    "files": [
+      "HVMzSYCaEAAUuk9.jpg"
+    ]
+  },
+  {
+    "file": "HVHp1SRbcAAkE5p.jpg",
+    "cardNumber": "NJ-SD03-003",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "笹木咲",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 3000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#囚人",
+      "#バンド"
+    ],
+    "text": "■【ブロッカー】(相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする)",
+    "illustrator": "山本明慶",
+    "files": [
+      "HVHp1SRbcAAkE5p.jpg"
+    ]
+  },
+  {
+    "file": "HVR9H2taAAANgvP.jpg",
+    "cardNumber": "NJ-SD03-004",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "笹木咲",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "R",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#囚人",
+      "#バンド"
+    ],
+    "text": "■【登場時】このカード以外の自分のライバー1枚を選ぶ。このターン中、選んだカードのパワー+3000。選んだカードの元々のパワーが7000以上の場合、代わりに+5000。",
+    "illustrator": "芳月みちる",
+    "files": [
+      "HVR9H2taAAANgvP.jpg"
+    ]
+  },
+  {
+    "file": "HVHZX20aAAAFfXW.jpg",
+    "cardNumber": "NJ-SD03-005",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "笹木咲",
+    "cardClass": "comet",
+    "level": 5,
+    "power": 12000,
+    "colors": [
+      "R",
+      "O",
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#囚人",
+      "#バンド"
+    ],
+    "text": "■【登場時】このカードと同じ#を持つ、自分のログのLv1以下のライバー1枚をヨコで登場させてもよい。自分のにじエリアのカラーカードが5枚以上の場合、代わりにタテで登場させてもよい。",
+    "illustrator": "左近堂絵里",
+    "files": [
+      "HVHZX20aAAAFfXW.jpg"
+    ]
+  },
+  {
+    "file": "HVHwfIJbYAA14cd.jpg",
+    "cardNumber": "NJ-SD03-006",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "本間ひまわり",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー"
+    ],
+    "text": "■【タテになった時】カード1枚を引く。",
+    "illustrator": "Ranha",
+    "files": [
+      "HVHwfIJbYAA14cd.jpg"
+    ]
+  },
+  {
+    "file": "HVMvTFmboAA7-5A.jpg",
+    "cardNumber": "NJ-SD03-007",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "本間ひまわり",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "O",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー"
+    ],
+    "text": "■【登場時】自分のにじエリアのカラーカードが5枚以上の場合、カード1枚を引く。",
+    "illustrator": "タクワンコ",
+    "files": [
+      "HVMvTFmboAA7-5A.jpg"
+    ]
+  },
+  {
+    "file": "HVSD4kybIAAlvRc.jpg",
+    "cardNumber": "NJ-SD03-008",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "本間ひまわり",
+    "cardClass": "comet",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー"
+    ],
+    "text": "",
+    "illustrator": "夕子",
+    "files": [
+      "HVSD4kybIAAlvRc.jpg"
+    ]
+  },
+  {
+    "file": "HVMt4ZnaAAAZyLK.jpg",
+    "cardNumber": "NJ-SD03-009",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "本間ひまわり",
+    "cardClass": "comet",
+    "level": 7,
+    "power": 12000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "G",
+      "B",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー"
+    ],
+    "text": "■【バトル勝利時】このカードが登場したターン中の場合、このカードをタテにする。",
+    "illustrator": "Hitoto*",
+    "files": [
+      "HVMt4ZnaAAAZyLK.jpg"
+    ]
+  },
+  {
+    "file": "HVH3gFbbUAAxzbu.jpg",
+    "cardNumber": "NJ-SD03-010",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "魔界ノりりむ",
+    "cardClass": "comet",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "",
+    "illustrator": "芳月みちる",
+    "files": [
+      "HVH3gFbbUAAxzbu.jpg"
+    ]
+  },
+  {
+    "file": "HVM6CNZaUAA2Dwj.jpg",
+    "cardNumber": "NJ-SD03-011",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "魔界ノりりむ",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "■【バトル勝利時】このカードでSPコールする。(SPコールは【ブロッカー】などで中止されない)",
+    "illustrator": "あんのあーの",
+    "files": [
+      "HVM6CNZaUAA2Dwj.jpg"
+    ]
+  },
+  {
+    "file": "HVQ_ZMaaUAAYW7-.jpg",
+    "cardNumber": "NJ-SD03-012",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "魔界ノりりむ",
+    "cardClass": "comet",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "",
+    "illustrator": "きばとり",
+    "files": [
+      "HVQ_ZMaaUAAYW7-.jpg"
+    ]
+  },
+  {
+    "file": "HVQ4b-sagAAJqlM.jpg",
+    "cardNumber": "NJ-SD03-013",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "魔界ノりりむ",
+    "cardClass": "comet",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "■【バトル勝利時】自分のログのLv0の #ゲーマー を持つライバー1枚をヨコで登場させてもよい。",
+    "illustrator": "るび様",
+    "files": [
+      "HVQ4b-sagAAJqlM.jpg"
+    ]
+  },
+  {
+    "file": "HVSK4I5bIAAcyCu.jpg",
+    "cardNumber": "NJ-SD03-014",
+    "rarity": "SDR",
+    "type": "EVENT",
+    "name": "ばぁっ！",
+    "cardClass": "comet",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#シェアハウス"
+    ],
+    "text": "■相手のLv5以下のライバー1枚をセットエリアに置く。すでに相手のセットエリアにカードがある場合、代わりにログに置く。",
+    "illustrator": "ミーたろう",
+    "files": [
+      "HVSK4I5bIAAcyCu.jpg"
+    ]
+  },
+  {
+    "file": "HVH-Pz_aoAA8ZtT.jpg",
+    "cardNumber": "NJ-SD03-015",
+    "rarity": "SDR",
+    "type": "EVENT",
+    "name": "怒りの台パン",
+    "cardClass": "comet",
+    "level": 5,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#ゲーマー",
+      "#囚人",
+      "#バンド"
+    ],
+    "text": "■ライバーすべてをログに置く。",
+    "illustrator": "Ranha",
+    "files": [
+      "HVH-Pz_aoAA8ZtT.jpg"
+    ]
+  },
+  {
+    "file": "HVNBRQtbUAATyZH.jpg",
+    "cardNumber": "NJ-SD03-016",
+    "rarity": "N",
+    "type": "STAGE",
+    "name": "リロードポイント",
+    "cardClass": "comet",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#家族",
+      "#ゲーマー"
+    ],
+    "text": "■【起動メイン】【ターン1回】自分の手札1枚をこのカードの下に置くことで、カード1枚を引く。その後、このカードの下のカードが3枚以上の場合、このカードとそれらを好きな順番でデッキの下に置き、カード1枚を引く。",
+    "illustrator": "Enn",
+    "files": [
+      "HVNBRQtbUAATyZH.jpg"
+    ]
+  },
+  {
+    "file": "HVWBjVFbcAAuV2G.jpg",
+    "cardNumber": "NJ-SD04-001",
+    "rarity": "CH",
+    "type": "CHANNEL",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": null,
+    "power": null,
+    "colors": [],
+    "triggerColors": [
+      "O",
+      "I"
+    ],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "■【自分のターン終了時】相手に自分の裏のカラーカード1枚を表にさせてもよい。こうした場合、自分のLv1以下のライバー1枚をタテにする。\n■【トリガー：O I】(相手のターン中、指定の自分のカラーカードが表になった時、発動する)相手のカラーカード1枚を表にする。",
+    "illustrator": "hncl",
+    "files": [
+      "HVWBjVFbcAAuV2G.jpg"
+    ]
+  },
+  {
+    "file": "HVXGKBXaAAIpdcj.jpg",
+    "cardNumber": "NJ-SD04-002",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 3000,
+    "colors": [
+      "O"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "■【ブロッカー】(相手が攻撃かカラーコールした時、このカードをヨコにすることで、攻撃かカラーコールを中止し、このカードとバトルする)",
+    "illustrator": "マノ",
+    "files": [
+      "HVXGKBXaAAIpdcj.jpg"
+    ]
+  },
+  {
+    "file": "HVcPhIla8AAaqcc.jpg",
+    "cardNumber": "NJ-SD04-003",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 6000,
+    "colors": [
+      "R",
+      "O",
+      "Y"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "",
+    "illustrator": "タケバヤシ",
+    "files": [
+      "HVcPhIla8AAaqcc.jpg"
+    ]
+  },
+  {
+    "file": "HVhZdyFa0AAgIPW.jpg",
+    "cardNumber": "NJ-SD04-004",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "",
+    "illustrator": "イサム",
+    "files": [
+      "HVhZdyFa0AAgIPW.jpg"
+    ]
+  },
+  {
+    "file": "HVWInz6asAAJRuD.jpg",
+    "cardNumber": "NJ-SD04-005",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "加賀美ハヤト",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 8000,
+    "colors": [
+      "R",
+      "O",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】相手のカラーカードがすべて表の場合、このカードと同じ#を持つ、「加賀美ハヤト」以外の自分のライバー1枚をタテにする。",
+    "illustrator": "小路さこ",
+    "files": [
+      "HVWInz6asAAJRuD.jpg"
+    ]
+  },
+  {
+    "file": "HVbR1CxbMAAMgan.jpg",
+    "cardNumber": "NJ-SD04-006",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葉加瀬冬雪",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 5000,
+    "colors": [
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "",
+    "illustrator": "ナナシ",
+    "files": [
+      "HVbR1CxbMAAMgan.jpg"
+    ]
+  },
+  {
+    "file": "HVXM40SaQAAuRNC.jpg",
+    "cardNumber": "NJ-SD04-007",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葉加瀬冬雪",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■【登場時】このカード以外の自分のライバー1枚を選ぶ。このターン中、選んだカードのパワー+3000。選んだカードの元々のパワーが7000以上の場合、代わりに+5000。",
+    "illustrator": "ゲソきんぐ",
+    "files": [
+      "HVXM40SaQAAuRNC.jpg"
+    ]
+  },
+  {
+    "file": "HVhgPumbQAAXmcf.jpg",
+    "cardNumber": "NJ-SD04-008",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "葉加瀬冬雪",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "O",
+      "G",
+      "B"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■【バトル勝利時】このカードでSPコールする。(SPコールは【ブロッカー】などで中止されない)",
+    "illustrator": "しょ",
+    "files": [
+      "HVhgPumbQAAXmcf.jpg"
+    ]
+  },
+  {
+    "file": "HVbK1VJaYAA88jN.jpg",
+    "cardNumber": "NJ-SD04-009",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "葉加瀬冬雪",
+    "cardClass": "stella",
+    "level": 3,
+    "power": 6000,
+    "colors": [
+      "G",
+      "B",
+      "I"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■【カラーコール成功時】【ターン1回】自分のログのLv2以下の#エンカウンターを持つイベント1枚を発動してもよい。その後、発動したイベントをデッキの下に置く。",
+    "illustrator": "mmu",
+    "files": [
+      "HVbK1VJaYAA88jN.jpg"
+    ]
+  },
+  {
+    "file": "HVXTxCDaUAErjew.jpg",
+    "cardNumber": "NJ-SD04-010",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 0,
+    "power": 3000,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "限定:同じ#",
+    "illustrator": "あんのあーの",
+    "files": [
+      "HVXTxCDaUAErjew.jpg"
+    ]
+  },
+  {
+    "file": "HVcWRbIaMAAh_nS.jpg",
+    "cardNumber": "NJ-SD04-011",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 1,
+    "power": 4000,
+    "colors": [
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "■【タテになった時】相手のカラーカード1枚を表にする。",
+    "illustrator": "haluaki",
+    "files": [
+      "HVcWRbIaMAAh_nS.jpg"
+    ]
+  },
+  {
+    "file": "HVgbuHdaUAAqr1-.jpg",
+    "cardNumber": "NJ-SD04-012",
+    "rarity": "N",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 2,
+    "power": 5000,
+    "colors": [
+      "Y",
+      "I",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "■【登場時】自分と相手は対戦相手のカラーカード1枚ずつを表にする。",
+    "illustrator": "Enn",
+    "files": [
+      "HVgbuHdaUAAqr1-.jpg"
+    ]
+  },
+  {
+    "file": "HVgUwccbgAAPxzG.jpg",
+    "cardNumber": "NJ-SD04-013",
+    "rarity": "SDR",
+    "type": "LIVER",
+    "name": "夜見れな",
+    "cardClass": "stella",
+    "level": 4,
+    "power": 10000,
+    "colors": [
+      "R",
+      "O",
+      "Y",
+      "V"
+    ],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#クリエイター",
+      "#伝説",
+      "#ミッドナイト",
+      "#Brown"
+    ],
+    "text": "■【相手のターン中】このカードがバトルによってログに置かれた時、自分のデッキの上から3枚を見て、その中からこのカードと同じ#を持つLv2以下のライバー1枚までをヨコで登場させ、残りを好きな順番でデッキの下に置く。",
+    "illustrator": "菊月",
+    "files": [
+      "HVgUwccbgAAPxzG.jpg"
+    ]
+  },
+  {
+    "file": "HVXalyGaAAA3C4_.jpg",
+    "cardNumber": "NJ-SD04-014",
+    "rarity": "N",
+    "type": "EVENT",
+    "name": "スリーブ交換",
+    "cardClass": "stella",
+    "level": 0,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター",
+      "#カードゲーマー",
+      "#塾",
+      "#メメント"
+    ],
+    "text": "■相手のカラーカード1枚を表にする。その後、相手のカラーカードがすべて表の場合、このカードと同じ#を持つ、自分のログのLv1以下のライバー1枚をヨコで登場させてもよい。",
+    "illustrator": "星月信乃",
+    "files": [
+      "HVXalyGaAAA3C4_.jpg"
+    ]
+  },
+  {
+    "file": "HVcdMEnbUAEth87.jpg",
+    "cardNumber": "NJ-SD04-015",
+    "rarity": "SDR",
+    "type": "EVENT",
+    "name": "大爆発",
+    "cardClass": "stella",
+    "level": 2,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■相手のLv5以下のライバー1枚を手札に戻す。",
+    "illustrator": "つなかわ",
+    "files": [
+      "HVcdMEnbUAEth87.jpg"
+    ]
+  },
+  {
+    "file": "HVhs9poaIAAg2Uj.jpg",
+    "cardNumber": "NJ-SD04-016",
+    "rarity": "SDR",
+    "type": "STAGE",
+    "name": "アンコールステージ",
+    "cardClass": "stella",
+    "level": 3,
+    "power": null,
+    "colors": [],
+    "triggerColors": [],
+    "tags": [
+      "#エンカウンター"
+    ],
+    "text": "■自分の#エンカウンターを持つライバーがカラーコールに成功した時、相手のカラーカードがすべて表の場合、このカードをログに置いてもよい。こうした場合、自分のログのLv3以下の#エンカウンターを持つライバー1枚を登場させる。",
+    "illustrator": "はなだ",
+    "files": [
+      "HVhs9poaIAAg2Uj.jpg"
+    ]
+  }
+]
