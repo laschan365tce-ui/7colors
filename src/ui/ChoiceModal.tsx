@@ -151,19 +151,19 @@ export function ChoiceModal({
                 {isFieldPick && (
                   <div className="card-badges-mid">
                     {card.cantStandNextTurn && (
-                      <span className="mini-tag frz">❄️タテ不可</span>
+                      <span className="mini-tag frz">タテ不可</span>
                     )}
                     {card.cantColorCallThisTurn && (
-                      <span className="mini-tag debuff">🚫コール不可</span>
+                      <span className="mini-tag debuff">コール不可</span>
                     )}
                     {card.cantAttackThisTurn && (
-                      <span className="mini-tag debuff">🚫攻撃不可</span>
+                      <span className="mini-tag debuff">攻撃不可</span>
                     )}
                     {card.cantBlockThisTurn && (
-                      <span className="mini-tag debuff">🚫BLK不可</span>
+                      <span className="mini-tag debuff">BLK不可</span>
                     )}
                     {card.allColorsThisTurn && (
-                      <span className="mini-tag rainbow">🌈全色</span>
+                      <span className="mini-tag rainbow">全色</span>
                     )}
                   </div>
                 )}

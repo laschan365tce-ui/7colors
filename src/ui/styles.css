@@ -9528,6 +9528,61 @@ body {
     height: 6px;
   }
 
+  /* Toasts & Trigger/Action Banner (fix PC right:304px squeezing on mobile) */
+  .action-banner {
+    top: calc(env(safe-area-inset-top) + 46px);
+    bottom: auto;
+    left: 10px;
+    right: 10px;
+    width: auto;
+    max-width: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    line-height: 1.35;
+    text-align: center;
+  }
+
+  .reveal-toast {
+    top: calc(env(safe-area-inset-top) + 92px);
+    bottom: auto;
+    left: 10px;
+    right: 10px;
+    width: auto;
+    max-width: none;
+    padding: 10px;
+  }
+
+  .reveal-card-chip {
+    width: 78px;
+  }
+
+  .error-toast {
+    top: calc(env(safe-area-inset-top) + 46px);
+    left: 10px;
+    right: 10px;
+    width: auto;
+    max-width: none;
+    transform: none;
+    text-align: center;
+    font-size: 0.8rem;
+    padding: 8px 12px;
+  }
+
+  .game-card.horizontal {
+    transform: rotate(6deg) scale(0.94);
+  }
+
+  .sheet-aux-box .card-activate-btn.stage-act {
+    top: auto;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 2px 5px;
+    font-size: 0.5rem;
+    line-height: 1.1;
+  }
+
   .card-activate-btn {
     font-size: 0.58rem;
     padding: 2px 5px;

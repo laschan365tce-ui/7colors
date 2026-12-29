@@ -1081,7 +1081,7 @@ export function App() {
     if (card.cantStandNextTurn) {
       badges.push({
         key: 'frz',
-        label: '❄️タテ不可',
+        label: 'タテ不可',
         title: '次のターン開始時にタテにならない',
         cls: 'frz',
       });
@@ -1089,7 +1089,7 @@ export function App() {
     if (card.cantColorCallThisTurn) {
       badges.push({
         key: 'nocall',
-        label: '🚫コール不可',
+        label: 'コール不可',
         title: 'このターン中カラーコールできない',
         cls: 'debuff',
       });
@@ -1097,7 +1097,7 @@ export function App() {
     if (card.cantAttackThisTurn) {
       badges.push({
         key: 'noatk',
-        label: '🚫攻撃不可',
+        label: '攻撃不可',
         title: 'このターン中アタックできない',
         cls: 'debuff',
       });
@@ -1105,7 +1105,7 @@ export function App() {
     if (card.cantBlockThisTurn) {
       badges.push({
         key: 'noblk',
-        label: '🚫BLK不可',
+        label: 'BLK不可',
         title: 'このターン中ブロックできない',
         cls: 'debuff',
       });
@@ -1113,7 +1113,7 @@ export function App() {
     if (card.allColorsThisTurn) {
       badges.push({
         key: 'allcol',
-        label: '🌈全色',
+        label: '全色',
         title: 'このターン中すべての色を持つ',
         cls: 'rainbow',
       });
@@ -1121,14 +1121,14 @@ export function App() {
     if (card.powerModifier > 0) {
       badges.push({
         key: 'pup',
-        label: `⬆+${card.powerModifier}`,
+        label: `+${card.powerModifier}`,
         title: `このターン中パワー +${card.powerModifier}`,
         cls: 'buff',
       });
     } else if (card.powerModifier < 0) {
       badges.push({
         key: 'pdown',
-        label: `⬇${card.powerModifier}`,
+        label: `${card.powerModifier}`,
         title: `このターン中パワー ${card.powerModifier}`,
         cls: 'debuff',
       });
@@ -1200,12 +1200,12 @@ export function App() {
         <div className="card-badges-mid">
           {def.hasBlocker && !card.cantBlockThisTurn && (
             <span className="mini-tag blk" title="ブロッカー">
-              🛡️BLK
+              BLK
             </span>
           )}
           {def.hasSpCall && (
             <span className="mini-tag sp" title="SPコール">
-              ✨SP
+              SP
             </span>
           )}
           {statusBadges.map((b) => (
@@ -1340,7 +1340,7 @@ export function App() {
             className="mobile-top-btn"
             onClick={() => setMobileLogOpen(true)}
           >
-            📜 ログ
+            ログ
           </button>
           <button
             type="button"
@@ -1380,7 +1380,7 @@ export function App() {
                 </div>
               </div>
               <span className="niji-goal-badge">
-                🌈 相手NIJI AREA: {me.nijiArea.length}/7
+                相手NIJI AREA: {me.nijiArea.length}/7
               </span>
             </div>
 
@@ -1479,7 +1479,7 @@ export function App() {
                 <div className="sheet-aux-box">
                   <div className="sheet-empty-card">
                     SET AREA
-                    {opp.setArea && <span className="sub-note">裏向き1枚</span>}
+                    {opp.setArea && <span className="sub-note">裏1枚</span>}
                   </div>
                 </div>
               </div>
@@ -1506,7 +1506,7 @@ export function App() {
                     <div key={card.instanceId} className="field-slot-filled">
                       {renderCardButton(card, {
                         targetable: canAtk,
-                        actionBadge: canAtk ? '⚔️ アタック' : undefined,
+                        actionBadge: canAtk ? 'アタック' : undefined,
                         onClick: () => handleOppFieldClick(card),
                       })}
                     </div>
@@ -1535,7 +1535,7 @@ export function App() {
                     onClick={() => handleOppColorClick(cc.id)}
                   >
                     <span>{cc.faceUp && cc.color ? COLOR_SHORT[cc.color] : '？'}</span>
-                    {targetable && <span className="call-micro">🌈</span>}
+                    {targetable && <span className="call-micro">CALL</span>}
                   </button>
                 );
               })}
@@ -1598,7 +1598,7 @@ export function App() {
                 className="badge badge-wait"
                 style={{ padding: '6px 12px', fontSize: '0.8rem' }}
               >
-                🤖 CPU思考中...
+                CPU思考中...
               </span>
             )}
 
@@ -1708,7 +1708,7 @@ export function App() {
                             });
                           }}
                         >
-                          ⚡ 起動
+                          起動
                         </button>
                       )}
                     </div>
@@ -1827,7 +1827,7 @@ export function App() {
                             dispatchAction({ type: 'ACTIVATE_STAGE', playerId: viewerId });
                           }}
                         >
-                          🏟️ 起動
+                          起動
                         </button>
                       )}
                       {me.stageUsedThisTurn && canCardActivateMain(me.stage.cardId) && (
@@ -1974,7 +1974,7 @@ export function App() {
       {/* ==================== 右サイドパネル ==================== */}
       <div className="side-panel">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <strong style={{ fontSize: '0.9rem' }}>🌈 にじなな 対戦中</strong>
+          <strong style={{ fontSize: '0.9rem' }}>にじなな 対戦中</strong>
           <button
             type="button"
             className="btn-danger"
@@ -2059,7 +2059,7 @@ export function App() {
                   className={`log-tab-btn ${logTab === 'plays' ? 'active' : ''}`}
                   onClick={() => setLogTab('plays')}
                 >
-                  🃏 プレイ履歴 ({playLogs.length})
+                  プレイ履歴 ({playLogs.length})
                 </button>
               </div>
               <div className="log-box">
@@ -2245,7 +2245,7 @@ export function App() {
                       });
                     }}
                   >
-                    ⚡ 起動
+                    起動
                   </button>
                 )}
               <button
@@ -2253,7 +2253,7 @@ export function App() {
                 className="mobile-act-btn"
                 onClick={() => setZoomedCard(mobileInspect.def)}
               >
-                🔍 拡大
+                拡大
               </button>
               <button
                 type="button"
@@ -2279,7 +2279,7 @@ export function App() {
               onClick={(e) => e.stopPropagation()}
             >
               <div className="mobile-log-header">
-                <h3>📜 対戦ログ</h3>
+                <h3>対戦ログ</h3>
                 <button
                   type="button"
                   className="btn-secondary"
@@ -2302,7 +2302,7 @@ export function App() {
                   className={`log-tab-btn ${logTab === 'plays' ? 'active' : ''}`}
                   onClick={() => setLogTab('plays')}
                 >
-                  🃏 プレイ履歴 ({playLogs.length})
+                  プレイ履歴 ({playLogs.length})
                 </button>
               </div>
               <div className="log-box mobile-log-box">
@@ -2372,7 +2372,7 @@ export function App() {
               ).map((targetCard) =>
                 renderCardButton(targetCard, {
                   targetable: true,
-                  actionBadge: '🎯 選ぶ',
+                  actionBadge: '選ぶ',
                   onClick: () => confirmPlayCard(targetCard.instanceId),
                 }),
               )}
@@ -2408,7 +2408,7 @@ export function App() {
               {me.field.map((targetCard) =>
                 renderCardButton(targetCard, {
                   targetable: true,
-                  actionBadge: '⬆️ +1000',
+                  actionBadge: '+1000',
                   onClick: () => {
                     dispatchAction({
                       type: 'ACTIVATE_STAGE',
@@ -2482,7 +2482,7 @@ export function App() {
           if (isAllColors) {
             return (
               <div className="block-color-pills">
-                <span className="block-color-pill is-rainbow">🌈 全7色</span>
+                <span className="block-color-pill is-rainbow">全7色</span>
               </div>
             );
           }
@@ -2526,7 +2526,7 @@ export function App() {
                         <strong>{atkDef.name}</strong>{' '}
                         <span className="block-power-tag">P{atkPower}</span>
                         {atkDef.hasSpCall && (
-                          <span className="block-sp-tag">✨SPコール</span>
+                          <span className="block-sp-tag">SPコール</span>
                         )}
                       </div>
                       {renderColorPills(atkDef.colors, atkCard.allColorsThisTurn)}
@@ -2535,7 +2535,7 @@ export function App() {
                 </div>
 
                 <div className="block-arrow">
-                  {pb.kind === 'attack' ? '⚔️ ➔' : '🌈 ➔'}
+                  ➔
                 </div>
 
                 <div className="block-side">
@@ -2572,7 +2572,7 @@ export function App() {
                       </div>
                       {willGuaranteedCapture && (
                         <div className="block-danger-note">
-                          ⚠️ 通すと確実に獲得されます
+                          通すと確実に獲得されます
                         </div>
                       )}
                     </>
@@ -2682,7 +2682,7 @@ export function App() {
                     <div key={blk.instanceId} className="block-candidate-wrap">
                       {renderCardButton(blk, {
                         targetable: true,
-                        actionBadge: '🛡️ ブロック',
+                        actionBadge: 'ブロック',
                         onClick: () =>
                           dispatchAction({
                             type: 'RESPOND_BLOCK',
@@ -2697,7 +2697,7 @@ export function App() {
                         <div className="block-candidate-colors">
                           {blk.allColorsThisTurn ? (
                             <span className="block-color-dot is-rainbow" title="全7色">
-                              🌈
+                              全
                             </span>
                           ) : (
                             blkDef.colors.map((c) => (

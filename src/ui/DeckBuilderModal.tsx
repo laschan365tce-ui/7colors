@@ -489,7 +489,7 @@ export function DeckBuilderModal({
         : deck.id;
     const res = parseDeckFromText(deckCode, targetId);
     if (!res.ok) {
-      setCodeMessage(`❌ ${res.error}`);
+      setCodeMessage(res.error);
       return;
     }
     setDeck(res.deck);
@@ -2012,7 +2012,7 @@ export function DeckBuilderModal({
                 className="btn-secondary"
                 onClick={() => {
                   navigator.clipboard?.writeText(deckCode);
-                  setCodeMessage('✅ クリップボードにコピーしました！');
+                  setCodeMessage('クリップボードにコピーしました！');
                 }}
               >
                 コピー
