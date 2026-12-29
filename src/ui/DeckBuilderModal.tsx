@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import {
+  ClassMarks,
   IconArrowLeft,
   IconChevronLeft,
   IconChevronRight,
@@ -38,11 +39,9 @@ import {
   STARTER_DECKS,
 } from '../engine/starterCards.ts';
 import {
-  CLASS_LABELS,
   COLOR_HEX,
   COLOR_LABELS,
   COLOR_SHORT,
-  formatCardClasses,
   getCardClasses,
   getCardMaxCopies,
   isCardCompatibleWithChannel,
@@ -616,8 +615,10 @@ export function DeckBuilderModal({
           type="button"
           className="ob-back-btn"
           onClick={() => setView('list')}
+          title="マイデッキ一覧へ戻る"
+          aria-label="マイデッキ一覧へ戻る"
         >
-          <IconArrowLeft size={14} /> マイデッキ一覧
+          <IconArrowLeft size={16} /> <span className="ob-btn-label">マイデッキ一覧</span>
         </button>
         <div className="ob-title-group">
           <div className="ob-title-en">DECK BUILDER</div>
@@ -627,8 +628,10 @@ export function DeckBuilderModal({
           type="button"
           className="ob-close-btn"
           onClick={onClose}
+          title="閉じる"
+          aria-label="閉じる"
         >
-          <IconClose size={14} /> 閉じる
+          <IconClose size={16} /> <span className="ob-btn-label">閉じる</span>
         </button>
       </div>
 
@@ -638,21 +641,36 @@ export function DeckBuilderModal({
           className={`ob-step ob-step-1 ${view === 'step1' ? 'active' : ''}`}
           onClick={() => setView('step1')}
         >
-          <span className="ob-step-tag">STEP1</span> チャンネルカード選択
+          <span className="ob-step-full">
+            <span className="ob-step-tag">STEP1</span> チャンネルカード選択
+          </span>
+          <span className="ob-step-short">
+            <span className="ob-step-num">1</span> チャンネル
+          </span>
         </button>
         <button
           type="button"
           className={`ob-step ob-step-2 ${view === 'step2' ? 'active' : ''}`}
           onClick={() => setView('step2')}
         >
-          <span className="ob-step-tag">STEP2</span> デッキカード選択
+          <span className="ob-step-full">
+            <span className="ob-step-tag">STEP2</span> デッキカード選択
+          </span>
+          <span className="ob-step-short">
+            <span className="ob-step-num">2</span> カード
+          </span>
         </button>
         <button
           type="button"
           className={`ob-step ob-step-3 ${view === 'step3' ? 'active' : ''}`}
           onClick={() => setView('step3')}
         >
-          <span className="ob-step-tag">STEP3</span> デッキ保存
+          <span className="ob-step-full">
+            <span className="ob-step-tag">STEP3</span> デッキ保存
+          </span>
+          <span className="ob-step-short">
+            <span className="ob-step-num">3</span> 保存
+          </span>
         </button>
       </div>
     </div>
@@ -743,7 +761,9 @@ export function DeckBuilderModal({
             <div className="deck-manager-info">
               <div className="deck-manager-title">{cd.name}</div>
               <div className="deck-manager-sub">
-                {formatCardClasses(ch)} / {ch.name}
+                <ClassMarks classes={getCardClasses(ch)} size={13} />
+                <span className="class-sep-slash"> / </span>
+                {ch.name}
               </div>
               <div className="deck-manager-meta">
                 <span
@@ -979,8 +999,10 @@ export function DeckBuilderModal({
                   type="button"
                   className="ob-close-btn"
                   onClick={onClose}
+                  title="閉じる"
+                  aria-label="閉じる"
                 >
-                  <IconClose size={14} /> 閉じる
+                  <IconClose size={16} /> <span className="ob-btn-label">閉じる</span>
                 </button>
               </div>
             </div>
@@ -1034,7 +1056,7 @@ export function DeckBuilderModal({
                         <div>
                           <div className="deck-starter-quick-title">{s.id} から作成</div>
                           <div className="deck-starter-quick-sub">
-                            {s.name} ({CLASS_LABELS[s.cardClass]})
+                            {s.name} <ClassMarks classes={[s.cardClass]} size={13} />
                           </div>
                         </div>
                       </button>
@@ -1090,8 +1112,10 @@ export function DeckBuilderModal({
                         <button
                           key={cl.key}
                           type="button"
-                          className={`ob-class-btn ${chClassFilter === cl.key ? 'active' : ''}`}
+                          className={`ob-class-btn ${cl.key !== 'all' ? 'is-class-item' : ''} ${chClassFilter === cl.key ? 'active' : ''}`}
                           onClick={() => setChClassFilter(cl.key)}
+                          title={cl.sub ? `${cl.name} (${cl.sub})` : cl.name}
+                          aria-label={cl.sub ? `${cl.name} (${cl.sub})` : cl.name}
                         >
                           {cl.key !== 'all' && (
                             <span
@@ -1104,7 +1128,7 @@ export function DeckBuilderModal({
                               {renderClassIcon(cl.key)}
                             </span>
                           )}
-                          <span>{cl.name}</span>
+                          <span className="ob-class-name">{cl.name}</span>
                           {cl.sub && <span className="ob-class-sub">{cl.sub}</span>}
                         </button>
                       ))}
@@ -1182,7 +1206,7 @@ export function DeckBuilderModal({
                         </div>
                         <div className="ob-channel-caption">
                           <strong>{ch.name}</strong>
-                          <span>{formatCardClasses(ch)}</span>
+                          <ClassMarks classes={getCardClasses(ch)} size={13} />
                         </div>
                       </div>
                     );
@@ -1400,7 +1424,7 @@ export function DeckBuilderModal({
                         <span className="ob-ch-badge">CHANNEL</span>
                         <div className="ob-sidebar-ch-name">{selectedChannel.name}</div>
                         <div className="ob-sidebar-ch-sub">
-                          {formatCardClasses(selectedChannel)}
+                          <ClassMarks classes={getCardClasses(selectedChannel)} size={13} />
                         </div>
                         {channelVariants.length > 1 && (
                           <div className="ob-ch-art-row">
@@ -1708,7 +1732,7 @@ export function DeckBuilderModal({
                       checked={onlySameClass}
                       onChange={(e) => setOnlySameClass(e.target.checked)}
                     />
-                    選択中チャンネルと同クラスのみ（{formatCardClasses(selectedChannel)}）
+                    選択中チャンネルと同クラスのみ（<ClassMarks classes={getCardClasses(selectedChannel)} size={13} />）
                   </label>
                 </div>
               </div>

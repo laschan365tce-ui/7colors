@@ -18,7 +18,7 @@ import {
   type CardClass,
 } from '../engine/types.ts';
 import { AbilityLogicEditor } from './AbilityLogicEditor.tsx';
-import { IconClose } from './Icons.tsx';
+import { ClassMarks, IconClose } from './Icons.tsx';
 
 export interface ManagedCardEntryDto {
   record: CardRecord;
@@ -968,8 +968,10 @@ export function CardManagerModal({
                               type="button"
                               className={`cm-chip ${active ? 'active' : ''}`}
                               onClick={() => toggleClass(cls)}
+                              title={CLASS_LABELS[cls]}
+                              aria-label={CLASS_LABELS[cls]}
                             >
-                              {CLASS_LABELS[cls]}
+                              <ClassMarks classes={[cls]} size={13} inheritColor={active} />
                             </button>
                           );
                         })}

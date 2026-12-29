@@ -1,4 +1,5 @@
 import type { SVGProps } from 'react';
+import { CLASS_LABELS, type CardClass } from '../engine/types.ts';
 
 type IconProps = SVGProps<SVGSVGElement> & { size?: number };
 
@@ -292,5 +293,56 @@ export function IconClassStella({ size = 18, ...p }: IconProps) {
     <svg {...base(size)} strokeWidth={2.1} {...p}>
       <polygon points="12 2.5 14.9 8.6 21.5 9.5 16.7 14.1 17.9 20.7 12 17.5 6.1 20.7 7.3 14.1 2.5 9.5 9.1 8.6 12 2.5" />
     </svg>
+  );
+}
+
+export const CLASS_ICON_COLORS: Record<CardClass, string> = {
+  sol: '#e11d48',
+  luna: '#2563eb',
+  comet: '#0d9488',
+  stella: '#d97706',
+};
+
+export function renderCardClassIcon(cls: CardClass, size = 15) {
+  if (cls === 'sol') return <IconClassSol size={size} />;
+  if (cls === 'luna') return <IconClassLuna size={size} />;
+  if (cls === 'comet') return <IconClassComet size={size} />;
+  return <IconClassStella size={size} />;
+}
+
+/**
+ * Shows class marks with text labels on desktop, and mark-only on mobile portrait.
+ */
+export function ClassMarks({
+  classes,
+  size = 14,
+  inheritColor = false,
+  className = '',
+}: {
+  classes: CardClass[];
+  size?: number;
+  inheritColor?: boolean;
+  className?: string;
+}) {
+  return (
+    <span className={`class-marks-inline ${className}`.trim()}>
+      {classes.map((cls, i) => (
+        <span
+          key={cls}
+          className="class-mark-item"
+          title={CLASS_LABELS[cls]}
+          aria-label={CLASS_LABELS[cls]}
+        >
+          {i > 0 && <span className="class-text-label">・</span>}
+          <span
+            className="class-mark-svg"
+            style={inheritColor ? undefined : { color: CLASS_ICON_COLORS[cls] }}
+          >
+            {renderCardClassIcon(cls, size)}
+          </span>
+          <span className="class-text-label">{CLASS_LABELS[cls]}</span>
+        </span>
+      ))}
+    </span>
   );
 }

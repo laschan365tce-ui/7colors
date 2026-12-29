@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
+  ClassMarks,
   IconArrowLeft,
   IconArrowRight,
   IconChevronLeft,
@@ -10,8 +11,7 @@ import type { CardRecord } from '../engine/cardAbilities.ts';
 import { getAllMainCards, type CustomDeckData } from '../engine/deckBuilder.ts';
 import { getCardDef, STARTER_DECKS } from '../engine/starterCards.ts';
 import {
-  CLASS_LABELS,
-  formatCardClasses,
+  getCardClasses,
   type CardDefinition,
   type PlayerId,
   type RoomSummary,
@@ -159,7 +159,8 @@ export function HomeMenu({
       ...STARTER_DECKS.map((d) => ({
         id: d.id,
         name: d.name,
-        sub: `${CLASS_LABELS[d.cardClass]} / ${d.subtitle}`,
+        classes: [d.cardClass],
+        sub: d.subtitle,
         imageUrl: d.channel.imageUrl,
         isCustom: false,
       })),
@@ -168,7 +169,8 @@ export function HomeMenu({
         return {
           id: cd.id,
           name: `★ ${cd.name}`,
-          sub: `${formatCardClasses(ch)} / カスタム50枚`,
+          classes: getCardClasses(ch),
+          sub: 'カスタム50枚',
           imageUrl: ch.imageUrl,
           isCustom: true,
         };
@@ -253,7 +255,11 @@ export function HomeMenu({
 
         <div className="deck-carousel-meta">
           <strong className="deck-carousel-name">{opt.name}</strong>
-          <span className="deck-carousel-sub">{opt.sub}</span>
+          <span className="deck-carousel-sub">
+            <ClassMarks classes={opt.classes} size={13} />
+            <span className="class-sep-slash"> / </span>
+            {opt.sub}
+          </span>
         </div>
 
         <div className="deck-carousel-dots">
