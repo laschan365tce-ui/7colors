@@ -189,6 +189,35 @@ export function App() {
   const lastSoundLogIdRef = useRef<number>(0);
   const lastGameOverRef = useRef<boolean>(false);
   const lastRevealIdRef = useRef<number>(0);
+  const actionBannerTimerRef = useRef<number | null>(null);
+  const revealPopupTimerRef = useRef<number | null>(null);
+
+  const dismissActionBanner = () => {
+    if (actionBannerTimerRef.current !== null) {
+      window.clearTimeout(actionBannerTimerRef.current);
+      actionBannerTimerRef.current = null;
+    }
+    setActionBanner(null);
+  };
+
+  const dismissRevealPopup = () => {
+    if (revealPopupTimerRef.current !== null) {
+      window.clearTimeout(revealPopupTimerRef.current);
+      revealPopupTimerRef.current = null;
+    }
+    setRevealPopup(null);
+  };
+
+  useEffect(() => {
+    return () => {
+      if (actionBannerTimerRef.current !== null) {
+        window.clearTimeout(actionBannerTimerRef.current);
+      }
+      if (revealPopupTimerRef.current !== null) {
+        window.clearTimeout(revealPopupTimerRef.current);
+      }
+    };
+  }, []);
   const [previewCard, setPreviewCard] = useState<CardDefinition | null>(null);
   const [previewInstance, setPreviewInstance] = useState<CardInstance | null>(null);
   const [zoomedCard, setZoomedCard] = useState<CardDefinition | null>(null);
@@ -422,8 +451,8 @@ export function App() {
     const pickSe = (): SeId | null => {
       const joined = newLogs.map((l) => l.message).join('\n');
       // 1. トリガー発動（最優先のサプライズ演出）
-      if (joined.includes('⚡【トリガー発動】')) return 'trigger';
-      // 2. カラーコール失敗・中止（🌈を含む失敗ログを成功音に誤判定しないよう先にチェック）
+      if (joined.includes('【トリガー発動】')) return 'trigger';
+      // 2. カラーコール失敗・中止（成功音に誤判定しないよう先にチェック）
       if (
         joined.includes('カラーコール失敗') ||
         joined.includes('SPコール失敗') ||
@@ -432,8 +461,8 @@ export function App() {
         return 'callMiss';
       }
       // 3. SPコール / カラーコール成功
-      if (joined.includes('✨SPコール')) return 'spCall';
-      if (joined.includes('🌈')) return 'colorCall';
+      if (joined.includes('SPコール')) return 'spCall';
+      if (joined.includes('カラーコール') || joined.includes('すべての色を得')) return 'colorCall';
       // 4. バトル結果（撃破・相打ち・返り討ち・パワー0破壊）
       if (
         joined.includes('撃破') ||
@@ -445,7 +474,7 @@ export function App() {
       }
       // 5. ブロック・身代わり・攻撃/バトル中止
       if (
-        joined.includes('🛡️') ||
+        joined.includes('身代わり') ||
         joined.includes('ブロック') ||
         joined.includes('バトルを中止') ||
         joined.includes('攻撃を中止')
@@ -453,10 +482,9 @@ export function App() {
         return 'block';
       }
       // 6. アタック宣言・バトル開始
-      if (joined.includes('⚔️') || joined.includes('アタック')) return 'attack';
+      if (joined.includes('アタック')) return 'attack';
       // 7. デバフ・凍結・拘束
       if (
-        joined.includes('❄️') ||
         joined.includes('パワー -') ||
         joined.includes('タテ不可') ||
         joined.includes('カラーコール不可') ||
@@ -477,7 +505,7 @@ export function App() {
         return 'stage';
       }
       // 10. その他スキル・効果発動
-      if (joined.includes('⚡') || joined.includes('発動') || joined.includes('効果')) {
+      if (joined.includes('発動') || joined.includes('効果')) {
         return 'effect';
       }
       // 11. ターン開始（自分 / 相手で出し分け）
@@ -521,19 +549,28 @@ export function App() {
       .reverse()
       .find(
         (l) =>
-          l.message.includes('⚔️') ||
-          l.message.includes('🌈') ||
-          l.message.includes('✨SPコール') ||
-          l.message.includes('💨') ||
-          l.message.includes('🛡️') ||
-          l.message.includes('⚡'),
+          l.message.includes('アタック') ||
+          l.message.includes('カラーコール') ||
+          l.message.includes('SPコール') ||
+          l.message.includes('【トリガー発動】') ||
+          l.message.includes('ブロック') ||
+          l.message.includes('身代わり') ||
+          l.message.includes('撃破') ||
+          l.message.includes('発動') ||
+          l.message.includes('勝利！') ||
+          l.message.includes('タテ不可') ||
+          l.message.includes('すべての色を得') ||
+          l.message.includes('全7色'),
       );
     if (interesting) {
       setActionBanner(interesting.message);
-      const timer = setTimeout(() => {
-        setActionBanner((prev) => (prev === interesting.message ? null : prev));
-      }, 3600);
-      return () => clearTimeout(timer);
+      if (actionBannerTimerRef.current !== null) {
+        window.clearTimeout(actionBannerTimerRef.current);
+      }
+      actionBannerTimerRef.current = window.setTimeout(() => {
+        actionBannerTimerRef.current = null;
+        setActionBanner(null);
+      }, 5000);
     }
   }, [visibleState]);
 
@@ -544,10 +581,13 @@ export function App() {
     lastRevealIdRef.current = rev.id;
     soundManager.playSe('reveal');
     setRevealPopup(rev);
-    const timer = setTimeout(() => {
-      setRevealPopup((prev) => (prev?.id === rev.id ? null : prev));
+    if (revealPopupTimerRef.current !== null) {
+      window.clearTimeout(revealPopupTimerRef.current);
+    }
+    revealPopupTimerRef.current = window.setTimeout(() => {
+      revealPopupTimerRef.current = null;
+      setRevealPopup(null);
     }, 5000);
-    return () => clearTimeout(timer);
   }, [visibleState?.lastReveal]);
 
   const dispatchActions = (actions: GameAction[]) => {
@@ -1238,9 +1278,6 @@ export function App() {
                 />
               ))}
             </div>
-            {def.type === 'liver' && card.orientation === 'horizontal' && (
-              <span className="orient-tag">ヨコ</span>
-            )}
           </div>
         </div>
       </button>
@@ -1274,7 +1311,19 @@ export function App() {
   return (
     <div className="game-shell">
       {errorMsg && <div className="error-toast">{errorMsg}</div>}
-      {actionBanner && <div className="action-banner">{actionBanner}</div>}
+      {actionBanner && (
+        <div className="action-banner" role="status">
+          <span className="action-banner-text">{actionBanner}</span>
+          <button
+            type="button"
+            className="toast-close-btn"
+            onClick={dismissActionBanner}
+            aria-label="閉じる"
+          >
+            <IconClose size={14} />
+          </button>
+        </div>
+      )}
       {turnCutin && (
         <div
           key={turnCutin.id}
@@ -1290,10 +1339,23 @@ export function App() {
       {revealPopup && (
         <div
           className="reveal-toast"
-          onClick={() => setRevealPopup(null)}
+          onClick={dismissRevealPopup}
           title="クリックで閉じる"
         >
-          <div className="reveal-toast-title">{revealPopup.title}</div>
+          <div className="reveal-toast-header">
+            <div className="reveal-toast-title">{revealPopup.title}</div>
+            <button
+              type="button"
+              className="toast-close-btn is-light"
+              onClick={(e) => {
+                e.stopPropagation();
+                dismissRevealPopup();
+              }}
+              aria-label="閉じる"
+            >
+              <IconClose size={14} />
+            </button>
+          </div>
           <div className="reveal-toast-cards">
             {revealPopup.cardIds.map((cid, idx) => {
               const def = getCardDef(cid);
@@ -1469,7 +1531,6 @@ export function App() {
                     }
                   }}
                 >
-                  <span className="zone-tag">CHANNEL CARD</span>
                   <span className="channel-card-name">
                     {opp.channel.name}
                     {opp.channelUnderCount > 0 ? ` (下:${opp.channelUnderCount})` : ''}
@@ -1745,10 +1806,9 @@ export function App() {
                         startPlayCard(me.setArea!, true);
                       }}
                     >
-                      <span className="zone-tag">SET AREA</span>
-                      <span style={{ fontSize: '0.72rem', fontWeight: 700 }}>
-                        Lv.{getCardDef(me.setArea.cardId).level}{' '}
-                        {getCardDef(me.setArea.cardId).name}
+                      <span className="sheet-set-filled-label">
+                        <span>Lv.{getCardDef(me.setArea.cardId).level}</span>
+                        <span>{getCardDef(me.setArea.cardId).name}</span>
                       </span>
                     </button>
                   ) : (
@@ -1771,7 +1831,6 @@ export function App() {
                       }
                     }}
                   >
-                    <span className="zone-tag">CHANNEL CARD</span>
                     <span className="channel-card-name">
                       {me.channel.name}
                       {me.channelUnderCount > 0 ? ` (下:${me.channelUnderCount})` : ''}

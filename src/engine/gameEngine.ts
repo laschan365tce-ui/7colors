@@ -268,7 +268,7 @@ function sendOwnFieldCardToLogByEffect(
     enqueueChoice(state, {
       id: `choice-${state.nextLogId++}`,
       playerId: ownerId,
-      title: '😈【でびでび・でびる】ヨコ＆次ターンタテ不可にする相手ライバーを選択',
+      title: '【でびでび・でびる】ヨコ＆次ターンタテ不可にする相手ライバーを選択',
       description:
         '相手のライバー1枚を選び、ヨコにして次のターンタテ不可にします。',
       kind: 'pick_from_cards',
@@ -289,7 +289,7 @@ function sendOwnFieldCardToLogByEffect(
       enqueueChoice(state, {
         id: `choice-${state.nextLogId++}`,
         playerId: ownerId,
-        title: '🔮【魔使マオ】手札に戻す相手のLv1以下ライバーを選択（任意）',
+        title: '【魔使マオ】手札に戻す相手のLv1以下ライバーを選択（任意）',
         description:
           '相手のLv1以下のライバー1枚を選び、手札に戻せます（スキップ可能）。',
         kind: 'pick_from_cards',
@@ -322,12 +322,12 @@ function revealTop3SameLevel(state: GameState, playerId: PlayerId): boolean {
   const allSame = revealed.length === 3 && lvs[0] === lvs[1] && lvs[1] === lvs[2];
   setReveal(
     state,
-    `🎲 ${player.name} がデッキ上3枚を公開 (${allSame ? '同Lv達成！' : '不一致'})`,
+    `${player.name} がデッキ上3枚を公開 (${allSame ? '同Lv達成！' : '不一致'})`,
     revealed.map((c) => c.cardId),
   );
   addLog(
     state,
-    `🎲 デッキ上3枚公開: [${names.join(', ')}] → ${allSame ? 'すべて同Lv達成！' : '不一致'}`,
+    `デッキ上3枚公開: [${names.join(', ')}] → ${allSame ? 'すべて同Lv達成！' : '不一致'}`,
   );
   return allSame;
 }
@@ -355,12 +355,12 @@ function revealTop3CheckLv3(
   const hasNonLv3 = lvs.some((lv) => lv !== 3);
   setReveal(
     state,
-    `🎲 ${player.name} がデッキ上${revealed.length}枚を公開 (${allLv3 ? 'すべてLv3！' : 'Lv3以外あり'})`,
+    `${player.name} がデッキ上${revealed.length}枚を公開 (${allLv3 ? 'すべてLv3！' : 'Lv3以外あり'})`,
     revealed.map((c) => c.cardId),
   );
   addLog(
     state,
-    `🎲 デッキ上${revealed.length}枚公開: [${names.join(', ')}] → ${allLv3 ? 'すべてLv3！' : 'Lv3以外あり'}`,
+    `デッキ上${revealed.length}枚公開: [${names.join(', ')}] → ${allLv3 ? 'すべてLv3！' : 'Lv3以外あり'}`,
   );
   return { count: revealed.length, allLv3, hasNonLv3 };
 }
@@ -434,7 +434,7 @@ function placeCardInSetArea(
   player.setArea = card;
   addLog(
     state,
-    `🃏 ${player.name} がカードを1枚セットエリアに置きました。`,
+    `${player.name} がカードを1枚セットエリアに置きました。`,
   );
 }
 
@@ -453,7 +453,7 @@ function lookTop3ToSet(
   enqueueChoice(state, {
     id: `choice-${state.nextLogId++}`,
     playerId: me.id,
-    title: `🃏【${label}】セットエリアに置くカードを選択（1枚まで）`,
+    title: `【${label}】セットエリアに置くカードを選択（1枚まで）`,
     description:
       'デッキ上3枚から1枚までをセットエリアに置き（既存セットはログへ）、残りを好きな順番でデッキの下に置きます。',
     kind: 'pick_from_cards',
@@ -527,7 +527,7 @@ function triggerChannelOnColorReveal(
 
   addLog(
     state,
-    `⚡【トリガー発動】${owner.channel.name} (${COLOR_LABELS[revealedCard.color]})！`,
+    `【トリガー発動】${owner.channel.name} (${COLOR_LABELS[revealedCard.color]})！`,
   );
 
   getCardEffect(owner.channel.id)?.onTrigger?.(
@@ -591,7 +591,7 @@ function resolveColorCall(
   const colorLabel = COLOR_LABELS[colorCard.color];
   const matched =
     caller.allColorsThisTurn || callerDef.colors.includes(colorCard.color);
-  const prefix = isSpCall ? '✨SPコール' : '🌈カラーコール';
+  const prefix = isSpCall ? 'SPコール' : 'カラーコール';
 
   if (matched) {
     opp.colorLine = opp.colorLine.filter((c) => c.id !== colorCard.id);
@@ -603,13 +603,13 @@ function resolveColorCall(
   } else {
     addLog(
       state,
-      `💨 ${prefix}失敗…【${callerDef.name}】でめくった色は【${colorLabel}】でした（表向きのまま残留）。`,
+      `${prefix}失敗…【${callerDef.name}】でめくった色は【${colorLabel}】でした（表向きのまま残留）。`,
     );
   }
 
   if (me.nijiArea.length >= 7) {
     state.winner = me.id;
-    state.winReason = `🌈 ${me.name} がにじエリアに7色すべてを揃えて虹を完成させました！${me.name} の勝利！`;
+    state.winReason = `${me.name} がにじエリアに7色すべてを揃えて虹を完成させました！${me.name} の勝利！`;
     state.phase = 'gameover';
     addLog(state, state.winReason);
     return;
@@ -678,7 +678,7 @@ function resolveColorCall(
         enqueueChoice(state, {
           id: `choice-${state.nextLogId++}`,
           playerId: me.id,
-          title: '🧪【葉加瀬冬雪】ログのイベントを発動してもよい',
+          title: '【葉加瀬冬雪】ログのイベントを発動してもよい',
           description: '発動するLv2以下の#エンカウンターイベントを選ぶか、スキップできます。',
           kind: 'pick_from_cards',
           cards: cands,
@@ -807,7 +807,7 @@ function resolveColorCall(
       enqueueChoice(state, {
         id: `choice-${state.nextLogId++}`,
         playerId: me.id,
-        title: `🔄【${callerDef.name}】手札に戻して入れ替え登場を発動しますか？`,
+        title: `【${callerDef.name}】手札に戻して入れ替え登場を発動しますか？`,
         description:
           'このカードを手札に戻してもよい。戻した場合、デッキ上3枚を見てLv4以下の#特異性ライバー1枚までをヨコで登場させます。',
         kind: 'confirm',
@@ -838,7 +838,7 @@ function resolveColorCall(
         enqueueChoice(state, {
           id: `choice-${state.nextLogId++}`,
           playerId: me.id,
-          title: '🏟️【アンコールステージ】ログに置いて発動しますか？',
+          title: '【アンコールステージ】ログに置いて発動しますか？',
           description:
             'アンコールステージをログに置き、ログのLv3以下の#エンカウンターライバー1枚を登場させます。',
           kind: 'confirm',
@@ -869,7 +869,7 @@ function resolveColorCall(
         enqueueChoice(state, {
           id: `choice-${state.nextLogId++}`,
           playerId: me.id,
-          title: '🏃【早瀬走】ログに置いて味方をタテにしますか？',
+          title: '【早瀬走】ログに置いて味方をタテにしますか？',
           description:
             'このカードをログに置くことで、同じ#を持つ自分のLv5以下のライバー1枚をタテにします。',
           kind: 'confirm',
@@ -914,7 +914,7 @@ function handleBattleDefeat(
       enqueueChoice(state, {
         id: `choice-${state.nextLogId++}`,
         playerId: loserPlayerId,
-        title: '🛡️【獅子堂あかり】手札の#特異性1枚を身代わりにして場に残しますか？',
+        title: '【獅子堂あかり】手札の#特異性1枚を身代わりにして場に残しますか？',
         description:
           'ログに置く手札の#特異性カードを選ぶと場に残ります。スキップすると獅子堂あかりがログに置かれます。',
         kind: 'pick_from_hand',
@@ -1009,7 +1009,7 @@ function finishBattleDefeat(
     loserPlayer.field.push(loserCard);
     addLog(
       state,
-      `🏥【学園の保健室】発動！【${loserDef.name}】がヨコで即復帰しました！`,
+      `【学園の保健室】発動！【${loserDef.name}】がヨコで即復帰しました！`,
     );
     return;
   }
@@ -1023,7 +1023,7 @@ function finishBattleDefeat(
     loserPlayer.stage.underCards.push(loserCard);
     addLog(
       state,
-      `😈【あくまのす】倒れた【でびでび・でびる】を下に置きました (${loserPlayer.stage.underCards.length}/3)。`,
+      `【あくまのす】倒れた【でびでび・でびる】を下に置きました (${loserPlayer.stage.underCards.length}/3)。`,
     );
     if (loserPlayer.stage.underCards.length >= 3) {
       const stg = loserPlayer.stage;
@@ -1039,7 +1039,7 @@ function finishBattleDefeat(
         enqueueChoice(state, {
           id: `choice-${state.nextLogId++}`,
           playerId: loserPlayerId,
-          title: '😈【あくまのす】3枚達成！ログからヨコで登場させる「でびでび・でびる」を選択',
+          title: '【あくまのす】3枚達成！ログからヨコで登場させる「でびでび・でびる」を選択',
           description: 'ログのLv3以下の「でびでび・でびる」1枚をヨコで登場させられます。',
           kind: 'pick_from_cards',
           cards: cands,
@@ -1093,7 +1093,7 @@ function finishBattleDefeat(
       enqueueChoice(state, {
         id: `choice-${state.nextLogId++}`,
         playerId: loserPlayerId,
-        title: '👻【赤羽葉子破壊時】ログのLv3以下#ゲーマーイベントを発動してもよい',
+        title: '【赤羽葉子破壊時】ログのLv3以下#ゲーマーイベントを発動してもよい',
         description: '発動してデッキ下に戻すイベントを選ぶか、スキップできます。',
         kind: 'pick_from_cards',
         cards: cands,
@@ -1221,7 +1221,7 @@ function resolveBattle(
 
   addLog(
     state,
-    `⚔️ ${atkPlayer.name} の【${atkDef.name}】(P${atkPower}) vs ${defPlayer.name} の【${defDef.name}】(P${defPower})！`,
+    `${atkPlayer.name} の【${atkDef.name}】(P${atkPower}) vs ${defPlayer.name} の【${defDef.name}】(P${defPower})！`,
   );
 
   if (atkPower > defPower) {
@@ -1238,7 +1238,7 @@ function resolveBattle(
       enqueueChoice(state, {
         id: `choice-${state.nextLogId++}`,
         playerId: defenderPlayerId,
-        title: '🪄【アルス・アルマル】勝利した相手ライバーを手札に戻しますか？',
+        title: '【アルス・アルマル】勝利した相手ライバーを手札に戻しますか？',
         description: `バトルで勝利した相手の【${atkDef.name}】を手札に戻せます（スキップ可能）。`,
         kind: 'pick_from_cards',
         cards: [attacker],
@@ -1277,7 +1277,7 @@ function resolveBattle(
       const hiddenCC = defPlayer.colorLine.find((cc) => !cc.faceUp);
       if (hiddenCC) {
         atkPlayer.stageUsedThisTurn = true;
-        addLog(state, `🔫【4発の弾丸】発動！裏カラーカードへSPコール！`);
+        addLog(state, `【4発の弾丸】発動！裏カラーカードへSPコール！`);
         resolveColorCall(state, attackerPlayerId, attacker, hiddenCC.id, true);
         if (state.winner !== null) return;
       }
@@ -1468,7 +1468,7 @@ function triggerFushimiGakuOnBulletWin(
   enqueueChoice(state, {
     id: `choice-${state.nextLogId++}`,
     playerId: winnerPlayerId,
-    title: '🦊【伏見ガク】手札1枚と自身をログに置いて「剣持刀也」を登場させますか？',
+    title: '【伏見ガク】手札1枚と自身をログに置いて「剣持刀也」を登場させますか？',
     description:
       'ログに置く手札を1枚選ぶと、伏見ガクもログに置き、ログのLv4以下の「剣持刀也」1枚を登場させます（スキップ可能）。',
     kind: 'pick_from_hand',
@@ -1609,7 +1609,7 @@ function runStartPhase(state: GameState): void {
       card.cantStandNextTurn = false;
       addLog(
         state,
-        `❄️ 【${getCardDef(card.cardId).name}】は効果によりタテになりませんでした。`,
+        `【${getCardDef(card.cardId).name}】は効果によりタテになりませんでした。`,
       );
     } else if (card.orientation === 'horizontal') {
       standCard(state, state.activePlayer, card);
@@ -1674,7 +1674,7 @@ function endTurn(state: GameState): void {
       enqueueChoice(state, {
         id: `choice-${state.nextLogId++}`,
         playerId: active.id,
-        title: '🐻【おせき班チャンネル】ログに置く#Brownライバーを選択（任意）',
+        title: '【おせき班チャンネル】ログに置く#Brownライバーを選択（任意）',
         description:
           '場の#Brownライバー1枚をログに置くと、Lvが1大きい手札の#Brownライバー1枚をヨコで登場させられます。',
         kind: 'pick_from_cards',
@@ -1838,7 +1838,7 @@ export function applyAction(
       state.pendingChoice = {
         id: `choice-${state.nextLogId++}`,
         playerId: player.id,
-        title: `🃏【${label}】デッキの上に置く手札を1枚選択`,
+        title: `【${label}】デッキの上に置く手札を1枚選択`,
         description: '自分の手札から1枚を選び、デッキの一番上に置きます。',
         kind: 'pick_from_hand',
         cards: [...player.hand],
@@ -1864,7 +1864,7 @@ export function applyAction(
         if (cont.revealPicked) {
           setReveal(
             state,
-            `👁️ ${player.name} が【${cont.label}】で公開し手札に加えたカード`,
+            `${player.name} が【${cont.label}】で公開し手札に加えたカード`,
             [picked.cardId],
           );
         }
@@ -1882,7 +1882,7 @@ export function applyAction(
         state.pendingChoice = {
           id: `choice-${state.nextLogId++}`,
           playerId: player.id,
-          title: `📚【${cont.label}】残りの順番を選択`,
+          title: `【${cont.label}】残りの順番を選択`,
           description:
             cont.returnTo === 'top'
               ? 'デッキの上に戻す順番を、1番上になるカードから順にクリックしてください。'
@@ -1976,7 +1976,7 @@ export function applyAction(
           player.field.push(picked);
           addLog(
             state,
-            `🏟️【${cont.label}】ログから【${pDef.name}】を登場させました！`,
+            `【${cont.label}】ログから【${pDef.name}】を登場させました！`,
             { kind: 'play', playerId: player.id, cardId: pDef.id },
           );
           applyLiverOnPlay(state, player, state.players[opponentOf(player.id)], picked, pDef);
@@ -1984,7 +1984,7 @@ export function applyAction(
           enqueueChoice(state, {
             id: `choice-${state.nextLogId++}`,
             playerId: player.id,
-            title: `🏟️【${cont.label}】ログから登場させる「リゼ・ヘルエスタ」を選択`,
+            title: `【${cont.label}】ログから登場させる「リゼ・ヘルエスタ」を選択`,
             description: '自分のログのLv4以下の「リゼ・ヘルエスタ」のライバー1枚を登場させます。',
             kind: 'pick_from_cards',
             cards: lizes,
@@ -2027,7 +2027,7 @@ export function applyAction(
         enqueueChoice(state, {
           id: `choice-${state.nextLogId++}`,
           playerId: player.id,
-          title: '🎩【手品の準備】デッキの上か下に置く順番を並び替え',
+          title: '【手品の準備】デッキの上か下に置く順番を並び替え',
           description: '選んだ手札を好きな順番に並び替え、デッキの上か下に置きます。',
           kind: 'order_cards',
           cards: pickedCards,
@@ -2111,10 +2111,10 @@ export function applyAction(
           }
           addLog(
             state,
-            `🎲【大敗】Lv.${droppedLv}の相手ライバー ${targets.length} 枚をすべて手札に戻しました！`,
+            `【大敗】Lv.${droppedLv}の相手ライバー ${targets.length} 枚をすべて手札に戻しました！`,
           );
         } else {
-          addLog(state, `🎲【大敗】相手の場にLv.${droppedLv}のライバーはいませんでした。`);
+          addLog(state, `【大敗】相手の場にLv.${droppedLv}のライバーはいませんでした。`);
         }
         advanceChoiceQueue(state);
         return { ok: true, state };
@@ -2135,7 +2135,7 @@ export function applyAction(
         player.usedOncePerTurnIds.push(cont.sourceInstanceId);
         addLog(
           state,
-          `🛡️【獅子堂あかり身代わり】手札の【${getCardDef(card.cardId).name}】をログに置き、場に残りました！`,
+          `【獅子堂あかり身代わり】手札の【${getCardDef(card.cardId).name}】をログに置き、場に残りました！`,
         );
         advanceChoiceQueue(state);
         return { ok: true, state };
@@ -2155,7 +2155,7 @@ export function applyAction(
             enqueueChoice(state, {
               id: `choice-${state.nextLogId++}`,
               playerId: player.id,
-              title: '🦊【伏見ガク】ログから登場させる「剣持刀也」を選択',
+              title: '【伏見ガク】ログから登場させる「剣持刀也」を選択',
               description: 'ログのLv4以下の「剣持刀也」1枚を登場させます。',
               kind: 'pick_from_cards',
               cards: kenCands,
@@ -2260,7 +2260,7 @@ export function applyAction(
           enqueueChoice(state, {
             id: `choice-${state.nextLogId++}`,
             playerId: player.id,
-            title: `🐻【おせき班チャンネル】ヨコで登場させるLv.${sacLv + 1}の#Brownを選択`,
+            title: `【おせき班チャンネル】ヨコで登場させるLv.${sacLv + 1}の#Brownを選択`,
             description: `手札のLv.${sacLv + 1}の#Brownライバー1枚をヨコで登場させられます（スキップ可）。`,
             kind: 'pick_from_cards',
             cards: handCands,
@@ -2355,7 +2355,7 @@ export function applyAction(
             enqueueChoice(state, {
               id: `choice-${state.nextLogId++}`,
               playerId: player.id,
-              title: '🌙【月夜にかかる魔法】登場させる「鷹宮リオン」を選択',
+              title: '【月夜にかかる魔法】登場させる「鷹宮リオン」を選択',
               description: 'ログからLv4以下の「鷹宮リオン」1枚までを登場させられます。',
               kind: 'pick_from_cards',
               cards: rions,
@@ -2376,7 +2376,7 @@ export function applyAction(
             state.pendingChoice = {
               id: `choice-${state.nextLogId++}`,
               playerId: player.id,
-              title: `📚【${cont.label}】残りの順番と戻す位置を選択`,
+              title: `【${cont.label}】残りの順番と戻す位置を選択`,
               description:
                 '並び替える順番をクリックし、デッキの上か下に置くか選んでください。',
               kind: 'order_cards',
@@ -2494,8 +2494,8 @@ export function applyAction(
             playerId: player.id,
             title:
               cont.returnRemainingTo === 'top_or_bottom'
-                ? `📚【${cont.label}】残りの順番と戻す位置を選択`
-                : `📚【${cont.label}】残りの順番を選択`,
+                ? `【${cont.label}】残りの順番と戻す位置を選択`
+                : `【${cont.label}】残りの順番を選択`,
             description:
               cont.returnRemainingTo === 'top_or_bottom'
                 ? '並び替える順番をクリックし、デッキの上か下に置くか選んでください。'
@@ -2527,7 +2527,7 @@ export function applyAction(
           player.field.push(picked);
           addLog(
             state,
-            `🌙【${cont.label}】ログから【${pDef.name}】が登場！`,
+            `【${cont.label}】ログから【${pDef.name}】が登場！`,
             { kind: 'play', playerId: player.id, cardId: pDef.id },
           );
           applyLiverOnPlay(state, player, oppPlayer, picked, pDef);
@@ -2542,7 +2542,7 @@ export function applyAction(
             enqueueChoice(state, {
               id: `choice-${state.nextLogId++}`,
               playerId: player.id,
-              title: `🌙【${cont.label}】登場させる「鷹宮リオン」(Lv${remLv}以下) を選択`,
+              title: `【${cont.label}】登場させる「鷹宮リオン」(Lv${remLv}以下) を選択`,
               description: `合計Lv4以下になるよう、ログからLv${remLv}以下の「鷹宮リオン」1枚までを登場させられます。`,
               kind: 'pick_from_cards',
               cards: rions,
@@ -2639,7 +2639,7 @@ export function applyAction(
           state.pendingChoice = {
             id: `choice-${state.nextLogId++}`,
             playerId: player.id,
-            title: `🔄【${cont.label}】ヨコで登場させるLv4以下の#特異性ライバーを選択`,
+            title: `【${cont.label}】ヨコで登場させるLv4以下の#特異性ライバーを選択`,
             description: 'デッキ上3枚から1枚までをヨコで登場させ、残りを好きな順番でデッキの下に置きます。',
             kind: 'pick_from_cards',
             cards: top3,
@@ -2672,7 +2672,7 @@ export function applyAction(
             state.pendingChoice = {
               id: `choice-${state.nextLogId++}`,
               playerId: player.id,
-              title: '🏟️【アンコールステージ】ログから登場させるライバーを選択',
+              title: '【アンコールステージ】ログから登場させるライバーを選択',
               description: 'Lv3以下の#エンカウンターを持つライバー1枚を登場させます。',
               kind: 'pick_from_cards',
               cards: cands,
@@ -2698,7 +2698,7 @@ export function applyAction(
           enqueueChoice(state, {
             id: `choice-${state.nextLogId++}`,
             playerId: player.id,
-            title: '🦊【伏見ガク】ログに置く手札を1枚選択',
+            title: '【伏見ガク】ログに置く手札を1枚選択',
             description:
               '手札から1枚を選びログに置くと、伏見ガクもログに置き、ログから「剣持刀也」を登場させます。',
             kind: 'pick_from_hand',
@@ -2730,14 +2730,14 @@ export function applyAction(
           if (standCands.length === 1) {
             addLog(
               state,
-              `🏃【早瀬走】ログに置き、【${getCardDef(standCands[0]!.cardId).name}】をタテにしました！`,
+              `【早瀬走】ログに置き、【${getCardDef(standCands[0]!.cardId).name}】をタテにしました！`,
             );
             standCard(state, player.id, standCands[0]!);
           } else if (standCands.length > 1) {
             enqueueChoice(state, {
               id: `choice-${state.nextLogId++}`,
               playerId: player.id,
-              title: '🏃【早瀬走】タテにする味方ライバーを選択',
+              title: '【早瀬走】タテにする味方ライバーを選択',
               description: '同じ#を持つ自分のLv5以下のライバー1枚をタテにします。',
               kind: 'pick_from_cards',
               cards: standCands,
@@ -2758,7 +2758,7 @@ export function applyAction(
           const hayaseDef = getCardDef(hayase.cardId);
           sendOwnFieldCardToLogByEffect(state, player.id, hayase);
           drawCards(state, player.id, 1);
-          addLog(state, `🏃【早瀬走】ログに置き1枚ドロー！`);
+          addLog(state, `【早瀬走】ログに置き1枚ドロー！`);
           if (state.winner === null && player.field.length < 5) {
             const handCands = player.hand.filter((c) => {
               const d = getCardDef(c.cardId);
@@ -2772,7 +2772,7 @@ export function applyAction(
               enqueueChoice(state, {
                 id: `choice-${state.nextLogId++}`,
                 playerId: player.id,
-                title: '🏃【早瀬走】手札から登場させるライバーを選択（任意）',
+                title: '【早瀬走】手札から登場させるライバーを選択（任意）',
                 description:
                   '同じ#を持つ手札のLv5以下のライバー1枚までを登場させられます。',
                 kind: 'pick_from_hand',
@@ -2803,7 +2803,7 @@ export function applyAction(
             player.field.push(summoned);
             addLog(
               state,
-              `👑【皇女の威光】セットエリアから【${sDef.name}】を登場させました！`,
+              `【皇女の威光】セットエリアから【${sDef.name}】を登場させました！`,
               { kind: 'play', playerId: player.id, cardId: sDef.id },
             );
             applyLiverOnPlay(
@@ -2852,7 +2852,7 @@ export function applyAction(
         target.allColorsThisTurn = true;
         addLog(
           state,
-          `🌈【${cont.label}】【${getCardDef(target.cardId).name}】はこのターンすべての色を得ました！`,
+          `【${cont.label}】【${getCardDef(target.cardId).name}】はこのターンすべての色を得ました！`,
         );
       } else if (cont.effectKind === 'boost_other_on_play') {
         const tDef = getCardDef(target.cardId);
@@ -2885,7 +2885,7 @@ export function applyAction(
           enqueueChoice(state, {
             id: `choice-${state.nextLogId++}`,
             playerId: player.id,
-            title: '📺【剣持刀也チャンネル】パワーを加算する「剣持刀也」を選択',
+            title: '【剣持刀也チャンネル】パワーを加算する「剣持刀也」を選択',
             description: 'パワーを加算する自分の「剣持刀也」1枚を選んでください。',
             kind: 'pick_from_cards',
             cards: kenmochis,
@@ -2992,7 +2992,7 @@ export function applyAction(
           }
           addLog(
             state,
-            `💥【${cont.label}】相手のライバー ${victims.length} 枚をログに送りました！`,
+            `【${cont.label}】相手のライバー ${victims.length} 枚をログに送りました！`,
           );
         }
         advanceChoiceQueue(state);
@@ -3027,7 +3027,7 @@ export function applyAction(
           target.cantColorCallThisTurn = true;
           addLog(
             state,
-            `⚡【${cont.label}】${oppPlayer.name} の【${tName}】はこのターン中攻撃・カラーコール不可！`,
+            `【${cont.label}】${oppPlayer.name} の【${tName}】はこのターン中攻撃・カラーコール不可！`,
           );
           break;
         case 'send_to_log':
@@ -3040,7 +3040,7 @@ export function applyAction(
           break;
         case 'cant_stand':
           target.cantStandNextTurn = true;
-          addLog(state, `❄️【${cont.label}】相手の【${tName}】は次ターンタテ不可！`);
+          addLog(state, `【${cont.label}】相手の【${tName}】は次ターンタテ不可！`);
           break;
         case 'rest':
           target.orientation = 'horizontal';
@@ -3051,7 +3051,7 @@ export function applyAction(
           target.cantStandNextTurn = true;
           addLog(
             state,
-            `😈【${cont.label}】相手の【${tName}】をヨコにし、次ターンタテ不可にしました！`,
+            `【${cont.label}】相手の【${tName}】をヨコにし、次ターンタテ不可にしました！`,
           );
           break;
         case 'cant_block':
@@ -3114,7 +3114,7 @@ export function applyAction(
           target.cantBlockThisTurn = true;
           addLog(
             state,
-            `👻【${cont.label}】相手の【${tName}】パワー-2000＆行動・ブロック封じ！`,
+            `【${cont.label}】相手の【${tName}】パワー-2000＆行動・ブロック封じ！`,
           );
           break;
       }
@@ -3240,7 +3240,7 @@ export function applyAction(
       blocker.orientation = 'horizontal';
       addLog(
         state,
-        `🛡️【ブロッカー発動】${defPlayer.name} の【${getCardDef(blocker.cardId).name}】がブロック！`,
+        `【ブロッカー発動】${defPlayer.name} の【${getCardDef(blocker.cardId).name}】がブロック！`,
         { kind: 'action', playerId: defPlayer.id, cardId: blocker.cardId },
       );
       resolveBattle(state, pb.attackerPlayerId, attacker, pb.defenderPlayerId, blocker);
@@ -3581,7 +3581,7 @@ export function applyAction(
         };
         addLog(
           state,
-          `⚔️ ${me.name} の【${getCardDef(attacker.cardId).name}】がアタック宣言！（${opp.name} の防御確認中）`,
+          `${me.name} の【${getCardDef(attacker.cardId).name}】がアタック宣言！（${opp.name} の防御確認中）`,
           { kind: 'action', playerId: me.id, cardId: attacker.cardId },
         );
         return { ok: true, state };
@@ -3629,7 +3629,7 @@ export function applyAction(
         };
         addLog(
           state,
-          `🌈 ${me.name} の【${getCardDef(caller.cardId).name}】がカラーコール宣言！（${opp.name} の防御確認中）`,
+          `${me.name} の【${getCardDef(caller.cardId).name}】がカラーコール宣言！（${opp.name} の防御確認中）`,
           { kind: 'action', playerId: me.id, cardId: caller.cardId },
         );
         return { ok: true, state };
@@ -3691,7 +3691,7 @@ function searchTop3ToHand(
   state.pendingChoice = {
     id: `choice-${state.nextLogId++}`,
     playerId: me.id,
-    title: `🔍【${label}】デッキ上${top3.length}枚から1枚まで選択`,
+    title: `【${label}】デッキ上${top3.length}枚から1枚まで選択`,
     description: '条件に合うカード1枚までを公開して手札に加え、残りを好きな順番でデッキの下に置きます。',
     kind: 'pick_from_cards',
     cards: top3,
@@ -3735,7 +3735,7 @@ function applyLiverOnPlay(
         me.hand.push(milled);
         addLog(
           state,
-          `🎮【さくゆいチャンネル】めくった【${mDef.name}】を手札に加えました！`,
+          `【さくゆいチャンネル】めくった【${mDef.name}】を手札に加えました！`,
         );
       }
     }

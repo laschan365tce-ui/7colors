@@ -44,7 +44,7 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: owner.id,
-          title: '⚡【月ノ美兎トリガー】カラーコール不可にする相手ライバーを選択',
+          title: '【月ノ美兎トリガー】カラーコール不可にする相手ライバーを選択',
           description:
             '相手のライバー1枚を選び、このターン中カラーコール不可にします。',
           kind: 'pick_from_cards',
@@ -100,13 +100,13 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
       if (target) {
         target.cantStandNextTurn = true;
         ctx.addLog(
-          `❄️【登場時】相手の【${getCardDef(target.cardId).name}】は次ターンタテ不可！`,
+          `【登場時】相手の【${getCardDef(target.cardId).name}】は次ターンタテ不可！`,
         );
       } else {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '❄️【樋口楓】次ターンタテ不可にする相手ライバーを選択',
+          title: '【樋口楓】次ターンタテ不可にする相手ライバーを選択',
           description: '相手のヨコのLv2以下ライバー1枚を選んでください。',
           kind: 'pick_from_cards',
           cards: cands,
@@ -131,13 +131,13 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
       if (target) {
         target.cantStandNextTurn = true;
         ctx.addLog(
-          `❄️【登場時】相手の【${getCardDef(target.cardId).name}】は次ターンタテ不可！`,
+          `【登場時】相手の【${getCardDef(target.cardId).name}】は次ターンタテ不可！`,
         );
       } else {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '❄️【樋口楓】次ターンタテ不可にする相手ライバーを選択',
+          title: '【樋口楓】次ターンタテ不可にする相手ライバーを選択',
           description: '相手のヨコのライバー1枚を選んでください。',
           kind: 'pick_from_cards',
           cards: cands,
@@ -214,7 +214,7 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
   },
   'NJ-SD01-016': {
     hasActivateMain: true,
-    activateLabel: '🏟️ NEVER GLOW UP (+1000)',
+    activateLabel: 'NEVER GLOW UP (+1000)',
     activateTargetScope: 'my_field',
     onActivateStage(ctx, me, _opp, targetId) {
       const jkCount = me.field.filter((c) =>
@@ -237,7 +237,7 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
   // ================= SD02 葛葉 =================
   'NJ-SD02-001': {
     hasActivateMain: true,
-    activateLabel: '📺 葛葉CH (トップ1枚ログ)',
+    activateLabel: '葛葉CH (トップ1枚ログ)',
     onActivateChannel(ctx, me) {
       me.channelUsedThisTurn = true;
       const milled = ctx.millTopCard(me.id);
@@ -257,7 +257,7 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
           ctx.setPendingChoice({
             id: `choice-${ctx.state.nextLogId++}`,
             playerId: owner.id,
-            title: '⚡【葛葉トリガー】ログに送る相手ライバーを選択',
+            title: '【葛葉トリガー】ログに送る相手ライバーを選択',
             description:
               'ログ20枚以上！パワー4000以下の相手のライバー1枚をログに送ります。',
             kind: 'pick_from_cards',
@@ -289,7 +289,7 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
       me.deck.unshift(...revealed);
       card.powerModifier += total;
       ctx.setReveal(
-        `👁️ ${me.name} が【イブラヒム】で公開した3枚 (パワー +${total})`,
+        `${me.name} が【イブラヒム】で公開した3枚 (パワー +${total})`,
         revealed.map((c) => c.cardId),
       );
       ctx.addLog(`【登場時】イブラヒムがデッキ上3枚を公開！このターン中パワー +${total}！`);
@@ -457,7 +457,7 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
   },
   'NJ-SD02-016': {
     hasActivateMain: true,
-    activateLabel: '🏟️ 吸血鬼の夜',
+    activateLabel: '吸血鬼の夜',
     onActivateStage(ctx, me) {
       if (!me.stage) return 'ステージがありません。';
       me.stageUsedThisTurn = true;
@@ -484,7 +484,7 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
           ctx.setPendingChoice({
             id: `choice-${ctx.state.nextLogId++}`,
             playerId: me.id,
-            title: '🏟️【吸血鬼の夜】ログから登場させる「葛葉」を選択',
+            title: '【吸血鬼の夜】ログから登場させる「葛葉」を選択',
             description: '3枚達成！ログのLv4以下の「葛葉」1枚を登場させられます。',
             kind: 'pick_from_cards',
             cards: cands,
@@ -604,12 +604,12 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
         }
         p.field = [];
       }
-      ctx.addLog(`💥【怒りの台パン】フィールドのライバーすべてがログに送られました！`);
+      ctx.addLog(`【怒りの台パン】フィールドのライバーすべてがログに送られました！`);
     },
   },
   'NJ-SD03-016': {
     hasActivateMain: true,
-    activateLabel: '🏟️ リロードポイント',
+    activateLabel: 'リロードポイント',
     onActivateStage(ctx, me, _opp, _targetId, costHandId) {
       if (!me.stage) return 'ステージがありません。';
       if (me.hand.length === 0) return '下に置く手札がありません。';
@@ -620,7 +620,7 @@ export const SD_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '🏟️【リロードポイント】ステージの下に置く手札を1枚選択',
+          title: '【リロードポイント】ステージの下に置く手札を1枚選択',
           description: '手札から1枚を選んで下に置き、1枚ドローします。',
           kind: 'pick_from_hand',
           cards: [...me.hand],

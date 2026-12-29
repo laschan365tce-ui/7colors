@@ -5,7 +5,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   // ================= ソル (剣持刀也 / でびでび・でびる) =================
   'NJ-BP01-001': {
     hasActivateMain: true,
-    activateLabel: '📺 剣持CH (#弾丸パワー加算)',
+    activateLabel: '剣持CH (#弾丸パワー加算)',
     onActivateChannel(ctx, me) {
       const helpers = me.field.filter((c) => {
         const d = getCardDef(c.cardId);
@@ -24,7 +24,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: me.id,
-        title: '📺【剣持刀也チャンネル】ヨコにする#弾丸ライバーを選択',
+        title: '【剣持刀也チャンネル】ヨコにする#弾丸ライバーを選択',
         description:
           'タテ向きの他の#弾丸ライバー1枚をヨコにし、そのパワーを「剣持刀也」に加算します。',
         kind: 'pick_from_cards',
@@ -44,7 +44,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: owner.id,
-          title: '❄️【剣持刀也トリガー】次ターンタテ不可にする相手ライバーを選択',
+          title: '【剣持刀也トリガー】次ターンタテ不可にする相手ライバーを選択',
           description: '相手のヨコのライバー1枚を選び、次のターンタテ不可にします。',
           kind: 'pick_from_cards',
           cards: cands,
@@ -72,7 +72,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: owner.id,
-          title: '⚡【でびでび・でびるトリガー】デッキから登場させるカードを選択',
+          title: '【でびでび・でびるトリガー】デッキから登場させるカードを選択',
           description:
             'デッキのLv1以下の「でびでび・でびる」1枚を登場させられます（その後シャッフル）。',
           kind: 'pick_from_cards',
@@ -104,7 +104,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       );
       if (names.has('家長むぎ') && names.has('伏見ガク') && names.has('夕陽リリ')) {
         card.allColorsThisTurn = true;
-        ctx.addLog(`🌈【剣持刀也】ログに咎人＆ハッピートリガー集結！このターン全7色獲得！`);
+        ctx.addLog(`【剣持刀也】ログに咎人＆ハッピートリガー集結！このターン全7色獲得！`);
       }
     },
   },
@@ -205,13 +205,13 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       if (target) {
         target.cantStandNextTurn = true;
         ctx.addLog(
-          `❄️【寝かしつけ】相手の【${getCardDef(target.cardId).name}】は次ターンタテ不可！`,
+          `【寝かしつけ】相手の【${getCardDef(target.cardId).name}】は次ターンタテ不可！`,
         );
       } else {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '❄️【寝かしつけ】次ターンタテ不可にする相手ライバーを選択',
+          title: '【寝かしつけ】次ターンタテ不可にする相手ライバーを選択',
           description: '相手のヨコのライバー1枚を選び、次のターンタテ不可にします。',
           kind: 'pick_from_cards',
           cards: cands,
@@ -240,7 +240,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '🌙【月夜にかかる魔法】登場させる「でびでび・でびる」を選択',
+          title: '【月夜にかかる魔法】登場させる「でびでび・でびる」を選択',
           description:
             'ログからLv4以下の「でびでび・でびる」1枚までを登場させられます（その後、合計Lv4以下になるよう「鷹宮リオン」も選択可能）。',
           kind: 'pick_from_cards',
@@ -257,7 +257,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '🌙【月夜にかかる魔法】登場させる「鷹宮リオン」を選択',
+          title: '【月夜にかかる魔法】登場させる「鷹宮リオン」を選択',
           description: 'ログからLv4以下の「鷹宮リオン」1枚までを登場させられます。',
           kind: 'pick_from_cards',
           cards: rions,
@@ -276,7 +276,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   // ================= ルナ (イブラヒム / 椎名唯華) =================
   'NJ-BP01-031': {
     hasActivateMain: true,
-    activateLabel: '📺 イブラヒムCH (熱き勝負師たち設置)',
+    activateLabel: 'イブラヒムCH (熱き勝負師たち設置)',
     onActivateChannel(ctx, me) {
       const stg = me.hand.find((c) => getCardDef(c.cardId).name === '熱き勝負師たち');
       if (!stg) return '手札に「熱き勝負師たち」がありません。';
@@ -303,7 +303,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
           ctx.setPendingChoice({
             id: `choice-${ctx.state.nextLogId++}`,
             playerId: owner.id,
-            title: '⚡【イブラヒムトリガー】ログに送る相手ライバーを選択',
+            title: '【イブラヒムトリガー】ログに送る相手ライバーを選択',
             description:
               '同Lv達成！相手のヨコでパワー8000以下のライバー1枚をログに送ります。',
             kind: 'pick_from_cards',
@@ -326,7 +326,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       if (milled && ctx.state.winner === null) {
         const d = getCardDef(milled.cardId);
         if (d.type === 'event' && d.tags.includes('#ゲーマー')) {
-          ctx.addLog(`👻【椎名唯華トリガー】めくれた【${d.name}】を即発動！`);
+          ctx.addLog(`【椎名唯華トリガー】めくれた【${d.name}】を即発動！`);
           ctx.applyEventEffect(owner, opp, d);
         }
       }
@@ -379,13 +379,13 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         if (cands.length === 1) {
           cands[0]!.allColorsThisTurn = true;
           ctx.addLog(
-            `🌈【イブラヒム】【${getCardDef(cands[0]!.cardId).name}】はこのターン全7色獲得！`,
+            `【イブラヒム】【${getCardDef(cands[0]!.cardId).name}】はこのターン全7色獲得！`,
           );
         } else if (cands.length >= 2) {
           ctx.setPendingChoice({
             id: `choice-${ctx.state.nextLogId++}`,
             playerId: me.id,
-            title: '🌈【イブラヒム】すべての色を得る#勝負師ライバーを選択',
+            title: '【イブラヒム】すべての色を得る#勝負師ライバーを選択',
             description: 'このターン中、すべての色を得る自分の#勝負師ライバー1枚を選んでください。',
             kind: 'pick_from_cards',
             cards: cands,
@@ -414,7 +414,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
             ctx.setPendingChoice({
               id: `choice-${ctx.state.nextLogId++}`,
               playerId: me.id,
-              title: '🎲【イブラヒムLv5】ログのLv3以下#勝負師をヨコで登場させてもよい',
+              title: '【イブラヒムLv5】ログのLv3以下#勝負師をヨコで登場させてもよい',
               description: '同Lv達成！登場させるライバーを選ぶか、スキップできます。',
               kind: 'pick_from_cards',
               cards: cands,
@@ -452,7 +452,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       if (milled && ctx.state.winner === null) {
         const md = getCardDef(milled.cardId);
         if (md.type === 'event' && md.tags.includes('#ゲーマー')) {
-          ctx.addLog(`👻【椎名唯華Lv5】めくれた【${md.name}】を即発動！`);
+          ctx.addLog(`【椎名唯華Lv5】めくれた【${md.name}】を即発動！`);
           ctx.applyEventEffect(me, opp, md);
         } else {
           const spirit = me.log.find((c) => getCardDef(c.cardId).name === '霊の導き');
@@ -493,14 +493,14 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.drawCards(me.id, 1);
         card.powerModifier += 4000;
         ctx.addLog(
-          `🎲【レイン・パターソン】すべてLv3達成！カード1枚を引き、このターン中パワー+4000！`,
+          `【レイン・パターソン】すべてLv3達成！カード1枚を引き、このターン中パワー+4000！`,
         );
       }
     },
   },
   'NJ-BP01-052': {
     hasActivateMain: true,
-    activateLabel: '🔫 レイン起動 (同LvでBLK封じ)',
+    activateLabel: 'レイン起動 (同LvでBLK封じ)',
     onActivateLiver(ctx, me, opp, liver, targetId) {
       me.usedOncePerTurnIds.push(liver.instanceId);
       if (ctx.revealTop3SameLevel(me.id) && opp.field.length > 0) {
@@ -516,7 +516,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
           ctx.setPendingChoice({
             id: `choice-${ctx.state.nextLogId++}`,
             playerId: me.id,
-            title: '🔫【レイン・パターソン】ブロッカー不可にする相手ライバーを選択',
+            title: '【レイン・パターソン】ブロッカー不可にする相手ライバーを選択',
             description:
               '同Lv達成！相手のライバー1枚を選び、このターン中ブロッカー不可にします。',
             kind: 'pick_from_cards',
@@ -546,13 +546,13 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         target.cantColorCallThisTurn = true;
         target.cantBlockThisTurn = true;
         ctx.addLog(
-          `👻【赤羽葉子のこわいはなし】相手の【${getCardDef(target.cardId).name}】パワー-2000＆行動・ブロック封じ！`,
+          `【赤羽葉子のこわいはなし】相手の【${getCardDef(target.cardId).name}】パワー-2000＆行動・ブロック封じ！`,
         );
       } else {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '👻【赤羽葉子のこわいはなし】対象の相手ライバーを選択',
+          title: '【赤羽葉子のこわいはなし】対象の相手ライバーを選択',
           description: '相手のライバー1枚をパワー-2000＆行動・ブロック封じにします。',
           kind: 'pick_from_cards',
           cards: [...opp.field],
@@ -590,13 +590,13 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.resetInstanceForLog(target);
         opp.log.push(target);
         ctx.addLog(
-          `👻【憑依バトル】相手の【${getCardDef(target.cardId).name}】をログに送りました！`,
+          `【憑依バトル】相手の【${getCardDef(target.cardId).name}】をログに送りました！`,
         );
       } else {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '👻【憑依バトル】ログに送る相手ライバーを選択',
+          title: '【憑依バトル】ログに送る相手ライバーを選択',
           description:
             '場の最大パワー未満の相手ライバー1枚を選びログに送ります。',
           kind: 'pick_from_cards',
@@ -622,10 +622,10 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
           milled.orientation = 'vertical';
           milled.playedTurn = ctx.state.turn;
           me.field.push(milled);
-          ctx.addLog(`👻【霊の導き】めくれた【椎名唯華】が無料登場！`);
+          ctx.addLog(`【霊の導き】めくれた【椎名唯華】が無料登場！`);
           ctx.applyLiverOnPlay(me, opp, milled, md);
         } else if (md.type === 'event' && md.tags.includes('#ゲーマー')) {
-          ctx.addLog(`👻【霊の導き】めくれた【${md.name}】を即発動！`);
+          ctx.addLog(`【霊の導き】めくれた【${md.name}】を即発動！`);
           ctx.applyEventEffect(me, opp, md);
         }
       }
@@ -655,7 +655,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: me.id,
-        title: '🙏【勝負師の祈り】登場させるLv3以下の#勝負師ライバーを選択',
+        title: '【勝負師の祈り】登場させるLv3以下の#勝負師ライバーを選択',
         description:
           'デッキの上から3枚を見て、Lv3以下の#勝負師を持つライバー1枚を登場させてもよい。残りを好きな順番でデッキの上か下に置きます。',
         kind: 'pick_from_cards',
@@ -684,7 +684,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
           ctx.setPendingChoice({
             id: `choice-${ctx.state.nextLogId++}`,
             playerId: me.id,
-            title: '👻【虹の怪異】ログのLv2以下#オカルトを登場させてもよい',
+            title: '【虹の怪異】ログのLv2以下#オカルトを登場させてもよい',
             description: '登場させるライバーを選ぶか、スキップできます。',
             kind: 'pick_from_cards',
             cards: cands,
@@ -713,12 +713,12 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         opp.field = opp.field.filter((c) => c.instanceId !== t1.instanceId);
         ctx.resetInstanceForLog(t1);
         opp.log.push(t1);
-        ctx.addLog(`🔫【早撃ち】相手の【${getCardDef(t1.cardId).name}】をログに送りました！`);
+        ctx.addLog(`【早撃ち】相手の【${getCardDef(t1.cardId).name}】をログに送りました！`);
       } else if (cands1.length > 0) {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '🔫【早撃ち】ログに送る相手ライバーを選択',
+          title: '【早撃ち】ログに送る相手ライバーを選択',
           description: 'パワー6000以下の相手ライバー1枚をログに送ります。',
           kind: 'pick_from_cards',
           cards: cands1,
@@ -738,7 +738,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
           ctx.setPendingChoice({
             id: `choice-${ctx.state.nextLogId++}`,
             playerId: me.id,
-            title: '🔫【早撃ち】同Lv達成！追加でログに送る相手ライバーを選択',
+            title: '【早撃ち】同Lv達成！追加でログに送る相手ライバーを選択',
             description: 'パワー6000以下の相手ライバーをもう1枚ログに送ります。',
             kind: 'pick_from_cards',
             cards: cands2,
@@ -760,7 +760,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: `💥【必中必殺】ログに送る相手ライバーを選択（最大${maxCnt}枚）`,
+          title: `【必中必殺】ログに送る相手ライバーを選択（最大${maxCnt}枚）`,
           description: `相手のライバーを${maxCnt}枚まで選び、ログに送ります。`,
           kind: 'pick_multiple',
           cards: [...opp.field],
@@ -778,7 +778,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   },
   'NJ-BP01-060': {
     hasActivateMain: true,
-    activateLabel: '🏟️ 熱き勝負師たち発動',
+    activateLabel: '熱き勝負師たち発動',
     onActivateStage(ctx, me) {
       if (!me.stage) return 'ステージがありません。';
       const stg = me.stage;
@@ -802,7 +802,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
           ctx.setPendingChoice({
             id: `choice-${ctx.state.nextLogId++}`,
             playerId: me.id,
-            title: '🎲【熱き勝負師たち】手札かセットエリアのLv5 #勝負師をヨコで登場させてもよい',
+            title: '【熱き勝負師たち】手札かセットエリアのLv5 #勝負師をヨコで登場させてもよい',
             description: '同Lv達成！登場させるライバーを選ぶか、スキップできます。',
             kind: 'pick_from_cards',
             cards: cands,
@@ -823,13 +823,13 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   // ================= コメット (皇れお / #学園) =================
   'NJ-BP01-061': {
     hasActivateMain: true,
-    activateLabel: '📺 皇れおCH (手札1枚→相手カラー表)',
+    activateLabel: '皇れおCH (手札1枚→相手カラー表)',
     onActivateChannel(ctx, me) {
       if (me.hand.length === 0) return 'コストにする手札がありません。';
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: me.id,
-        title: '📺【皇れおチャンネル】ログに置く手札を1枚選択',
+        title: '【皇れおチャンネル】ログに置く手札を1枚選択',
         description:
           '手札から1枚を選びログに置くと、相手のカラーカード1枚を表にします。',
         kind: 'pick_from_hand',
@@ -865,7 +865,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         me.deck = me.deck.filter((c) => c.instanceId !== inf.instanceId);
         me.hand.push(inf);
         ctx.setReveal(
-          `👁️ ${me.name} が【皇れお】で公開し手札に加えたカード`,
+          `${me.name} が【皇れお】で公開し手札に加えたカード`,
           [inf.cardId],
         );
         ctx.addLog(`【皇れお登場時】デッキから【学園の保健室】を公開し手札に加えました！`);
@@ -882,7 +882,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       );
       if (names.has('篠宮ゆの') && names.has('城瀬いすみ') && names.has('花籠つばさ')) {
         card.allColorsThisTurn = true;
-        ctx.addLog(`🌈【皇れお】#学園メンバー集結！このターン全7色獲得！`);
+        ctx.addLog(`【皇れお】#学園メンバー集結！このターン全7色獲得！`);
       }
     },
   },
@@ -899,13 +899,13 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       if (target) {
         target.allColorsThisTurn = true;
         ctx.addLog(
-          `🌈【学園の校章】【${getCardDef(target.cardId).name}】はこのターンすべての色を得ました！`,
+          `【学園の校章】【${getCardDef(target.cardId).name}】はこのターンすべての色を得ました！`,
         );
       } else {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '🌈【学園の校章】すべての色を得る#学園ライバーを選択',
+          title: '【学園の校章】すべての色を得る#学園ライバーを選択',
           description: '自分の#学園ライバー1枚を選び、このターン中すべての色を得ます。',
           kind: 'pick_from_cards',
           cards: cands,
@@ -932,7 +932,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: owner.id,
-          title: '⚡【石神のぞみトリガー】ログのLv2以下#特異性をヨコで登場させてもよい',
+          title: '【石神のぞみトリガー】ログのLv2以下#特異性をヨコで登場させてもよい',
           description: '登場させるライバーを選ぶか、スキップできます。',
           kind: 'pick_from_cards',
           cards: cands,
@@ -1013,7 +1013,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '🃏【獅子堂あかり】デッキの上に置く手札を1枚選択',
+          title: '【獅子堂あかり】デッキの上に置く手札を1枚選択',
           description: '1枚ドローしました。手札から1枚を選び、デッキの一番上に置きます。',
           kind: 'pick_from_hand',
           cards: [...me.hand],
@@ -1025,7 +1025,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   },
   'NJ-BP01-119': {
     hasActivateMain: true,
-    activateLabel: '🏟️ 掴み取るためのステージ',
+    activateLabel: '掴み取るためのステージ',
     onActivateStage(ctx, me) {
       me.stageUsedThisTurn = true;
       const top3 = [];
@@ -1040,7 +1040,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: me.id,
-        title: '🏟️【掴み取るためのステージ】手札に加える#特異性カードを選択',
+        title: '【掴み取るためのステージ】手札に加える#特異性カードを選択',
         description:
           'デッキの上から3枚を見て、#特異性を持つカード1枚までを公開して手札に加え、残りを好きな順番でデッキの上に置きます。その後、手札1枚をデッキの上に置きます。',
         kind: 'pick_from_cards',
@@ -1062,7 +1062,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   'NJ-BP01-040': {
     onPlay(ctx, me, _opp, card) {
       if (me.log.length >= 20) {
-        ctx.addLog(`🩸【葛葉】ログ20枚以上！相手の裏のカラーカードにSPコール！`);
+        ctx.addLog(`【葛葉】ログ20枚以上！相手の裏のカラーカードにSPコール！`);
         ctx.spCallHiddenColor(me, card);
       }
     },
@@ -1072,7 +1072,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: owner.id,
-        title: '🏃【早瀬走】ログに置いてドロー＆登場を発動しますか？',
+        title: '【早瀬走】ログに置いてドロー＆登場を発動しますか？',
         description:
           'このカードをログに置くことで、1枚ドローし、同じ#を持つ手札のLv5以下のライバー1枚までを登場させられます。',
         kind: 'confirm',
@@ -1103,7 +1103,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: me.id,
-        title: '💻【社築】手札に加えるカードを1枚選択',
+        title: '【社築】手札に加えるカードを1枚選択',
         description:
           'デッキの上から3枚を見て、1枚を手札に加え、1枚をログに置き、残りをデッキの上に置きます。',
         kind: 'pick_from_cards',
@@ -1134,12 +1134,12 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         }
         if (top2.length === 1) {
           me.hand.push(top2[0]!);
-          ctx.addLog(`💻【社築】色一致！デッキ上1枚を手札に加えました。`);
+          ctx.addLog(`【社築】色一致！デッキ上1枚を手札に加えました。`);
         } else if (top2.length >= 2) {
           ctx.setPendingChoice({
             id: `choice-${ctx.state.nextLogId++}`,
             playerId: me.id,
-            title: '💻【社築】手札に加えるカードを1枚選択',
+            title: '【社築】手札に加えるカードを1枚選択',
             description:
               '表にしたカラーカードが一致！デッキの上から2枚を見て、1枚を手札に加え、残りをデッキの上に置きます。',
             kind: 'pick_from_cards',
@@ -1158,7 +1158,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   },
   'NJ-BP01-062': {
     hasActivateMain: true,
-    activateLabel: '📺 リゼCH (セット入替)',
+    activateLabel: 'リゼCH (セット入替)',
     onActivateChannel(ctx, me) {
       if (!me.setArea) {
         return 'セットエリアにカードがありません。';
@@ -1168,11 +1168,11 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       ctx.resetInstanceForLog(returned);
       me.hand.push(returned);
       me.channelUsedThisTurn = true;
-      ctx.addLog(`📺【リゼ・ヘルエスタチャンネル】セットエリアのカードを手札に戻しました。`);
+      ctx.addLog(`【リゼ・ヘルエスタチャンネル】セットエリアのカードを手札に戻しました。`);
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: me.id,
-        title: '📺【リゼ・ヘルエスタチャンネル】セットエリアに置く手札を1枚選択',
+        title: '【リゼ・ヘルエスタチャンネル】セットエリアに置く手札を1枚選択',
         description: '手札から1枚を選び、セットエリアに置きます。',
         kind: 'pick_from_hand',
         cards: [...me.hand],
@@ -1199,7 +1199,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: owner.id,
-          title: '⚡【リゼ・ヘルエスタトリガー】セットエリアに置くカードを選択（任意）',
+          title: '【リゼ・ヘルエスタトリガー】セットエリアに置くカードを選択（任意）',
           description:
             'ログのLv4かLv5の「リゼ・ヘルエスタ」のライバー1枚をセットエリアに置けます。',
           kind: 'pick_from_cards',
@@ -1224,7 +1224,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
     onStand(ctx, owner) {
       const drawn = ctx.drawCards(owner.id, 1);
       if (drawn > 0) {
-        ctx.addLog(`🐼【笹木咲】タテになった時効果で1枚ドロー！`);
+        ctx.addLog(`【笹木咲】タテになった時効果で1枚ドロー！`);
       }
     },
   },
@@ -1267,7 +1267,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '👑【皇女の威光】セットエリアのライバーを登場させますか？',
+          title: '【皇女の威光】セットエリアのライバーを登場させますか？',
           description:
             'セットエリアのLv5以下の#カーニバルライバーを登場させられます。その後、相手に自分のカラーカード1枚を表にさせます。',
           kind: 'confirm',
@@ -1287,7 +1287,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   },
   'NJ-BP01-090': {
     hasActivateMain: true,
-    activateLabel: '🏟️ Rainy Day (下置き＆蘇生)',
+    activateLabel: 'Rainy Day (下置き＆蘇生)',
     onActivateStage(ctx, me) {
       if (!me.stage) return 'ステージがありません。';
       const top = me.deck.pop();
@@ -1298,7 +1298,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       me.stageUsedThisTurn = true;
       me.stage.underCards.push(top);
       ctx.addLog(
-        `🏟️【Rainy Day】デッキの上から1枚を下に置きました（現在 ${me.stage.underCards.length} 枚）。`,
+        `【Rainy Day】デッキの上から1枚を下に置きました（現在 ${me.stage.underCards.length} 枚）。`,
       );
       if (me.stage.underCards.length >= 3) {
         const stg = me.stage;
@@ -1310,7 +1310,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '🏟️【Rainy Day】デッキ下に戻す順番を選択',
+          title: '【Rainy Day】デッキ下に戻す順番を選択',
           description:
             'Rainy Day と下のカード計4枚を好きな順番でデッキの下に置き、ログのLv4以下の「リゼ・ヘルエスタ」1枚を登場させます。',
           kind: 'order_cards',
@@ -1329,7 +1329,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   // ================= BP01 追加6枚 (夜見れな / 手品の準備 / 大敗 / マジックステージ / おせき班 / さくゆい) =================
   'NJ-BP01-092': {
     hasActivateMain: true,
-    activateLabel: '🎩 夜見CH (進化マジック)',
+    activateLabel: '夜見CH (進化マジック)',
     activateTargetScope: 'my_field',
     onActivateChannel(ctx, me, opp, targetId) {
       const yorumiCands = me.field.filter(
@@ -1347,7 +1347,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       me.field = me.field.filter((c) => c.instanceId !== chosen.instanceId);
       ctx.resetInstanceForLog(chosen);
       me.deck.push(chosen);
-      ctx.addLog(`🎩【夜見れなチャンネル】【${chosenDef.name}】(Lv.${chosenDef.level})をデッキの下に置きました。`);
+      ctx.addLog(`【夜見れなチャンネル】【${chosenDef.name}】(Lv.${chosenDef.level})をデッキの下に置きました。`);
 
       const milled = ctx.millTopCard(me.id);
       if (milled) {
@@ -1363,7 +1363,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
           ctx.resetInstanceForLog(milled);
           milled.orientation = 'vertical';
           me.field.push(milled);
-          ctx.addLog(`✨【夜見れなチャンネル】Lv+1の【${mDef.name}】(Lv.${mDef.level})を登場！`);
+          ctx.addLog(`【夜見れなチャンネル】Lv+1の【${mDef.name}】(Lv.${mDef.level})を登場！`);
           ctx.applyLiverOnPlay(me, opp, milled, mDef);
         }
       }
@@ -1374,7 +1374,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: owner.id,
-          title: '⚡【夜見れなトリガー】カラーコール不可にする相手ライバーを選択',
+          title: '【夜見れなトリガー】カラーコール不可にする相手ライバーを選択',
           description: '相手のライバー1枚を選び、このターン中カラーコール不可にします。',
           kind: 'pick_from_cards',
           cards: [...opp.field],
@@ -1400,7 +1400,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: me.id,
-        title: `🍃【葉山舞鈴】デッキ上${top5.length}枚を並び替え`,
+        title: `【葉山舞鈴】デッキ上${top5.length}枚を並び替え`,
         description: '好きな順番に並び替え、デッキの上か下に置きます。',
         kind: 'order_cards',
         cards: top5,
@@ -1425,7 +1425,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: me.id,
-        title: '🔮【魔使マオ】手札に加えるカードを1枚選択',
+        title: '【魔使マオ】手札に加えるカードを1枚選択',
         description:
           'デッキ上3枚から1枚を手札に加え、1枚をデッキの上に置き、残りをデッキの下に置きます。',
         kind: 'pick_from_cards',
@@ -1450,13 +1450,13 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   'NJ-BP01-117': {
     onEvent(ctx, me) {
       const drawn = ctx.drawCards(me.id, 3);
-      ctx.addLog(`🎩【手品の準備】${drawn}枚ドローしました！`);
+      ctx.addLog(`【手品の準備】${drawn}枚ドローしました！`);
       if (me.hand.length === 0) return;
       const pickCount = Math.min(3, me.hand.length);
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: me.id,
-        title: `🎩【手品の準備】デッキに戻す手札を${pickCount}枚選択`,
+        title: `【手品の準備】デッキに戻す手札を${pickCount}枚選択`,
         description: `手札から${pickCount}枚を選び、好きな順番でデッキの上か下に置きます。`,
         kind: 'pick_multiple',
         cards: [...me.hand],
@@ -1476,13 +1476,13 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
     onEvent(ctx, me) {
       const cands = me.hand.filter((c) => getCardDef(c.cardId).level <= 3);
       if (cands.length === 0) {
-        ctx.addLog('🎲【大敗】手札にLv3以下のカードがありませんでした。');
+        ctx.addLog('【大敗】手札にLv3以下のカードがありませんでした。');
         return;
       }
       ctx.setPendingChoice({
         id: `choice-${ctx.state.nextLogId++}`,
         playerId: me.id,
-        title: '🎲【大敗】ログに置くLv3以下の手札を1枚選択（任意）',
+        title: '【大敗】ログに置くLv3以下の手札を1枚選択（任意）',
         description:
           '手札のLv3以下1枚をログに置くと、同じLvの相手ライバーすべてを手札に戻します。',
         kind: 'pick_from_hand',
@@ -1500,16 +1500,16 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
   },
   'NJ-BP01-120': {
     hasActivateMain: true,
-    activateLabel: '🎪 マジックステージ (1ドロー＆トップ置き)',
+    activateLabel: 'マジックステージ (1ドロー＆トップ置き)',
     onActivateStage(ctx, me) {
       me.stageUsedThisTurn = true;
       const drawn = ctx.drawCards(me.id, 1);
-      ctx.addLog(`🎪【マジックステージ】${drawn}枚ドローしました！`);
+      ctx.addLog(`【マジックステージ】${drawn}枚ドローしました！`);
       if (me.hand.length > 0) {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: me.id,
-          title: '🎪【マジックステージ】デッキの上に置く手札を1枚選択',
+          title: '【マジックステージ】デッキの上に置く手札を1枚選択',
           description: '手札から1枚を選び、デッキの一番上に置きます。',
           kind: 'pick_from_hand',
           cards: [...me.hand],
@@ -1532,7 +1532,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
         ctx.setPendingChoice({
           id: `choice-${ctx.state.nextLogId++}`,
           playerId: owner.id,
-          title: '⚡【おせき班トリガー】攻撃＆カラーコール不可にする相手ライバーを選択',
+          title: '【おせき班トリガー】攻撃＆カラーコール不可にする相手ライバーを選択',
           description: '相手のO(オレンジ)を持たないライバー1枚を選び、攻撃とカラーコール不可にします。',
           kind: 'pick_from_cards',
           cards: cands,
@@ -1553,7 +1553,7 @@ export const BP01_EFFECTS: Record<string, CardEffectHandler> = {
       if (milled) {
         const d = getCardDef(milled.cardId);
         if (d.type === 'event' && d.tags.includes('#ゲーマー')) {
-          ctx.addLog(`🎮【さくゆいトリガー】めくったイベント【${d.name}】を自動発動！`);
+          ctx.addLog(`【さくゆいトリガー】めくったイベント【${d.name}】を自動発動！`);
           ctx.applyEventEffect(owner, opp, d);
         }
       }

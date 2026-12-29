@@ -1597,7 +1597,7 @@ export function getCancelDefenseOptions(
             sourceKind,
             sourceInstanceId: sourceCard.instanceId,
             sourceName: sourceDef.name,
-            label: '🛡️ カラー表で中止',
+            label: 'カラー表で中止',
             actionType: cancelAct.type,
             costKind: 'reveal_own_color',
             oncePerTurn: ab.oncePerTurn,
@@ -1622,8 +1622,8 @@ export function getCancelDefenseOptions(
               sourceName: sourceDef.name,
               label:
                 cancelAct.type === 'cancel_color_call'
-                  ? '🛡️ コール中止'
-                  : '🛡️ ログ送り中止',
+                  ? 'コール中止'
+                  : 'ログ送り中止',
               actionType: cancelAct.type,
               costKind: 'send_card_to_log',
               oncePerTurn: ab.oncePerTurn,
@@ -1636,7 +1636,7 @@ export function getCancelDefenseOptions(
           sourceKind,
           sourceInstanceId: sourceCard.instanceId,
           sourceName: sourceDef.name,
-          label: '🛡️ ログ送り中止',
+          label: 'ログ送り中止',
           actionType: cancelAct.type,
           costKind: 'send_card_to_log',
           oncePerTurn: ab.oncePerTurn,
@@ -1666,7 +1666,7 @@ export function getCancelDefenseOptions(
           sourceKind: 'field',
           sourceInstanceId: c.instanceId,
           sourceName: d.name,
-          label: '🛡️ ログ送り中止',
+          label: 'ログ送り中止',
           actionType: 'cancel_battle',
           costKind: 'send_card_to_log',
           oncePerTurn: false,
@@ -1681,7 +1681,7 @@ export function getCancelDefenseOptions(
           sourceKind: 'field',
           sourceInstanceId: targetCard.instanceId,
           sourceName: tDef.name,
-          label: '🛡️ リオン身代わり',
+          label: 'リオン身代わり',
           actionType: 'cancel_attack',
           costKind: 'send_card_to_log',
           oncePerTurn: true,
@@ -1699,7 +1699,7 @@ export function getCancelDefenseOptions(
             card: c,
             sourceKind: 'channel',
             sourceName: defender.channel.name,
-            label: '😈 コール中止',
+            label: 'コール中止',
             actionType: 'cancel_color_call',
             costKind: 'send_card_to_log',
             oncePerTurn: true,
@@ -1719,7 +1719,7 @@ export function getCancelDefenseOptions(
             sourceKind: 'field',
             sourceInstanceId: c.instanceId,
             sourceName: getCardDef(c.cardId).name,
-            label: '👑 コール中止',
+            label: 'コール中止',
             actionType: 'cancel_color_call',
             costKind: 'reveal_own_color',
             oncePerTurn: true,
@@ -1754,12 +1754,12 @@ export function executeCancelDefenseOption(
 
   if (option.costKind === 'reveal_own_color') {
     ctx.addLog(
-      `🛡️【${option.sourceName}】裏のカラーカード1枚を表にし、相手の${actionLabel}を中止しました！`,
+      `【${option.sourceName}】裏のカラーカード1枚を表にし、相手の${actionLabel}を中止しました！`,
     );
     ctx.revealOneColorCard(defender.id);
   } else {
     ctx.addLog(
-      `🛡️【${option.sourceName}】【${getCardDef(option.card.cardId).name}】をログに置き、${actionLabel}を中止しました！`,
+      `【${option.sourceName}】【${getCardDef(option.card.cardId).name}】をログに置き、${actionLabel}を中止しました！`,
     );
     ctx.sendOwnFieldCardToLogByEffect(defender.id, option.card);
   }

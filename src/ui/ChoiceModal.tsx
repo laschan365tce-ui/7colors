@@ -187,9 +187,6 @@ export function ChoiceModal({
                         />
                       ))}
                     </div>
-                    {isFieldPick && card.orientation === 'horizontal' && (
-                      <span className="orient-tag">ヨコ</span>
-                    )}
                   </div>
                 </div>
               </button>
