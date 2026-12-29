@@ -2856,8 +2856,11 @@ export function App() {
                   .reverse()
                   .map((c) =>
                     renderCardButton(c, {
-                      onClick: () =>
-                        setPreviewCard(getCardDef(c.cardId, c.artId)),
+                      onClick: () => {
+                        const def = getCardDef(c.cardId, c.artId);
+                        setPreviewCard(def);
+                        setZoomedCard(def);
+                      },
                     }),
                   )}
               </div>

@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { createPortal } from 'react-dom';
 import {
+  IconClose,
   IconExternalLink,
   IconMusic,
   IconPause,
@@ -47,7 +49,21 @@ export function SoundControl({ inline = false }: SoundControlProps) {
   const [urlInput, setUrlInput] = useState('');
   const [inputError, setInputError] = useState<string | null>(null);
   const [seekingTime, setSeekingTime] = useState<number | null>(null);
+  const [isMobile, setIsMobile] = useState<boolean>(() =>
+    typeof window !== 'undefined'
+      ? window.matchMedia('(max-width: 768px)').matches
+      : false,
+  );
   const rootRef = useRef<HTMLDivElement | null>(null);
+  const popoverRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 768px)');
+    const onChange = (e: MediaQueryListEvent) => setIsMobile(e.matches);
+    setIsMobile(mq.matches);
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, []);
 
   useEffect(() => {
     const unsubSettings = soundManager.subscribe(setSettings);
@@ -61,9 +77,10 @@ export function SoundControl({ inline = false }: SoundControlProps) {
   useEffect(() => {
     if (!open) return;
     const onDown = (e: MouseEvent) => {
-      if (rootRef.current && !rootRef.current.contains(e.target as Node)) {
-        setOpen(false);
-      }
+      const target = e.target as Node;
+      if (rootRef.current?.contains(target)) return;
+      if (popoverRef.current?.contains(target)) return;
+      setOpen(false);
     };
     window.addEventListener('mousedown', onDown);
     return () => window.removeEventListener('mousedown', onDown);
@@ -198,30 +215,47 @@ export function SoundControl({ inline = false }: SoundControlProps) {
       </div>
 
       {/* 展開音楽プレイヤー＆サウンド設定パネル */}
-      {open && (
-        <div className="sound-popover music-player-popover">
-          <div className="music-rainbow-accent" />
+      {open && (() => {
+        const panel = (
+          <div
+            ref={popoverRef}
+            className={`sound-popover music-player-popover ${isMobile ? 'is-mobile-portal' : ''}`}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="music-rainbow-accent" />
 
-          <div className="sound-popover-header">
-            <strong className="music-panel-heading">
-              <IconMusic size={15} /> BGM プレイヤー
-            </strong>
-            <button
-              type="button"
-              className="sound-mute-chip"
-              onClick={() => soundManager.toggleMute()}
-            >
-              {settings.muted ? (
-                <>
-                  <IconVolumeOff size={13} /> ミュート中
-                </>
-              ) : (
-                <>
-                  <IconVolumeOn size={13} /> オン
-                </>
-              )}
-            </button>
-          </div>
+            <div className="sound-popover-header">
+              <strong className="music-panel-heading">
+                <IconMusic size={15} /> BGM プレイヤー
+              </strong>
+              <div className="music-header-actions">
+                <button
+                  type="button"
+                  className="sound-mute-chip"
+                  onClick={() => soundManager.toggleMute()}
+                >
+                  {settings.muted ? (
+                    <>
+                      <IconVolumeOff size={13} /> ミュート中
+                    </>
+                  ) : (
+                    <>
+                      <IconVolumeOn size={13} /> オン
+                    </>
+                  )}
+                </button>
+                {isMobile && (
+                  <button
+                    type="button"
+                    className="music-popover-close"
+                    onClick={() => setOpen(false)}
+                    aria-label="閉じる"
+                  >
+                    <IconClose size={15} />
+                  </button>
+                )}
+              </div>
+            </div>
 
           {/* BGMモード切替（デフォルト / カスタム / オフ） */}
           <div className="music-source-tabs" role="tablist" aria-label="BGMモード">
@@ -670,7 +704,19 @@ export function SoundControl({ inline = false }: SoundControlProps) {
             </div>
           </div>
         </div>
-      )}
+        );
+        return isMobile
+          ? createPortal(
+              <div
+                className="music-popover-backdrop"
+                onClick={() => setOpen(false)}
+              >
+                {panel}
+              </div>,
+              document.body,
+            )
+          : panel;
+      })()}
     </div>
   );
 }

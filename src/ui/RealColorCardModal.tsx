@@ -346,7 +346,7 @@ export function RealColorCardModal({ onClose }: RealColorCardModalProps) {
                         className="rcc-act-btn is-primary"
                         onClick={() => markSelectedTaken(true)}
                       >
-                        コール成功（にじエリアへ）
+                        コール成功
                       </button>
                       <button
                         type="button"
