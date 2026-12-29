@@ -8373,6 +8373,17 @@ body {
   color: #cbd5e1;
 }
 
+.game-card .type-badge {
+  font-size: 0.62rem;
+  font-weight: 800;
+  color: #e0f2fe;
+  background: rgba(11, 34, 57, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.55);
+  border-radius: 4px;
+  padding: 1px 4px;
+  line-height: 1.1;
+}
+
 .ob-step-short {
   display: none;
 }
@@ -8585,7 +8596,18 @@ body {
     display: none;
   }
 
-  .ob-step-short {
+  .game-card .type-badge {
+  font-size: 0.62rem;
+  font-weight: 800;
+  color: #e0f2fe;
+  background: rgba(11, 34, 57, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.55);
+  border-radius: 4px;
+  padding: 1px 4px;
+  line-height: 1.1;
+}
+
+.ob-step-short {
     display: inline-flex;
     align-items: center;
     gap: 4px;
@@ -8605,9 +8627,45 @@ body {
     gap: 10px;
   }
 
+  .deck-manager-card-main {
+    padding: 11px 12px 9px;
+    gap: 12px;
+    align-items: center;
+  }
+
   .deck-manager-thumb {
-    width: 72px;
-    height: 52px;
+    width: clamp(132px, 40vw, 174px);
+    height: auto;
+    aspect-ratio: 88 / 63;
+  }
+
+  .deck-manager-info {
+    min-width: 0;
+  }
+
+  .deck-manager-types-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    padding: 5px 6px;
+  }
+
+  .deck-manager-types-list > div {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    text-align: center;
+  }
+
+  .deck-manager-types-list span {
+    font-size: 0.58rem;
+    letter-spacing: 0.02em;
+  }
+
+  .deck-manager-types-list strong {
+    font-size: 0.88rem;
+    line-height: 1.1;
   }
 
   /* STEP 1: Channel Select */
@@ -9200,7 +9258,7 @@ body {
     display: none;
   }
 
-  /* Battle Mat Container (compact 1-screen portrait fit) */
+  /* Battle Mat Container (balanced FIELD / SET / CHANNEL / STAGE proportions) */
   .board-main.official-mat {
     flex: 1;
     min-height: 0;
@@ -9211,9 +9269,9 @@ body {
     -webkit-overflow-scrolling: touch;
     padding: 3px 4px calc(env(safe-area-inset-bottom) + 6px);
     gap: 3px;
-    --field-w: clamp(54px, calc((100vw - 32px) / 5), 76px);
-    --field-h: calc(var(--field-w) * 88 / 63);
-    --mid-h: clamp(44px, 11.4vw, 56px);
+    --field-w: clamp(54px, calc((100vw - 32px) / 5), 72px);
+    --field-h: calc(var(--field-w) * 80 / 63);
+    --mid-h: clamp(58px, calc(var(--field-h) * 0.78), 76px);
     --aux-w: calc(var(--mid-h) * 63 / 88);
     --channel-w: calc(var(--mid-h) * 88 / 63);
     --hand-w: clamp(54px, calc((100vw - 44px) / 5), 76px);
@@ -9374,11 +9432,15 @@ body {
 
   .sheet-pile .zone-tag {
     position: static;
-    font-size: 0.54rem;
-    font-weight: 800;
+    margin: 0;
     padding: 0;
+    transform: none;
+    font-size: 0.56rem;
+    font-weight: 800;
     background: none;
     line-height: 1;
+    display: inline-flex;
+    align-items: center;
   }
 
   .sheet-pile .pile-img {
@@ -9389,11 +9451,15 @@ body {
   .sheet-pile .pile-count-big,
   .sheet-pile .pile-empty {
     position: static;
+    margin: 0;
+    padding: 0;
+    transform: none;
     font-size: 0.68rem;
     font-weight: 900;
-    padding: 0;
     background: none;
     line-height: 1;
+    display: inline-flex;
+    align-items: center;
   }
 
   /* Compact Headers */
@@ -9484,8 +9550,8 @@ body {
   .sheet-mid-row .channel-card-slot .zone-tag {
     position: absolute;
     top: 2px;
-    left: 50%;
-    transform: translateX(-50%);
+    left: 3px;
+    transform: none;
     font-size: 0.42rem;
     font-weight: 800;
     padding: 1px 4px;
@@ -9496,11 +9562,23 @@ body {
     color: #e0f2fe;
   }
 
+  .channel-slot-wrap .card-activate-btn.channel-act {
+    top: 2px;
+    right: 2px;
+    bottom: auto;
+    left: auto;
+    transform: none;
+    padding: 2px 6px;
+    font-size: 0.54rem;
+    line-height: 1.1;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+  }
+
   .sheet-mid-row .channel-card-name {
     position: relative;
     z-index: 1;
     width: 100%;
-    font-size: 0.54rem;
+    font-size: 0.58rem;
     font-weight: 800;
     line-height: 1.1;
     white-space: nowrap;
@@ -9511,10 +9589,11 @@ body {
 
   .sheet-empty-card,
   .sheet-set-filled {
-    font-size: 0.5rem;
-    line-height: 1.15;
-    padding: 2px;
+    font-size: 0.52rem;
+    line-height: 1.25;
+    padding: 3px 2px;
     border-radius: 6px;
+    text-align: center;
   }
 
   /* Center Phase Bar */
@@ -9589,9 +9668,10 @@ body {
   }
 
   .hand-row .game-card .lv-badge,
-  .hand-row .game-card .power-badge {
+  .hand-row .game-card .power-badge,
+  .hand-row .game-card .type-badge {
     padding: 1px 3px;
-    font-size: 0.5rem;
+    font-size: 0.48rem;
   }
 
   .hand-row .game-card .card-name {

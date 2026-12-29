@@ -1479,7 +1479,7 @@ export function App() {
                 <div className="sheet-aux-box">
                   <div className="sheet-empty-card">
                     SET AREA
-                    <span className="sub-note">{opp.setArea ? '裏向き1枚' : '空'}</span>
+                    {opp.setArea && <span className="sub-note">裏向き1枚</span>}
                   </div>
                 </div>
               </div>
@@ -1897,7 +1897,7 @@ export function App() {
                   <strong>
                     {me.name} {visibleState.firstPlayer === viewerId ? '(先攻)' : '(後攻)'}
                   </strong>
-                  <span className="stat-pill">手札: {me.hand.length}</span>
+                  <span className="stat-pill">手札 {me.hand.length}</span>
                 </div>
                 <span className="niji-goal-badge">
                   ▲ 自分NIJI AREA: {opp.nijiArea.length}/7
@@ -1944,7 +1944,7 @@ export function App() {
                         {def.power !== undefined ? (
                           <span className="power-badge">P{def.power}</span>
                         ) : (
-                          <span style={{ fontSize: '0.68rem', color: '#38bdf8' }}>
+                          <span className="type-badge">
                             {def.type === 'event' ? 'EVENT' : 'STAGE'}
                           </span>
                         )}
