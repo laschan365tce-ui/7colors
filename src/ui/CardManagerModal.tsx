@@ -18,7 +18,8 @@ import {
   type CardClass,
 } from '../engine/types.ts';
 import { AbilityLogicEditor } from './AbilityLogicEditor.tsx';
-import { ClassMarks, IconClose } from './Icons.tsx';
+import { CollectionManagerView } from './CollectionManagerView.tsx';
+import { ClassMarks, IconArrowLeft, IconClose } from './Icons.tsx';
 
 export interface ManagedCardEntryDto {
   record: CardRecord;
@@ -83,10 +84,24 @@ function createEmptyCard(): CardRecord {
   };
 }
 
-function getPreviewImageUrl(rec: CardRecord, cacheBust?: string): string {
+function isMobileViewport(): boolean {
+  return (
+    typeof window !== 'undefined' &&
+    window.matchMedia('(max-width: 768px)').matches
+  );
+}
+
+function getPreviewImageUrl(
+  rec: CardRecord,
+  cacheBust?: string,
+  preferFull = false,
+): string {
   const defaultVar = rec.variants?.find((v) => v.isDefault) ?? rec.variants?.[0];
   const mgmt = defaultVar?.managementNo || rec.cardNumber;
   const ext = rec.imageExt || 'png';
+  if (!preferFull && !cacheBust && isMobileViewport()) {
+    return `/cards_mobile/${mgmt}.webp`;
+  }
   return `/cards/${mgmt}.${ext}${cacheBust ? `?t=${cacheBust}` : ''}`;
 }
 
@@ -113,6 +128,8 @@ export function CardManagerModal({
   // 編集対象
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [isCreatingNew, setIsCreatingNew] = useState(false);
+  const [mobileView, setMobileView] = useState<'list' | 'editor'>('list');
+  const [managerTab, setManagerTab] = useState<'db' | 'collection'>('db');
   const [draft, setDraft] = useState<CardRecord | null>(null);
   const [tagsInput, setTagsInput] = useState('');
   const [imageBust, setImageBust] = useState<string>('');
@@ -160,13 +177,16 @@ export function CardManagerModal({
     }
   };
 
-  const selectEntry = (entry: ManagedCardEntryDto) => {
+  const selectEntry = (entry: ManagedCardEntryDto, openEditorOnMobile = false) => {
     setIsCreatingNew(false);
     setSelectedId(entry.record.cardNumber);
     const cloned: CardRecord = JSON.parse(JSON.stringify(entry.record));
     setDraft(cloned);
     setTagsInput((cloned.tags ?? []).join(' '));
     setErrorMsg(null);
+    if (openEditorOnMobile) {
+      setMobileView('editor');
+    }
   };
 
   const fetchCatalog = async (preferredId?: string | null) => {
@@ -245,6 +265,7 @@ export function CardManagerModal({
     setDraft(fresh);
     setTagsInput('');
     setErrorMsg(null);
+    setMobileView('editor');
   };
 
   const handleDuplicate = () => {
@@ -511,11 +532,25 @@ export function CardManagerModal({
 
   return (
     <div className="cm-overlay">
-      <div className="cm-shell">
+      <div className="cm-shell" data-mobile-view={mobileView}>
         {/* ヘッダー */}
         <header className="cm-header">
           <div className="cm-header-left">
-            <h2 className="cm-title">カード管理</h2>
+            <div className="cm-title-row">
+              {managerTab === 'db' && mobileView === 'editor' && (
+                <button
+                  type="button"
+                  className="btn-secondary cm-btn-icon cm-mobile-back"
+                  onClick={() => setMobileView('list')}
+                  aria-label="一覧へ戻る"
+                  title="一覧へ戻る"
+                >
+                  <IconArrowLeft size={16} />
+                </button>
+              )}
+              <h2 className="cm-title">カード管理</h2>
+            </div>
+            {managerTab === 'db' && (
             <div className="cm-stats">
               <span className="cm-stat-chip">計 {stats.total}</span>
               <span className="cm-stat-chip ok">実装済 {stats.implemented}</span>
@@ -527,22 +562,27 @@ export function CardManagerModal({
                 </span>
               )}
             </div>
+            )}
           </div>
           <div className="cm-header-actions">
-            <button
-              type="button"
-              className="btn-secondary cm-btn"
-              onClick={() => setSyncPanelOpen((v) => !v)}
-            >
-              公式DB同期
-            </button>
-            <button
-              type="button"
-              className="btn-primary cm-btn"
-              onClick={handleStartCreate}
-            >
-              ＋ 新規カード
-            </button>
+            {managerTab === 'db' && (
+              <>
+                <button
+                  type="button"
+                  className="btn-secondary cm-btn"
+                  onClick={() => setSyncPanelOpen((v) => !v)}
+                >
+                  公式DB同期
+                </button>
+                <button
+                  type="button"
+                  className="btn-primary cm-btn"
+                  onClick={handleStartCreate}
+                >
+                  ＋ 新規カード
+                </button>
+              </>
+            )}
             <button
               type="button"
               className="btn-secondary cm-btn-icon"
@@ -553,6 +593,37 @@ export function CardManagerModal({
             </button>
           </div>
         </header>
+
+        {/* モード切替タブ（効果・DB管理 / 所持管理） */}
+        <nav className="cm-mode-tabs" role="tablist" aria-label="カード管理モード">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={managerTab === 'db'}
+            className={`cm-mode-tab ${managerTab === 'db' ? 'is-active' : ''}`}
+            onClick={() => setManagerTab('db')}
+          >
+            効果・DB管理
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={managerTab === 'collection'}
+            className={`cm-mode-tab ${managerTab === 'collection' ? 'is-active' : ''}`}
+            onClick={() => setManagerTab('collection')}
+          >
+            所持管理（リアル）
+          </button>
+        </nav>
+
+        {managerTab === 'collection' ? (
+          <CollectionManagerView
+            entries={entries}
+            sets={sets}
+            loading={loading}
+          />
+        ) : (
+        <>
 
         {/* トースト / エラー */}
         {toastMsg && <div className="cm-banner cm-banner-ok">{toastMsg}</div>}
@@ -709,13 +780,14 @@ export function CardManagerModal({
                       key={r.cardNumber}
                       type="button"
                       className={`cm-list-item ${active ? 'active' : ''}`}
-                      onClick={() => selectEntry(entry)}
+                      onClick={() => selectEntry(entry, true)}
                     >
                       <img
                         src={getPreviewImageUrl(r, imageBust)}
                         alt={r.name}
                         className="cm-list-thumb"
                         loading="lazy"
+                        decoding="async"
                       />
                       <div className="cm-list-info">
                         <div className="cm-list-top">
@@ -756,7 +828,7 @@ export function CardManagerModal({
                 <div className="cm-editor-top">
                   <div className="cm-preview-col">
                     <img
-                      src={getPreviewImageUrl(draft, imageBust)}
+                      src={getPreviewImageUrl(draft, imageBust, true)}
                       alt={draft.name}
                       className="cm-preview-img"
                     />
@@ -1289,6 +1361,8 @@ export function CardManagerModal({
             )}
           </main>
         </div>
+        </>
+        )}
       </div>
     </div>
   );
