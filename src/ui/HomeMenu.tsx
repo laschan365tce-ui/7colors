@@ -300,9 +300,15 @@ export function HomeMenu({
 
         <div className="lobby-topbar-right">
           <SoundControl inline />
-          <span className={`lobby-conn-pill ${connected ? 'online' : 'offline'}`}>
+          <span
+            className={`lobby-conn-pill ${connected ? 'online' : 'offline'}`}
+            title={connected ? 'サーバー接続中' : 'オフライン'}
+            aria-label={connected ? 'サーバー接続中' : 'オフライン'}
+          >
             <span className="lobby-conn-dot" />
-            {connected ? 'サーバー接続中' : 'オフライン'}
+            <span className="lobby-conn-text">
+              {connected ? 'サーバー接続中' : 'オフライン'}
+            </span>
           </span>
           {editingName ? (
             <form
