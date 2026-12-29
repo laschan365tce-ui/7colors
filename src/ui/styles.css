@@ -8460,6 +8460,28 @@ body {
 
 /* ==================== Mobile Portrait Battle & Lobby (<= 768px) ==================== */
 @media (max-width: 768px) {
+  /* Disable expensive backdrop blur on mobile GPU for smoother modals & scrolling */
+  .modal-backdrop,
+  .mobile-inspect-bar,
+  .lobby-topbar,
+  .music-mini-bar,
+  .lobby-active-deck-pill,
+  .lobby-showcase-caption {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  /* Skip off-screen card layout/paint in DeckBuilder grids */
+  .ob-channel-card {
+    content-visibility: auto;
+    contain-intrinsic-size: 160px 140px;
+  }
+
+  .ob-catalog-item {
+    content-visibility: auto;
+    contain-intrinsic-size: 108px 175px;
+  }
+
   /* Class marks: icon only on mobile, hide text labels */
   .class-text-label {
     display: none;
@@ -9899,6 +9921,7 @@ body {
   /* General Modals, Mulligan & Choice Modal on Portrait (3-up fits 5 cards + buttons on 1 screen) */
   .modal-backdrop {
     padding: 10px;
+    background: rgba(11, 34, 57, 0.72);
   }
 
   .modal-card,

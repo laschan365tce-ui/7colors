@@ -750,6 +750,8 @@ export function DeckBuilderModal({
                 src={ch.imageUrl}
                 alt={cd.name}
                 className="deck-manager-thumb"
+                loading="lazy"
+                decoding="async"
               />
               {isSelected && (
                 <span className="deck-manager-selected-badge">選択中</span>
@@ -1171,6 +1173,7 @@ export function DeckBuilderModal({
                             alt={displayCh.name}
                             className="ob-channel-img"
                             loading="lazy"
+                            decoding="async"
                           />
                           {variants.length > 1 && (
                             <>
@@ -1305,6 +1308,7 @@ export function DeckBuilderModal({
                               alt={displayCard.name}
                               className="ob-portrait-img"
                               loading="lazy"
+                              decoding="async"
                             />
                             {variants.length > 1 && (
                               <button
@@ -1531,6 +1535,7 @@ export function DeckBuilderModal({
                                     alt={def.name}
                                     className="ob-portrait-img"
                                     loading="lazy"
+                                    decoding="async"
                                   />
                                 </div>
                                 <div className="ob-qty-stepper ob-qty-stepper-sm">
@@ -1626,6 +1631,8 @@ export function DeckBuilderModal({
                             src={def.imageUrl}
                             alt={def.name}
                             className="ob-portrait-img"
+                            loading="lazy"
+                            decoding="async"
                           />
                           <div className="ob-diamond-count">
                             <span>×{entry.count}</span>
@@ -1938,6 +1945,8 @@ export function DeckBuilderModal({
                             src={def.imageUrl}
                             alt={def.name}
                             className="ob-portrait-img"
+                            loading="lazy"
+                            decoding="async"
                           />
                         </div>
                         <div className="ob-qty-stepper ob-qty-stepper-sm">

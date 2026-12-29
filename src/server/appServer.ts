@@ -1,4 +1,5 @@
 import { existsSync, readFileSync, statSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
 import { createServer, type Server as HttpServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { extname, join, resolve } from 'node:path';
@@ -26,6 +27,8 @@ import {
 } from './deckStorage.ts';
 import { syncOfficialCards } from './officialSync.ts';
 import { RoomManager, type Room } from './roomManager.ts';
+
+const mobileImageCache = new Map<string, Buffer>();
 
 const MIME_TYPES: Record<string, string> = {
   '.html': 'text/html; charset=utf-8',
@@ -316,13 +319,36 @@ export function startAppServer(
       );
       const resolved = resolveMobileCardImageFile(filename, staticDir);
       if (resolved) {
+        const cached = mobileImageCache.get(resolved);
         const ext = extname(resolved).toLowerCase();
         const contentType = MIME_TYPES[ext] ?? 'application/octet-stream';
-        res.writeHead(200, {
-          'Content-Type': contentType,
-          'Cache-Control': 'public, max-age=604800',
-        });
-        res.end(readFileSync(resolved));
+        if (cached) {
+          res.writeHead(200, {
+            'Content-Type': contentType,
+            'Content-Length': cached.length,
+            'Cache-Control': 'public, max-age=2592000, immutable',
+          });
+          res.end(cached);
+          return;
+        }
+        void readFile(resolved)
+          .then((buf) => {
+            if (ext === '.webp' && mobileImageCache.size < 600) {
+              mobileImageCache.set(resolved, buf);
+            }
+            res.writeHead(200, {
+              'Content-Type': contentType,
+              'Content-Length': buf.length,
+              'Cache-Control': 'public, max-age=2592000, immutable',
+            });
+            res.end(buf);
+          })
+          .catch(() => {
+            if (!res.headersSent) {
+              res.writeHead(404);
+              res.end('Not found');
+            }
+          });
         return;
       }
     }
@@ -333,11 +359,21 @@ export function startAppServer(
       if (resolved) {
         const ext = extname(resolved).toLowerCase();
         const contentType = MIME_TYPES[ext] ?? 'application/octet-stream';
-        res.writeHead(200, {
-          'Content-Type': contentType,
-          'Cache-Control': 'public, max-age=604800',
-        });
-        res.end(readFileSync(resolved));
+        void readFile(resolved)
+          .then((buf) => {
+            res.writeHead(200, {
+              'Content-Type': contentType,
+              'Content-Length': buf.length,
+              'Cache-Control': 'public, max-age=604800',
+            });
+            res.end(buf);
+          })
+          .catch(() => {
+            if (!res.headersSent) {
+              res.writeHead(404);
+              res.end('Not found');
+            }
+          });
         return;
       }
     }
