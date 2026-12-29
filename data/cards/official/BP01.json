@@ -1275,29 +1275,7 @@
           "orientation_control",
           "removal"
         ],
-        "actions": [
-          {
-            "type": "freeze",
-            "scope": "pick_one",
-            "filter": {
-              "logic": "AND",
-              "children": [
-                {
-                  "field": "owner",
-                  "value": "opp"
-                },
-                {
-                  "field": "zone",
-                  "value": "field"
-                },
-                {
-                  "field": "type",
-                  "value": "liver"
-                }
-              ]
-            }
-          }
-        ]
+        "actions": []
       }
     ],
     "variants": [
@@ -2993,35 +2971,7 @@
         "categories": [
           "orientation_control"
         ],
-        "actions": [
-          {
-            "type": "set_orientation",
-            "orientation": "vertical",
-            "scope": "pick_one",
-            "filter": {
-              "logic": "AND",
-              "children": [
-                {
-                  "field": "owner",
-                  "value": "self"
-                },
-                {
-                  "field": "zone",
-                  "value": "field"
-                },
-                {
-                  "field": "type",
-                  "value": "liver"
-                },
-                {
-                  "field": "level",
-                  "op": "<=",
-                  "value": 5
-                }
-              ]
-            }
-          }
-        ]
+        "actions": []
       }
     ],
     "variants": [
@@ -4565,41 +4515,7 @@
         "categories": [
           "orientation_control"
         ],
-        "actions": [
-          {
-            "type": "set_orientation",
-            "orientation": "vertical",
-            "scope": "pick_one",
-            "filter": {
-              "logic": "AND",
-              "children": [
-                {
-                  "field": "owner",
-                  "value": "self"
-                },
-                {
-                  "field": "zone",
-                  "value": "field"
-                },
-                {
-                  "field": "type",
-                  "value": "liver"
-                },
-                {
-                  "logic": "NOT",
-                  "child": {
-                    "field": "name",
-                    "value": "篠宮ゆの"
-                  }
-                },
-                {
-                  "field": "tag",
-                  "value": "#学園"
-                }
-              ]
-            }
-          }
-        ]
+        "actions": []
       }
     ],
     "variants": [
@@ -4792,13 +4708,7 @@
         "categories": [
           "color_control"
         ],
-        "actions": [
-          {
-            "type": "reveal_color",
-            "target": "opp",
-            "count": 2
-          }
-        ]
+        "actions": []
       }
     ],
     "variants": [
@@ -6562,13 +6472,7 @@
         "categories": [
           "power_mod"
         ],
-        "actions": [
-          {
-            "type": "power_mod",
-            "amount": 2000,
-            "scope": "self"
-          }
-        ]
+        "actions": []
       }
     ],
     "variants": [
@@ -6890,41 +6794,7 @@
         "categories": [
           "power_mod"
         ],
-        "actions": [
-          {
-            "type": "power_mod",
-            "amount": 1000,
-            "scope": "all",
-            "filter": {
-              "logic": "AND",
-              "children": [
-                {
-                  "field": "owner",
-                  "value": "self"
-                },
-                {
-                  "field": "zone",
-                  "value": "field"
-                },
-                {
-                  "field": "type",
-                  "value": "liver"
-                },
-                {
-                  "logic": "NOT",
-                  "child": {
-                    "field": "name",
-                    "value": "獅子堂あかり"
-                  }
-                },
-                {
-                  "field": "tag",
-                  "value": "#特異性"
-                }
-              ]
-            }
-          }
-        ]
+        "actions": []
       }
     ],
     "variants": [

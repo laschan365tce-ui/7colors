@@ -1053,4 +1053,78 @@ describe('NIJISANJI 7 Colors Card Game Engine (Real 64 Cards)', () => {
     expect(k1.ok).toBe(true);
     expect(k1.state.players.p1.nijiArea.some((c) => c.color === 'red')).toBe(true);
   });
+
+  it('NJ-BP01-045 (早瀬走) triggers only the cost+same-tag engine effect without duplicate declarative trigger', () => {
+    let state = createGameState({
+      p1Name: 'P1',
+      p2Name: 'P2',
+      p1DeckId: 'SD01',
+      p2DeckId: 'SD02',
+      firstPlayer: 'p1',
+      rng: fixedRng(),
+    });
+    state = applyAction(state, { type: 'MULLIGAN', playerId: 'p1', redraw: false }).state;
+    state = applyAction(state, { type: 'MULLIGAN', playerId: 'p2', redraw: false }).state;
+    state.phase = 'action';
+    state.activePlayer = 'p1';
+
+    // p1 field: 早瀬走 (vertical, #フラワー #B級), シェリン (horizontal, #フラワー), 笹木 (horizontal, 別タグ)
+    const hayase = makeInstance('hayase-45', 'NJ-BP01-045', 'p1');
+    hayase.orientation = 'vertical';
+    const matchingAlly = makeInstance('shellin', 'NJ-BP01-010', 'p1');
+    matchingAlly.orientation = 'horizontal';
+    const unrelatedAlly = makeInstance('other', 'NJ-SD03-002', 'p1');
+    unrelatedAlly.orientation = 'horizontal';
+    state.players.p1.field = [hayase, matchingAlly, unrelatedAlly];
+    // 対象カラーカードを裏向きではなく表向き赤（早瀬走のRに一致）にしてトリガー割り込みを回避
+    state.players.p2.colorLine[0]!.color = 'red';
+    state.players.p2.colorLine[0]!.faceUp = true;
+
+    const cc = applyAction(state, {
+      type: 'COLOR_CALL',
+      playerId: 'p1',
+      callerId: 'hayase-45',
+      targetColorCardId: state.players.p2.colorLine[0]!.id,
+    });
+    expect(cc.ok).toBe(true);
+    const resolvedState = cc.state.pendingBlock
+      ? applyAction(cc.state, {
+          type: 'RESPOND_BLOCK',
+          playerId: 'p2',
+          blockerInstanceId: null,
+        }).state
+      : cc.state;
+    // 宣言的効果ではなく「ログに置いて味方をタテにするか」の confirm だけが出る
+    expect(resolvedState.pendingChoice?.kind).toBe('confirm');
+    expect(resolvedState.pendingChoice?.title).toContain('早瀬走');
+
+    // 効果発動を承認 -> 早瀬走はログへ移動し、同じ#のシェリンだけがタテになる
+    const confirmed = applyAction(resolvedState, {
+      type: 'RESOLVE_CHOICE',
+      playerId: 'p1',
+      selectedIds: ['YES'],
+    });
+    expect(confirmed.ok).toBe(true);
+    expect(confirmed.state.pendingChoice).toBeNull();
+    expect(confirmed.state.players.p1.log.some((c) => c.instanceId === 'hayase-45')).toBe(true);
+    expect(confirmed.state.players.p1.field.find((c) => c.instanceId === 'shellin')?.orientation).toBe('vertical');
+    expect(confirmed.state.players.p1.field.find((c) => c.instanceId === 'other')?.orientation).toBe('horizontal');
+
+    // 同じ#を持つヨコ向きライバーがいないときは confirm も出ない（別タグや自分自身は対象外）
+    const hayase2 = makeInstance('hayase-45b', 'NJ-BP01-045', 'p1');
+    hayase2.orientation = 'vertical';
+    const unrelated2 = makeInstance('other2', 'NJ-SD03-002', 'p1');
+    unrelated2.orientation = 'horizontal';
+    state.players.p1.field = [hayase2, unrelated2];
+    const cc2 = applyAction(state, {
+      type: 'COLOR_CALL',
+      playerId: 'p1',
+      callerId: 'hayase-45b',
+      targetColorCardId: state.players.p2.colorLine[0]!.id,
+    });
+    expect(cc2.ok).toBe(true);
+    expect(cc2.state.pendingChoice).toBeNull();
+    expect(cc2.state.players.p1.field.find((c) => c.instanceId === 'hayase-45b')?.orientation).toBe('horizontal');
+    expect(cc2.state.players.p1.field.find((c) => c.instanceId === 'other2')?.orientation).toBe('horizontal');
+  });
 });
